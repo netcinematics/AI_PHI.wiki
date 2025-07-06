@@ -105,24 +105,86 @@ Society repeats concepts daily at a fever pitch.
 
 This is partly why, any actual_falseness in the concept_echo is better overlooked. 
 
-Because an adjustment in logic, causes chaos to the cognitive assembly-line.
+Because any adjustment, throws a wrench into the cognitive assembly-line.
 
-However, the concepts beneath, are in fact riddled with falseness.
+And we don't have that kind of time.
 
-In this paper, we can highlight a deeply rooted 
+We may be better off to avoid the blurry edge of our minds eye.
+However, the concepts we echo, remain  riddled with falseness.
 
-This is necessary, as a REMEDY. To balance out any actual_false social_encoding - that implies missing concepts deserve some type of demeret.
+#### PUNISH the UNKNOWN 
+
+An advanced THOUGHT_EXPERIMENT, is to see beyond a deeply rooted concept, to something else.
+
+For example, current society sees it normal to DENIGRATE a mind that has missing concepts.
+
+We can see this concept in school, workplace, and jail. 
+
+But a key point here is:
+
+> This POPULAR SOCIAL CONCEPT, may be significantly disjunct from actual_reality.
+
+Within human ability, another way to respond to MISSING_CONCEPT - is to LEARN.
+
+Does punishment TEACH?
+
+Or does it trigger deep-seeded defensiveness?
+
+If so, what is the CONCEPT_REMEDY?
+
 
 #### Reframe to attain
 
 Use "reframing" to a more accurate reflection_of_reality, to enable new functionality.
 
-For example, to EXPLORE_aBLURRYa. Rather than fear_cast it - into actual_false_concepts.
+> We need to help people discover the missing_concepts. NOT cause a lifelong defensiveness against learning.
 
-Notice how aBLURRYa takes an exact_opposite view of antique ECHO_CONCEPTS.
+In such way, we all exist within a aBLURRYa. 
 
-This is important, to see actual_reality for what it is. 
+And without a mechanism to untwist any fear_cast concepts - we are stuck in a false_echo with no way out.
 
-So humanity can attain the benefits of actual_reality, and elegantly bypass the adorable blurryness - of the unknown.
+We need to twist the concepts back to reflect actual reality. 
+
+One way to do that is reframing.
+
+#### CONCEPT_POLLUTION
+
+Much of aBLURRYa is caused by us, perpetuated by us, and enforced by us.
+
+> We need to REMEDY CONCEPT POLLUTION.
+
+But if all society disagrees, the path to a clearer view is intractable.
+
+So does it feel reasonable to conceptually surrender?
+
+#### EXPLORE_aBLURRYa
+
+We need an exact_opposite view.
+
+One that says:
+
+- missing_concepts need learning not punishment or condescension.
+
+- the unknown is not scary it is fabulous 
+
+- we need people to explore_aBLURRYa.
+
+- we need society to celebrate the explorers as they return.
+
+- and do not look down on the guesses that were wrong - because each was inspiration for the journey 
 
 ---
+
+## CONCLUSION
+
+Hopefully you can see clearly, defining aBLURRYa is MUCH MORE than a silly word. 
+
+- it is a place we can visualize to imagine every concept_not_yet_known.
+
+- it is a MECHANIZM to transform the UNKNOWN into KNOWN.
+
+And more important than all, aBLURRYa is a tiny word, to help transcend past actual_false_concepts.
+
+---
+
+~ : )
