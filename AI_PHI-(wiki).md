@@ -1,6 +1,6 @@
 # AI_PHI (wiki)
 
-Explore, AI, LINGUISTICS, and Human Mind.
+Explore AI, LINGUISTICS, and Human Mind.
 
 - Do we underestimate WORDS?
 
