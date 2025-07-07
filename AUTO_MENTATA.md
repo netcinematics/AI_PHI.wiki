@@ -34,3 +34,11 @@ Also known in short, as aSPARKa.
 
 From this phenomena, somehow, additional automatic encoding, is supplied and self-generating - upon the spark.
 
+### AUTO_ENCODINGS
+
+Many layers of auto_encoding appear in the BASE_VECTOR. These CONCEPT_SETS, include CARNAL_DEFAULTS:
+
+- breathing, moving, eating, pooping, etc.
+
+In
+
