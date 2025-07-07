@@ -1,20 +1,29 @@
-# AUTO_MENTA
+# AUTOaMENTA
 
+Pronounced: auto - ah - menta.
 Description: Automatic Mentality, encoded into any mind, human or animal,etc.
 
-## Backstory
-
-In previous writings, VOCABULARY is described to SURROUND this automatic mentality. Almost like an engine block to encase the engine.
+## Overview
 
 The following is a Thought_Experiment,
 to aNAMERATE better words, for a
-still blurry Human_Phenomena. 
+still blurry Human_Phenomena.
+
+In previous writings, VOCABULARY is described around automatic mentality. 
+
+> Like an analogy, of an engine block to encase the spark in an engine.
+
+We begin there 
 
 ### ENGINE_of_AutoMenta
 
-It is difficult for us to evaluate our own Automatic Mentality. 
+Look how it is difficult for us to evaluate our own Automatic Mentality. 
 
-Like a paradox to look into an engine - while it is running.
+We_Can_See it in others, less in ourselves.
+
+Like a paradox to look into an engine - while it is running. Or of seeing our car drive, while driving it.
+
+> We have a blind spot, mentally 
 
 However, once the STRUCTURE is known, the operations can be understood.
 
