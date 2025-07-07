@@ -4,7 +4,8 @@ Pronounced: ah - blurry - ah.
 
 Means: actual act of conceptual "blurryness"
 
-In short: aBLURRYa is far more than a word.
+> aBLURRYa is far more than a word.
+
 ---
 
 ## Background
