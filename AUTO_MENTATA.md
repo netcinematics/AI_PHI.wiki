@@ -31,3 +31,6 @@ Also known in short, as aSPARKa.
 ### aSPARKa 
 
 > The spark_of_life, struggling to survive upon this cold and hostile, micron of dust - is the most beautiful FORM_of_LIGHT in all existence.
+
+From this phenomena, somehow, additional automatic encoding, is supplied and self-generating - upon the spark.
+
