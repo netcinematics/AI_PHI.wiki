@@ -8,6 +8,14 @@ AI_PHI - pronounce like WIFI!
 
 ---
 
+## INDEX
+
+- q
+
+- ghj
+
+- frt
+
 ## THESIS QUESTIONS 
 
 - Do we underestimate WORDS?
