@@ -1,12 +1,14 @@
-# AUTO_MENTATA
-
-AutoMenta for short.
+# AUTO_MENTA
 
 Description: Automatic Mentality, encoded into any mind, human or animal,etc.
 
 ## Backstory
 
 In previous writings, VOCABULARY is described to SURROUND this automatic mentality. Almost like an engine block to encase the engine.
+
+The following is a Thought_Experiment,
+to aNAMERATE better words, for a
+still blurry Human_Phenomena. 
 
 ### ENGINE_of_AutoMenta
 
