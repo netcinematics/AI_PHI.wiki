@@ -63,5 +63,28 @@ Many layers of auto_encoding appear in the BASE_VECTOR. These CONCEPT_SETS, incl
 
 - breathing, moving, eating, pooping, etc.
 
-In
+Reference these CONCEPT_Sets as aCARNa.
+
+> Thereafter it appears the concept_vectors "extend" from the base.
+
+### SOCIAL_ENCODINGS
+
+> A KEY TOPIC for the phenomena of AUTOaMENTO - is SOCIAL_ENCODINGS.
+
+It is amazing how they get etched so deeply into our plasticity.
+
+As if MIMICRY, ECHO, and TRIBAL inclusion - are so strong as to embed 
+SOCIAL_CONCEPTS in mind - without evaluation or review.
+
+Just execution of ACTS for the hive and nothing else.
+
+Similar to the default_carnal_concepts. The next block of vector, has a cousin of - default_social_concepts.
+
+#### Description
+
+Social_Encodings, or aSOCIOaCODEZ, appear to totally enrapture the focus of current society.
+
+For example, witch hunts were once popularized by the printing press. But no matter how popular (or carnal), the base flaw with the concept was - it didn't REFLECT _ACTUAL_REALITY.
+
+
 
