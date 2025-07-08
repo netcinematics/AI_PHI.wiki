@@ -92,6 +92,10 @@ Saying STRANGE_NATURE is a MECHANIZM,
 
 ## CONCLUSION
 
+Human history shows that,
+STRANGE_NATURE once understood, can be
+modified to not be so strange, it can be transformed into BETTER_ KNOWN_NATURE.
+
 All existence is strange. We rely on past generations to show us the way.
 
 Most times we can embrace the wisdom compiled by the last generation.
