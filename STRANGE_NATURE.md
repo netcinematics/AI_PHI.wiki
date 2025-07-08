@@ -5,8 +5,8 @@ Definition: surprises, that turn out to be reality.
 Especially the quirks of human society,
 we accept as standard.
 
-> Who would guess, to be born into 
-such a STRANGE_NATURE?
+> But just because, it_is_as_it_is,
+does not mean it_must_be.
 
 ---
 
