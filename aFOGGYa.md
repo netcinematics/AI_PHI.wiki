@@ -1,12 +1,12 @@
-# aBLURRYa
+# aFOGGYa
 
-Pronounced: ah - blurry - ah.
+Pronounced: ah - foggy - ah.
 
-Means: actual act of conceptual "blurryness"
+Means: actual act of conceptual "blurryness" or "foggyness"
 
 aEDGEiveVIEWZ
 
-> aBLURRYa is far more than a word.
+> aFOGGYa is far more than a word. It is a doorway to a richer world.
 
 ---
 
@@ -34,7 +34,7 @@ So aBLURRYa is saying:
 
 ALL CONCEPTS BEYOND my COMPREHENSION, are not a brain_fault: rather, ALL_CONCEPTS_BEYOND_US are BLURRY (by_NATURE).
 
-> So what is aBLURRYa?
+> So what is aFOGGYa?
 
 This paper shows it is FAR MORE than a word.
 
@@ -68,7 +68,7 @@ Also, you can think of this vast, nebulous cloud of unknown concepts - in short 
 
 ### ALL_CONCEPTS_BEYOND_US
 
-> It appears, the NATURE of CONCEPTS_BEYOND_US, is BLURRY.
+> It appears, the NATURE of CONCEPTS_BEYOND_US, is BLURRY or FOGGY.
 
 As a result, the unknown seems primed to generate FEAR and FICTION - faster - than revelations of actual_reality.
 
@@ -95,7 +95,7 @@ This is when you know to go on an investigation. Because something significant e
 
 #### ADORABLE_aBLURRYa
 
-> You want to be so enthused by the mystery, that confusion it causes - appears adorable.
+> So enthused by the mystery, that confusion it generates - appears adorable.
 
 We are like investigators, aware of MISSING_CONCEPTS in the human mind.
 
@@ -181,13 +181,13 @@ One that says:
 
 ## CONCLUSION
 
-Hopefully you can see clearly, defining aBLURRYa is MUCH MORE than a silly word. 
+Hopefully you can see, aFOGGYa is MUCH MORE than a word. It is a MECHANIZM to a richer world.
 
-- it is a place we can visualize to imagine every concept_not_yet_known.
+- it is a place we can visualize every concept_not_yet_known.
 
 - it is a MECHANIZM to transform the UNKNOWN into KNOWN.
 
-And more important than all, aBLURRYa is a tiny word, to help transcend past actual_false_concepts.
+And more important than all, aFOGGYa is a tiny word, to help transcend past perpetual_confusion and actual_false_concepts - to CLEARER VIEWZ of ACTUAL_REALITY.
 
 ---
 
