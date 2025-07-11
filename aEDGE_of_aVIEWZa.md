@@ -1,6 +1,6 @@
 # aEDGE_of_aVIEWZa
 
-Means: Actual EDGE of VIEW. It is a metaphorical mechanism, to track, all concepts in existence - that are within views, and also aBeyondUs.
+Means: Actual EDGE of VIEW. It is a metaphorical mechanism, to track, all concepts in existence - that are within views, and also aBeyondUs. Or with humility and forgiveness of strange_nature - naturally concepts_out_of_view.
 
 ---
 
@@ -168,13 +168,19 @@ This is when you know to go on an investigation. Because something significant e
 
 #### ADORABLE_aBLURRYa
 
-> So enthused by the mystery, that confusion it generates - appears adorable.
+> So enthused by the mystery, that confusion it generates, appears adorable - once fully understood.
 
 We are like investigators, aware of MISSING_CONCEPTS in the human mind.
 
-What clues exist to concept divergence from actual_reality, and what to do if we find them?
+What clues exist, to decipher concepts of fantasy into a narrow path toward actual_reality?
+
+And what to do if we find it?
+Is it wise to trumpet your clues?
 
 > You really must love the unknown, to risk leaving society - to explore it.
+
+Look with max_clarity, at all of this - journey_beyond_aMIRAGEa and back. And that this human_deztiny_to_know - was UNAVOIDABLE, an INEVITABLE, and recurring_with_peril - until one random day, upon one random mind, finally, transformed into words - enough to change minds (one at a time). From actual_fantasy to actual_reality - is ADORABLE - from the view of humanity gradually_emergent, generation_to_generation - from aDarka_to_aSparka and to CanSee_from_aCannotSee - is ADORABLE - as each first step of a BABY.
+
 
 #### SOCIAL_ECHO
 
