@@ -1,4 +1,4 @@
-# aFOGGYa
+# aEDGE_of_aVIEWZa
 
 Pronounced: ah - foggy - ah.
 
@@ -10,7 +10,7 @@ Common_MisConcept: look how current society can be "triggered emotionally" by an
 
 That reaction is exactly_illogical - because it is "learning moment". To become angry at "aBLURRYa" - is a confirmation that the mind is shut (from new inputs) - and cannot learn.
 
-### aEDGEiveaVIEWZa
+### aFOGGYa and aBLURRYa 
 
 > aFOGGYa is far more than a word. It is a doorway to a richer world.
 
