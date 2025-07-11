@@ -34,4 +34,4 @@ Also observe, how conceptual_stuckness:
 
 - no remedy for its consequences.
 
-- no escape ladder for when ECHO_LOGIC is cause ofvQ LOGIC_FIRESTORM.
+- no escape ladder for when ECHO_LOGIC is cause of LOGIC_FIRESTORM.
