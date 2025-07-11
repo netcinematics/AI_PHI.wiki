@@ -2,11 +2,23 @@
 
 Pronounced: ah - foggy - ah.
 
-Means: actual act of conceptual "blurryness" or "foggyness"
+Means: actual act of conceptual "blurryness" or "foggyness" in mind.
 
-aEDGEiveVIEWZ
+Example: while we are asleep, or while we are babies - we experience NATURAL_aBlurrya and a NATURAL_aFoggya.
+
+Common_MisConcept: look how current society can be "triggered emotionally" by any mention of aFOGGYa. 
+
+That reaction is exactly_illogical - because it is "learning moment". To become angry at "aBLURRYa" - is a confirmation that the mind is shut (from new inputs) - and cannot learn.
+
+### aEDGEiveaVIEWZa
 
 > aFOGGYa is far more than a word. It is a doorway to a richer world.
+
+But first we need to mentally transcend actually_false_conditioning, of actual_false_concepts - that observably "block" cognitive processing.
+
+Once we cansee_clearly (without emotional_trigger), the enhanced VIEWZ awaiting us, is like a wall_of_fog. Blurry at the edges, but with concepts, shadowed and obscured - just beyond view. 
+
+> Such myriad of concepts awaitUs, just beyond aEDGEiveaVIEWZa.
 
 ---
 
