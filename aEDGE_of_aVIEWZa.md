@@ -1,25 +1,86 @@
 # aEDGE_of_aVIEWZa
 
-Pronounced: ah - foggy - ah.
+Means: Actual EDGE of VIEW. It is a metaphorical mechanism, to track, all concepts in existence - that are within views, and also aBeyondUs.
 
-Means: actual act of conceptual "blurryness" or "foggyness" in mind.
+---
+
+## Helper concepts 
+
+aBeyondUs: concepts out of view, await our FOCUS, to epiphany - from out of the aCannotSee and into the aCanSee.
+
+aFoggya: actual acts of foggy VIEWZ.
+Pronounced: ah - foggy - ah.
+Description: born into a fog, die into a fog, all epiphany and clarity of view - exist at an APEX in mind (for a limit_of_TIME).
+
+aBLURRYa: actual act of conceptual "blurryness" or "foggyness" in mind.
 
 Example: while we are asleep, or while we are babies - we experience NATURAL_aBlurrya and a NATURAL_aFoggya.
 
-Common_MisConcept: look how current society can be "triggered emotionally" by any mention of aFOGGYa. 
+#### Additionally 
 
-That reaction is exactly_illogical - because it is "learning moment". To become angry at "aBLURRYa" - is a confirmation that the mind is shut (from new inputs) - and cannot learn.
+Concepts of aDistracticUs,aDistorticUs and aDiscieveUs also exist beyond the VEIL of aBLURRYa. But are better discussed eithin concept of aDISSa.
+
+### Common_Confuzion
+
+Look how current society can be "triggered emotionally" by any mention of aFOGGYa or aBLURRYa.
+
+That reaction is exactly_illogical. Because it is "learning moment". 
+
+> Look at what is actual_false, and adapt.
+
+But to become angry at "aBLURRYa" - is a confirmation that mind_is_shut, from new inputs of actueality, and cannotsee, and cannot_learn.
+
+> Therefore, cognitively_stuck - in an actual_false echo_loop, of aCannotChange.
+
+#### aBeyondaVeila
+
+Moreover, it seems the trigger response is promoted, as aDefenzaFalza - for perpetual_confuzion and veiled benefit of aDissa. 
+
+> In a metaphorical concept_space called aBeyondaVeila.
 
 ### aFOGGYa and aBLURRYa 
 
 > aFOGGYa is far more than a word. It is a doorway to a richer world.
 
-But first we need to mentally transcend actually_false_conditioning, of actual_false_concepts - that observably "block" cognitive processing.
+Because, the ACT of FOCUS upon it, unlocks a NATURAL result to DECIPHER shrouded actueality.
+
+#### COLD_PHOBIA
+
+> However, the cold_phobia, to run from LEARNING from our mistakes - ensures perpetual_confuzion loop.
+
+So first we need to mentally transcend actually_false_conditioning, of actual_false_concepts - that observably "block" cognitive processing.
 
 Once we cansee_clearly (without emotional_trigger), the enhanced VIEWZ awaiting us, is like a wall_of_fog. Blurry at the edges, but with concepts, shadowed and obscured - just beyond view. 
 
-> Such myriad of concepts awaitUs, just beyond aEDGEiveaVIEWZa.
+#### Conceptz_AwaitUs
 
+> Such myriad of Conceptz_AwaitUs, just beyond aEDGEaVIEWZa.
+
+Of all_humanity, someone must first journey - Beyond_aEDGEaVIEWZa.
+
+Destined by biology.
+Destined by strange_nature.
+Destined by actueality oppozing our clever, imaginative - fantasy.
+
+> One of many minds, choozes to walk_into_the_fog, of concepts - where no mind (of humanity) was bold enough to brave before!
+
+These are_our ~Treasured_Few.
+
+Look how current society abandons (by veil of cold_phobia), sabotages these RARE and adventurous minds.
+
+Is there no one to assist, the mind willing to walk_into_fog - and retrieve the details necessary, to discern the EDGE - between fantasy and actual reality?
+
+Is the TABOO, of overturning clever fantasy so much, that the veil_of_implied_extortionz - frightens all_humanity to turn away from aEDGEaVIEWZa?
+
+No. One_of_us_must_go. And if you aCanSee through the darkness - then it is you. If you are unafraid of the full moon it is you. If your mind can parse aFacta from aFalza - you are destined: to walk_into_fog. Boldly, with risk ahead (of mistake), and behind (of social skorn or extortionz).
+
+> One_of_us_must_go, into the unknown, to observe the contourz_of_actueality,and safely return such CONCEPTZ. Past the social_threatz of aDefenzaFalza. Into the wize_eyez of aFEW_WHO_CANSEE. To protect these fragile_viewz from distortion, and incubate such concepts. Until crafted into aWORDZa. aPristine_SequenzeaWORDZa. A treasured and fragile, transformation, of clear_viewz, into CONCEPTZ, then pristine_sequence of text - and finally a distinct set of (humble) wordz_that_best_reflect_actual_reality.
+
+For all_humanity, and for all_TIME.
+
+> Dear_Humanz, welcome to ~aWORDZa.
+
+ActualReality transform all minds who look upon it, to epiphany aSpark_of_Awareness, and in light of such VIEWZ, see_clearly, the EDGES_BETWEEN_aFACTz_and_aFALZa.
 ---
 
 ## Background
