@@ -1,4 +1,4 @@
-# BIO_SOCIO_LOGICAL
+# BIO_SOCIO_LOGICAL_TRIAD
 
 Actual unseen trifecta_of_actz, long referenced within mythology - awaits scientific articulation.
 
