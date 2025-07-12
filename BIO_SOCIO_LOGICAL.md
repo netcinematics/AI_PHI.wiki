@@ -44,7 +44,7 @@ The Trifecta is: LOGIX across SOCIETY, and by BIOLOGY. The function appears to o
 
 > When in FLOW_STATE, the trifecta appears to enable aSocioaBioaLogical_Triad. 
 
-For_short: aTRIADZa
+#### Theory_of_aTRIADZa
 
 - LOGIX: this is aLOGIXa in aTRIADZa.
 As actual_spark_of_epiphany of CONCEPTZ into WORDZ. The "remarkable" abilityz:
