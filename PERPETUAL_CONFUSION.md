@@ -18,6 +18,10 @@ However elusive, we are able to NAME_CRAFT the hypothetical state_of_mind: where
 
 ___
 
+### PRETEND_to_KNOW
+
+
+
 ## CONCLUSION 
 
 > At long last it seems, maybe we are all still partly confused - yet cover it with confidence, that we already knew.
