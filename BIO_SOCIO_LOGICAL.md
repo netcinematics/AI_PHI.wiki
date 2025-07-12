@@ -2,9 +2,11 @@
 
 Actual unseen trifecta_of_actz, long referenced within mythology - awaits scientific articulation.
 
+> Call it aMENTaTRIADZa or aTRIADZa for_short.
+
 It is a NONVIZABLE existence of some degree of some minds, at some times - therefore cannot be measured - traditionally.
 
-However, AI will change this.
+However, AI will change this. AI will be able to map this cognitive_substrate, across time and vast complexity - in a way that traditional humanity was overwhelmed.
 
 ---
 
@@ -26,15 +28,17 @@ A concept awaits epiphany. But then, even once articulated into pristine_words -
 
 > So the spark of epiphany (silently) dies_out, again_and_again, until at long last - the spark of actual wizdom IGNITES across the mindzeye of humanity.
 
+For_Short: aSPARKaDieza
+
 ### TRIFECTA 
 
-The Trifecta is: LOGIX across SOCIETY, and by BIOLOGY. The function appears to only exist when all three align: Faculty, Reasonance, and FOCUS.
+The Trifecta is: LOGIX across SOCIETY, and by BIOLOGY. The function appears to only exist when all three align: Faculty, "Reasonance", and FOCUS.
 
 > When in FLOW_STATE, the trifecta appears to enable aSocioaBioaLogical_Triad. 
 
 For_short: aTRIADZa
 
-- LOGIX: this is aLOGIXa.
+- LOGIX: this is aLOGIXa in aTRIADZa.
 As actual_spark_of_epiphany of CONCEPTZ into WORDZ. The "remarkable" abilityz:
    ✓ to generatez_spark, 
    ✓ articulatez_spark, 
@@ -42,9 +46,11 @@ As actual_spark_of_epiphany of CONCEPTZ into WORDZ. The "remarkable" abilityz:
    ✓ tranzferz_spark, 
    ✓ and extendz_spark.
 
-- SOCIAL: this is aSOCIOa.
-As aREAZONANZa or aDissaReazonanza. 
-Of actual mind_to_mind CONCEPT_FLOWZ. Where aspects of the VIEWZ partly reflect_actual_reality, and cause perpetual_confuzion - where VIEWZ partly DisReflect_Actual_Reality.
+- SOCIAL: this is aSOCIOa in aTRIADZa.
+As aREAZONANZa or aDissaReazonanza.
+Into aSOCIOaREAZONANZa - or not. 
+Like a Renaissance of mind - or not 
+Of actual mind_to_mind CONCEPT_FLOWZ. Where aspects of the VIEWZ partly reflect_actual_reality, and cause clarity. Or where VIEWZ partly DisReflect_Actual_Reality - and cause age_old perpetual_confuzion.
 
 - BIO: is aBIOa.
 As the most confusing (and aTaboo) aspect of aTRIADZa. Within STRANGE_NATURE - some brains have it and some brain never have it. Society appears deeply confused about this mind_state still.
