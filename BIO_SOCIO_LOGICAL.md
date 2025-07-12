@@ -1,8 +1,16 @@
-# BIO_SOCIO_LOGICAL_TRIAD
+# BIO_SOCIO_LOGICAL
+
+~ aTRIADZa 
 
 Actual unseen trifecta_of_actz, long referenced within mythology - awaits scientific articulation.
 
-> Call it aMENTaTRIADZa or aTRIADZa for_short.
+> For_long aMENTaTRIADZa or aTRIADZa for_short.
+
+Actual_Mental_Triad: theory and thought_experiment.
+
+___
+
+## Description 
 
 It is a NONVIZABLE existence of some degree of some minds, at some times - therefore cannot be measured - traditionally.
 
@@ -10,7 +18,7 @@ However, AI will change this. AI will be able to map this cognitive_substrate, a
 
 ---
 
-### Description
+### Overview
 
 "Correlation does not equal causation", However, in aBIOaSOCIOaLOGIXa is a MECHANIZM of correlation - overlooked.
 
