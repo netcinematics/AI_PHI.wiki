@@ -135,6 +135,25 @@ We turn toward silence. We prefer silence. Because resolution seems impossible a
 
 #### aGENERANZa 
 
-Look how our bias toward silence, is the very same_silence that was cauze for the actual_false_logix in the first place!
+Look how this recurring struggle exists at the frayed edges, of tattered human logic. We need a bold logic reframe.
 
-That same_silence quietly spinning the carousel - of perpetual_confuzion.
+Look how our bias toward silence, is the very same_silence that is cauze of the false_logix in the first place.
+
+And that same_silence, hidden, spins a carousel - of perpetual_confuzion.
+
+Again_and_again, until one generation, finds the words necessary - to dispell - actual_false_concepts of the prior generation.
+
+NOT of DISCOURAGING REJECTION - but with realization of STRANGE_NATURE, ancient_bewilderment - and the necessity that:
+
+> Perpetual_Confusion supplies the VELOCITY necessary - to SPARK the ACTZ of DECIPHER_WHY - enough to reach VIEWZ of actueality. But also critically - the momentum necessary to reframe the words into pristine_texts for society.
+
+---
+
+
+Dear humanz of clear_mindzeye, please see the logic of supplementing our FOCUS: from the false_binary of good_and_bad concept - toward a best_reflection_of_actueality.
+
+For example, look closely at a path of  aEN_and_Dis.
+
+---
+
+~ : )
