@@ -97,63 +97,105 @@ This is to say, that TEXTZ, or WORDZ, and CONCEPTS, that BEST_REFLECT_ACTUAL_REA
 
 ANTI_HEROIZM, is a great example, of humanity - slowly spinning in a state of decipher_why, in STRANGE_NATURE.
 
-Simply because we have yet to develop a RESPONSE of pristine_text, necessary to prove the social_charade of perpetual_confuzion - actually_false. 
+> To realize, that a hero is not always a hero, and a villain is not always a villain - but that all of it is just ACTZ - of encouragement and discouragement.
+
+This is the exact reazon, we need to REFRAME_FOCUS - around the question:
+  
+> Which ACTZ are aEN, and which are aDIS.
+
+It goes much deeper in ~aEnanaDissa.
 
 ### social_abyss
 
-Additionally the depth is so rotten of concept, smelling of intentional_disception, deceit, blissful_ignorance, and logic_blindness. 
+It appears our species, might be cognitively_stuck - in a concept_carousel.
+
+Simply because we have yet to develop a RESPONSE, of pristine_text, necessary to prove the social_echo of perpetual_confuzion - actually_false. 
+
+#### addressing darkest actz
+
+Additionally the depth_of_deceit, is free to foul, all max rotten concepts. Smelling of intentional_disception, distortion, mind_pollution, AxeTortion blissful_ignorance, and logic_blindness. 
 
 With applause for the pathz_of_chaos and discouragement.
 
-Who among us wishes to brave such a conceptual_swamp? A quagmire of intentionally_irrational argunentation. And complete lack of collaborative_viewz.
+Who among us wishes to brave such a conceptual_swamp? 
 
-Who wishes to brave, automatic and unbending antagonizm - only intent on self-fulfillment, and joyful to force distwistedness concepts on us all - for the shrewd purpose of personal gain. 
+A quagmire of intentionally_irrational argumentation. And complete lack of collaborative_viewz.
 
-At long_last, apparently connected to a carousel_of_confusion that exists in all_humanity, by the state of STRANGE_NATURE. In all of us, we can be naturally, mislead and confused.
+Who wishes to brave, automatic and unbending antagonizm - only intent on self-fulfillment, and joyful force of distwistedness on us all. For the grim purpose of personal gain at another's total loss. 
 
-So we arrive at the acidic_trope, of a most poisonous, and polluted_concept to ask our currently confused species:
+> At long_last, we are all equal in confuzion and ability to be mislead. 
 
-> "who are you to say", where mud is mud - and what are vitamins for mind?
+So we arrive at the old acidic_trope, of a most poisonous, sulfuric, and polluted_concept. 
 
-That answer, awaiting all, yet articulated is something like:
+As a jab to the mind, of our currently confused species:
 
-> I speak of clear VIEWZ, of encouragement and discouragement - where actual_false_logic is false - and pristine_text is best_reflection_of_actual_reality 
+> "who are you to say", where mud is mud - and water is water. I am equal to you in vote. Who is to say? Which concept is toxic to my child - and which logic is vitamins for the mind?
 
-> Everything else, every word of actual_logix_flawz - rezultz, in a concept_carousel spinning on perpetual_confuzion.
+This is where we appear, conceptually_stuck - as a species.
 
-> This is where we appear, conceptually_stuck - as a species.
+One answer, awaiting all, yet articulated - might be:
 
-#### current cold_bias
+> We speak of Clear_VIEWZ. Of ACTZ of encouragement and discouragement. Where actual_false_logic is false - becauze it does not reflect_actual_reality. And that is discouraging to mindzeye - becauze, it malforms the ability to learn. Secondly, we speak of a pristine_text. Where each concept ascribed - is a best_reflection_of_actual_reality. 
+And that is encouraging to mindzeye, to exactify clarity - for mental plasticity, and supplemental, ability to learn.
+
+> We find conclusively, that every word of actual_logix_flawz, must rezult - in a concept_carousel of perpetual_confuzion.
+
+With clear consequence forced on society. Like silence as a result from aTaboo and aDissaExtortion.
+
+#### current cold_bias | aCOLDaBIAZa
 
 So we turn away. Mentally. Cold.
-In a state of frozen_mind. A bias toward a cold_shoulder and silence: 
+In a state of frozen_mindz. And a state of endless_dispute. Frozen. Cynical.
+
+A bias toward a cold_shoulder and silence: 
 aCOLDaBIAZa and aSILENZaBIAZa.
 
-> We have not yet championed a response. Simple as that. 
+> We have not formulated a REMEDY, and not yet championed a aRESPONZa. Simple as that. 
 
-We turn toward silence. We prefer silence. Because resolution seems impossible and cynicism against truing is popular in the zeitgeist - yet again!
+We turn to silence, becauze we prefer a rest from the struggle. And because rezolution seems impossible in a moment where social_cynicism rises to popularity - yet again!
+
+> Why don't we learn from our mistakes?
 
 #### aGENERANZa 
 
 Look how this recurring struggle exists at the frayed edges, of tattered human logic. We need a bold logic reframe.
 
-Look how our bias toward silence, is the very same_silence that is cauze of the false_logix in the first place.
+Look how our bias toward silence, is the same_silence that is root_cauze of the false_logix in the first place.
 
-And that same_silence, hidden, spins a carousel - of perpetual_confuzion.
+And that same_silence, hidden, spins this carousel of perpetual_confuzion, and endless_dispute.
 
-Again_and_again, until one generation, finds the words necessary - to dispell - actual_false_concepts of the prior generation.
+Again_and_again, we spin logically. Until one generation, finds the words necessary - to dispell the actual_false_concepts of natural bewilderment.
 
-NOT of DISCOURAGING REJECTION - but with realization of STRANGE_NATURE, ancient_bewilderment - and the necessity that:
+> But hold your tongue. We must NOT respond (in logical victory) with the same spite that was used to spur the fight.
 
-> Perpetual_Confusion supplies the VELOCITY necessary - to SPARK the ACTZ of DECIPHER_WHY - enough to reach VIEWZ of actueality. But also critically - the momentum necessary to reframe the words into pristine_texts for society.
+We must NOT RESPOND with DISCOURAGING REJECTION.
+
+But with realization of phenomena:
+
+- that we all exist in this STRANGE_NATURE, 
+
+- that we all emerge from ancient_bewilderment and carnal_impulse
+
+- and unavoidable necessity that:
+
+> Perpetual_Confusion supplies the VELOCITY necessary - to SPARK the ACTZ of DECIPHER_WHY - enough to reach VIEWZ of actueality and epiphany. But also critically - the cynical momentum necessary to reframe the words into pristine_texts for society.
+
+> Unbelievably, we must respect and thank, the discouragement - for it is the grinding stone that sharpens minds.
 
 ---
 
+## CONCLUSION 
 
-Dear humanz of clear_mindzeye, please see the logic of supplementing our FOCUS: from the false_binary of good_and_bad concept - toward a best_reflection_of_actueality.
+Dear humanz of clear_mindzeye, please see the logic of supplementing our FOCUS. Away from a false_binary of good_and_bad concepts - toward a FOCUS on VIEWZ crafted by best_reflection_of_actueality.
 
-For example, look closely at a path of  aEN_and_Dis.
+For example, look for a path around ~aEN_and_Dis.
+
+> Revisit every concept, and study it anew, reframed - through the LENZ of Encouragement and Discouragement.
 
 ---
 
-~ : )
+For_Good_of_Humanity | ForGOH!
+
+~aEN_and_Dis
+
+~ : ) enzo
