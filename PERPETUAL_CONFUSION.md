@@ -1,20 +1,40 @@
 # PERPETUAL_CONFUSION
 
-We cannot prove it. This state of mind is UNPROVABLE - exactly because:
+In ALPHATAX as: aPERPETUaCONFUZa 
+
+We cannot prove it. It is a NONVIZABLE and SUBVERBAL state of mind. It is theoretical to exist. Because we cannot tell where or when confusion clouds clarity.
+
+Confuzion is UNPROVABLE because:
 
 1. We can not measure where it begins.
 
 2. We cannot measure when it ends.
 
-3. Others see our confusion, not theirs.
+3. We cannot see when it mixes with clarity.
 
-4. We see others as confused, when it is actually us.
+4. We see it in others, but not us.
 
-> Confusion is seen in hindsight, and when in it - conceptually blind.
+5. We resist breaking the illuzion.
 
-However elusive, we are able to NAME_CRAFT the hypothetical state_of_mind: where concepts are (silently): DISJUNCT from ACTUEALITY - for a lifetime.
+### DISJUNCTNESS 
 
-> Such as our great_anscestors were, so too - perpetual_confusion exists today. However, by the same twilight_blindspot, of age_old - we still cannot say for sure who is confused - and who is not.
+Conceptual_blindness so complete, some minds (theoretically) - DISJUNCT from ACTUEALITY - for a lifetime.
+
+> Confuzion in hindsight is clear. But when in it - conceptually blind.
+
+Reference as DISJUNCTNESS, and aDISJUNCTa - and aDISJUNCTaMENTOa.
+
+> Actual_Disjunctness of mind, in many ways divided from ACTUEALITY.
+
+Distortion, distraction, disception, distraction, rejection - disjunctness.
+
+### aGENERANZa
+
+Look at the concept_extension, from great_anscestors until today. 
+
+> What CONCEPTS change, and what CONCEPTS remain in perpetual_confuzion?
+
+Observe how perpetual_confuzion. twilight_blindspot, of age_old - we still cannot say for sure who is confused - and who is not.
 
 ___
 
