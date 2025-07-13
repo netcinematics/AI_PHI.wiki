@@ -72,30 +72,69 @@ Look deeply, at how the former text, of "good and evil", contains logical flaws 
 
 And the latter text, "encouragement and discouragement", is best fit, to resolve the PERPETUAL_CONFUZION. Exactly becauze, the CONCEPTS are closer to BEST_REFLECT_ACTUAL_REALITY.
 
+#### aPersonaBiaza
+
+Look how aPersonaBiaza_flawz are a big topic. MisProjecting VIEWZ, of a totality of persona, upon a dynamic human - is aLogixaFlawza.
+
+This example, of why a hero is not alwayz a hero, and a villain not always "evil" - is explored in aLogixaFlawza.
+
+
 ### ACTUAL_WAYZ.
 
-The path through the jungle of all_human_phenomena, is dense and rife with ancient_bewilderment - as is to be expected for any mind, born into STRANGE_NATURE.
+The path through the jungle of all_human_phenomena, is dense and rife with ancient_bewilderment - as is to be expected for any mind, born into STRANGE_NATURE. E
 
-> Amazingly. Parallel to All_Human_Confuzion the pathz to actual_clarity - alwayz remain!
+Ancient_Bewilderment, explored elsewhere.
 
-This is to say, that TEXTZ, or WORDZ, and CONCEPTS, that BEST_REFLECT_ACTUAL_REALITY, are like pathz in the jungle of confuzion - awaiting the mindzeye to find them.
+> Amazingly! Parallel to All_Human_Confuzion the pathz to actual_clarity - alwayz remain!
 
-> And these pathz_to_clarity, must alwayz exist as the actual_wayz.
+This is to say, that TEXTZ, or WORDZ, and CONCEPTS, that BEST_REFLECT_ACTUAL_REALITY, are like pathz in the jungle of confuzion - waiting for any mindzeye to find them!
+
+> And these pathz_to_clarity, must alwayz exist as ACTUAL_WAYZ.
 
 ### pathz_to_clarity
 
 > It appears, pathz_to_clarity alwayz exist beyondus, beyond our VIEWZ and FOCUS - as the actual_wayz. Waiting for a mindzeye to decipher_why!
 
-Everything else, is a concept_carousel of perpetual_confuzion.
+ANTI_HEROIZM, is a great example, of humanity - slowly spinning in a state of decipher_why, in STRANGE_NATURE.
 
 Simply because we have yet to develop a RESPONSE of pristine_text, necessary to prove the social_charade of perpetual_confuzion - actually_false. 
 
-### 
+### social_abyss
 
-Additionally the conclusion is so rotten of concept, smelling of both intentional_disception and blissful logic_blindness - that who among us wishes to brave the swamp, and state clearly the twistedness of concepts forced on us all. 
+Additionally the depth is so rotten of concept, smelling of intentional_disception, deceit, blissful_ignorance, and logic_blindness. 
 
-At long_last, apparently connected to a carousel_of_confusion - in all of us naturally. So "who are you to say", where mud is mud - and actual_false_logic is false.
+With applause for the pathz_of_chaos and discouragement.
+
+Who among us wishes to brave such a conceptual_swamp? A quagmire of intentionally_irrational argunentation. And complete lack of collaborative_viewz.
+
+Who wishes to brave, automatic and unbending antagonizm - only intent on self-fulfillment, and joyful to force distwistedness concepts on us all - for the shrewd purpose of personal gain. 
+
+At long_last, apparently connected to a carousel_of_confusion that exists in all_humanity, by the state of STRANGE_NATURE. In all of us, we can be naturally, mislead and confused.
+
+So we arrive at the acidic_trope, of a most poisonous, and polluted_concept to ask our currently confused species:
+
+> "who are you to say", where mud is mud - and what are vitamins for mind?
+
+That answer, awaiting all, yet articulated is something like:
+
+> I speak of clear VIEWZ, of encouragement and discouragement - where actual_false_logic is false - and pristine_text is best_reflection_of_actual_reality 
+
+> Everything else, every word of actual_logix_flawz - rezultz, in a concept_carousel spinning on perpetual_confuzion.
 
 > This is where we appear, conceptually_stuck - as a species.
 
-So we turn away. Mentally. We have not yet championed a response. Simple as that. We  We turn toward silence. The very same_silence that results in the actual_false_concepts existing in the first place. And the same_silence subtly spinning the carousel - of actual_perpetual_confuzion.
+#### current cold_bias
+
+So we turn away. Mentally. Cold.
+In a state of frozen_mind. A bias toward a cold_shoulder and silence: 
+aCOLDaBIAZa and aSILENZaBIAZa.
+
+> We have not yet championed a response. Simple as that. 
+
+We turn toward silence. We prefer silence. Because resolution seems impossible and cynicism against truing is popular in the zeitgeist - yet again!
+
+#### aGENERANZa 
+
+Look how our bias toward silence, is the very same_silence that was cauze for the actual_false_logix in the first place!
+
+That same_silence quietly spinning the carousel - of perpetual_confuzion.
