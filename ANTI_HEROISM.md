@@ -42,18 +42,55 @@ Into actual lifetime consequences- of plastistic_malformation, of actual_false_c
 
 Misleading the mind into a repetitive social_echo - of actual_false_concepts, without logical rezolution - rezults in actual_perpetual_confusion. 
 
-~ For_long: aDissaConzeptaCarousel.
+~ For_long: aDissaConceptaCarousel.
+
 - For_short: aDisCarousel.
-- Fro_example: aDisCarousel of actual_false_logic.
+
+- For_example: 
+  ✓ aDisCarousel of actual_false_logic.
+
+That example is of a MISSING_WORD, that humanity needs - to more accurately describe the phenomena of STRANGE_NATURE - we all exist within.
+And it is an example of better_wordz.
+
+> Without BETTER_WORDZ, ALL_HUMANITY, must remain perpetually_confuzed.
 
 ### REMEDY for DISTWISTEDNESS 
 
-HUMBLE SUGGESTION to ALL_Humanity, it is clear that we need to RECLAZZIFY, the concepts of "good and evil", to the concepts of "encouragement and discouragement".
+> A plea to all clear_mindz existent - all_time.
 
-Because the former text, clearly contains logical flaws of AMBIGUITY.
-And the latter text, is closer to  BEST_REFLECT_ACTUAL_REALITY.
+Send this HUMBLE SUGGESTION to ALL_Humanity - for concept_edit.
+
+> By a recurring struggle, see_clear we need to RECLAZZIFY something in concept logix. Bottom line: Consider the concepts of "good and evil" obsolete and antiquated by logix_flawz of AMBIGUITY (and persona_biaza). Second, a remedy in logix is found to exist within the concepts of "encouragement and discouragement".
+
+> We need to REFOCUS our debate around "good and evil" to "En and Dis" - because it rezults in more accurate reflectionz of ACTUEALITY.
+
+### Ambiguity and aPersona_Biaza flawz
+
+Look deeply, at how the former text, of "good and evil", contains logical flaws of AMBIGUITY. For which society endures a self-inflicted spin around a logic_carousel.
+
+> The problem is the key_question needs to be REFRAMED - to best fit actual_reality.
+
+And the latter text, "encouragement and discouragement", is best fit, to resolve the PERPETUAL_CONFUZION. Exactly becauze, the CONCEPTS are closer to BEST_REFLECT_ACTUAL_REALITY.
+
+### ACTUAL_WAYZ.
+
+The path through the jungle of all_human_phenomena, is dense and rife with ancient_bewilderment - as is to be expected for any mind, born into STRANGE_NATURE.
+
+> Amazingly. Parallel to All_Human_Confuzion the pathz to actual_clarity - alwayz remain!
+
+This is to say, that TEXTZ, or WORDZ, and CONCEPTS, that BEST_REFLECT_ACTUAL_REALITY, are like pathz in the jungle of confuzion - awaiting the mindzeye to find them.
+
+> And these pathz_to_clarity, must alwayz exist as the actual_wayz.
+
+### pathz_to_clarity
+
+> It appears, pathz_to_clarity alwayz exist beyondus, beyond our VIEWZ and FOCUS - as the actual_wayz. Waiting for a mindzeye to decipher_why!
+
+Everything else, is a concept_carousel of perpetual_confuzion.
 
 Simply because we have yet to develop a RESPONSE of pristine_text, necessary to prove the social_charade of perpetual_confuzion - actually_false. 
+
+### 
 
 Additionally the conclusion is so rotten of concept, smelling of both intentional_disception and blissful logic_blindness - that who among us wishes to brave the swamp, and state clearly the twistedness of concepts forced on us all. 
 
