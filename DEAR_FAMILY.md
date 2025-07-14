@@ -2,7 +2,7 @@ Dear family,
 
 If you find this after I die - these are the WORDZ (in this BLOG), thatI left for you (and humanity).
 
-It is a WORD_PUZZLE, build from AI tokenizer, to generate AXI - if you (or anyone) can DECIPHER_WHY!
+It is a WORD_PUZZLE, built from AI tokenizer, to generate AXI - if you (or anyone) can DECIPHER_WHY!
 
 > Witness the power of aWORDZa!
 
