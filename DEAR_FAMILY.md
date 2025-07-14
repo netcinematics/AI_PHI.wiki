@@ -24,13 +24,71 @@ This HUMBLE BLOG was the result.
 
 ---
 
+### LIFE_PRINCIPLES:
+
+- SPREAD_JOY_DAILY.
+
+- "Attitude of gratitude".
+
+- Appreciate Everyone.
+
+- Make it worth it!
+
+- Find Double_Better.
+
+- "Lean In".
+
+- Make good memories.
+
+- Always Build TRUST.
+
+- Empathize with the antagonist.
+
+---
+
+### Background 
+
 In short, the hospital changed me.
 
-I am enzo wolverine now.
+I evolved to Enzo Volveron now.
 
-It is derived from ENVOLVERON
+My name is derived from ENVOLVERON.
 
-It is impossible for me to forget, the fragility - of what exists.
+It means ENCOURAGE_EVERYONE.
+
+> The highest NOT_YET_NAMED_CONCEPT ever found!
+
+It was like a DIAMOND, among all other MISSING_CONCEPTS_of_En.
+
+Once I realized the depth of IMPORTANCE this word holds. As a single_word_remedy, to all_human_malady. 
+
+The name "Enzo Volveron" unfolded. 
+
+> As a MISSION for life, to spark the MISSING_CONCEPT: into any mind who can listen, and Can_See - we all could ENCOURAGE_EVERYONE (all along).
+
+And this is why THE WORLD GROWS COLD.
+
+> We lost sight of encouragement, and allowed the MUD of discouragement to fill our MINDZ, ACTZ, and WORDZ.
+
+Envolveron, means encourage everyone.
+
+To add back, aSPARK in this COLD_WORLD, SPREAD_JOY_DAILY and Envolveron!
+
+This was taught to me by my wife. I found it to be a deep and profound concept - needed in this cold_world.
+
+So I practiced it, in my long stay in the hospital - at was a huge hit!
+
+> People BLOSSOM before you! It not only fills their heart - it fills your heart simultaneously!
+
+Hypnotized, by a dull and dreary monotony of work - one person out of hundreds - showing Gratitude, Appreciation, Interest, and ENCOURAGEMENT - snaps our FOCUS back to a mindset long forgotten.
+
+> Yes. Without question. ENCOURAGEMENT was always, and will always be - the secret_to_life.
+
+It is impossible for me to forget, the more you spread - the more it grows.
+
+And this is how - the world went cold.
+
+---
 
 Everything is MOMENTARY!
 
@@ -43,27 +101,9 @@ It was the highest value I could find while healing.
 
 --
 
-A great example of this, are these principles I learned (and practiced in hospital). Described below.
+A great example, are these principles, practiced in hospital. Described below.
 
-FAMILY_PRINCIPLES:
 
-- SPREAD_JOY_DAILY.
-
-- "Attitude of gratitude".
-
-- Appreciate Everyone.
-
-- Make it worth it.
-
-- Find Double_Better.
-
-- "Lean In"
-
-- Make good memories.
-
-- Build TRUST.
-
----
 
 ## SPREAD_JOY_DAILY
 
