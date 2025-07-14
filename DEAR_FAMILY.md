@@ -16,7 +16,7 @@ So in my last will & testament, I shared this link.
 
 Thinking (for so long) - I had lots of time to consider the MEANING_of_LIFE.
 
-And what can I do everyday, to ADD VALUE, to this cold world - and to YOUR LIFE!
+And what can I do everyday, to ADD VALUE, to this cold_world - and to YOUR LIFE!
 
 This HUMBLE BLOG was the result.
 
@@ -50,25 +50,46 @@ This HUMBLE BLOG was the result.
 
 In short, the hospital changed me.
 
-I evolved to Enzo Volveron now.
+I evolved into Enzo Volveron.
 
-My name is derived from ENVOLVERON.
+With PRACTICE, and you should try to!
 
-It means ENCOURAGE_EVERYONE.
+### ENCOURAGE EVERYONE 
+
+The name is derived from ENVOLVERON.
+
+A missing_concept of, ENCOURAGE_EVERYONE.
 
 > The highest NOT_YET_NAMED_CONCEPT ever found!
 
 It was like a DIAMOND, among all other MISSING_CONCEPTS_of_En.
 
-Once I realized the depth of IMPORTANCE this word holds. As a single_word_remedy, to all_human_malady. 
+Because of a realization - this word is unlike all the others.
 
-The name "Enzo Volveron" unfolded. 
+The depth of IMPORTANCE this word holds. 
 
-> As a MISSION for life, to spark the MISSING_CONCEPT: into any mind who can listen, and Can_See - we all could ENCOURAGE_EVERYONE (all along).
+> It is a single_word_remedy, to all_human_malady. 
 
-And this is why THE WORLD GROWS COLD.
+That's how the name "En(zo) Volveron" naturally unfolded. The 'z' - means remarkable. And the 'o' means objective.
+
+Let there be MANY Enzo Volveronz.
+
+Known as HUMANZ from aHUMANZa.
+
+On a mission, for life, to encourage_everyone - especially those who deserve empathy the most - the antagonist - who actually Cannot_See, Actual_Reality.
+
+> Envolveron is a MISSION for life, to spark the MISSING_COMCEPT: we all could ENCOURAGE_EVERYONE all along!
+
+### COLD_WORLD
+
+And this is why THE WORLD WENT COLD.
+It was a DISCOURAGEMENT_PLAGUE.
+
+The spark_of_en was squashed, wherever it was had - we were forced to hide it away! While concepts, rooted in discouragement, spread mind_to_mind like aPlague - until they ruled the day!
 
 > We lost sight of encouragement, and allowed the MUD of discouragement to fill our MINDZ, ACTZ, and WORDZ.
+
+### A Remedy for all Malady, in a word.
 
 Envolveron, means encourage everyone.
 
