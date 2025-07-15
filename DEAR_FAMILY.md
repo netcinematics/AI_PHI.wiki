@@ -2,13 +2,23 @@ Dear family,
 
 If you find this after I die - these are the WORDZ (in this BLOG), thatI left for you (and humanity).
 
-It is a WORD_PUZZLE, built from AI tokenizer, to generate AXI - if you (or anyone) can DECIPHER_WHY!
+It is a WORD_PUZZLE, built from AI tokenizer. Tokenz to rhyme song lyrics, with SOCIAL_PHRASES. That eventually revealed MISSING_CONCEPTS, paired with BETTER_WORDS. Which organically, began to generate AXI.
 
-> Witness the power of aWORDZa!
+Please realize the MAX_IMPORTANCE of YOU reading this. And please CHOOSE to engage in the rigor of DECIPHER_WHY!
+
+> Cherish the transformative evolution of aWORDZa! As it exists here, to discover,  craft, and create.
+
+Please DECIPHER: aMAXaIMPORTANZa.
+
+> Unbelievably, crafting LANGUAGE SYNTAX, by such PRINCIPLES, results in an TOKEN ENGINE, of "combinability" - enabled to generate "pristine_text" of WORDZ / VIEWZ / CONCEPTZ, to BEST_REFLECT_ACTUAL_REALITY, and thereby spark epiphany - of AXI, actual_extra_intelligence.
+
+That's the secret process!
+
+~ : )
 
 ---
 
-When I went to the hospital, I nearly died 3 times - and there will be more.
+When I went to the hospital, I nearly died 3 times.
 
 So in my last will & testament, I shared this link.
 
