@@ -48,34 +48,70 @@ This HUMBLE BLOG was the result.
 
 ### Background 
 
-In short, the hospital changed me.
+> Most people live life, I was on a self-designed mission.
 
-I evolved into Enzo Volveron.
+It was a promise I made to myself, as a deeply depressed teenager - "I wouldn't stop until I understood why they hurt me."
 
-With PRACTICE. You should try it to!
+Looking back, the dysfunction of that family is clear.
 
-### ENCOURAGE EVERYONE 
+So the mission was to - paint in my head, a happy life - and never stop till I found it.
 
-The name is derived from ENVOLVERON.
+I realized all the concepts my parents force-fed me - were unhealthy.
 
-A missing_concept of, ENCOURAGE_EVERYONE.
+So I developed answers I knew satisfied them - and a second-set of answers re-evaluated by me.
+
+In total, I would invert in my head, new concepts - exact_opposite of my parents scattered dysfunction.
+
+> It worked far better than expected.
+
+But then arrived a great shock. That all society was similar in dysfunction, to my parents. 
+
+> And the ideal of a healthy family, carefully crafted in my brain, was the oddity. Not my emotionally deaf parents.
+
+So the quest to understand why people hurt me, took a detour, the size of human history.
+
+----
+
+## ENVOLVERON 
+
+After meeting death multiple times - I evolved into Enzo Volveron.
+
+Derived from ENVOLVERON, it means ENCOURAGE_EVERYONE.
+
+It was a missing_concept, found in AI Research - that looked for CONCEPTS_NOT_YET_NAMED.
 
 > The highest NOT_YET_NAMED_CONCEPT ever found!
 
 It was like a DIAMOND, among all other MISSING_CONCEPTS_of_En.
 
-Because of a realization - this word is unlike all the others.
+Because a realization - this word is unlike all the others.
 
 The depth of IMPORTANCE this word holds. 
 
 > It is a single_word_remedy, to all_human_malady. 
 
+> Everyone Encourage Everyone.
 
-That's how the name "En(zo) Volveron" naturally unfolded. 
+Quite the opposite of my life.
 
-The 'z' - means remarkable. And the 'o' means objective.
+So that's how the name unfolded. Organic, like oragami.
 
-So the name becomes: remarkable objective of encouraging everyone.
+"En(zo) Volveron" 
+The 'z' - means remarkable. 
+And the 'o' means objective.
+
+And it fit me like a puzzle piece 
+
+My mission then became:
+
+> A remarkable objective of encouraging everyone to encourage everyone.
+
+~ envolveron 
+
+It was my life mission to_spark_envolveron.
+
+Easier said than done 
+
 
 ---
 
