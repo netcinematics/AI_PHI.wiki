@@ -15,3 +15,9 @@ We can_see this phenomena, can be seen as a spectrum, of aSPECTRAZa - between aS
 > With the key points, that we can be mindful of the degree of DYNAMIZM of mind, or relative inability to change. And do not generically PROJECT adaptive_disability, or aSTATICaHumana - on everyone unjustly 
 
 --- 
+
+## PRACTICE aDYNAMa
+
+ Cultivate the ability to change. As exact_opoosite of defeatist_logic: "can't change people"
+
+> CAN_CHANGE_PEOPLE - who care! And "can't change people" who don't care.
