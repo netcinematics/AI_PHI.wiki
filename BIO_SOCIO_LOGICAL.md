@@ -8,9 +8,23 @@ Actual unseen trifecta_of_actz, long referenced within mythology - awaits scient
 
 Actual_Mental_Triad: theory and thought_experiment.
 
+> The Trifecta is: LOGIX across SOCIETY, and by BIOLOGY. 
+
+#### Simple View:
+
+1. LOGIC, can only arise (gradually)
+2. Where BIOLOGY, is capable, and
+3. Where SOCIETY, is conducive.
+
+#### For example
+
+a. Humanity could not develop logic - where the thinkers were eaten by dinosaurs. 
+
+b. Also humanity could not develop logic, if thinkers were bullied or expelled from the tribe... for being accurate 
+
 ___
 
-## Description 
+## Details of problem 
 
 It is a NONVIZABLE existence of some degree of some minds, at some times - therefore cannot be measured - traditionally.
 
@@ -40,7 +54,7 @@ For_Short: aSPARKaDieza
 
 ### TRIFECTA 
 
-The Trifecta is: LOGIX across SOCIETY, and by BIOLOGY. The function appears to only exist when all three align: Faculty, "Reasonance", and FOCUS.
+The function appears to only exist when all three align: Faculty, "Reasonance", and FOCUS.
 
 > When in FLOW_STATE, the trifecta appears to enable aSocioaBioaLogical_Triad. 
 
