@@ -116,6 +116,8 @@ Thereby, we find ourselves in a dilemma, of stalemate, and perpetual_confuzion. 
 
 - aDissaSilenzea
 
+#### giant_machine
+
 Because actually NO ONE LOOKED DEEPLY into the PROBLEM. And once the TRAIN_of_Delusion, got on track - and dominated Solo_Focus.
 
 It becomes impossible for the voice of complex reasoning - to break through the NOISE of the ECHO - in MASS_Social_AMBIGUITY.
@@ -128,5 +130,156 @@ Tragically, the solutions are overlooked daily by EGO. And by those who maintain
 
 Indeed children, welcome to the giant_machine!
 
+### division by NONVIZABLE 
 
-~ : )
+Think of strange_nature, is the answer staring us in the face - but we cannot_see it.
+
+> In our brain. What if the difference in divizion - is by the CONCEPTS in our brain?
+
+It makes sense! Just like in school, we are guided to group with people with the same CONCEPTS/ narrative / disposition and ACTS. It's the brain!
+
+### En_and_Dis
+
+> In sum total, the aEn and Dis. Look how we appear divided - by what we chooze to encourage or discourage.
+
+#### For example: aFOCUS_ABILITY
+
+The (actual) ability to FOCUS on complexity, would divide us, from those who skorn it. If those who cannot_focus, secretly, cannot_see. And feel embarrassed by focus_disability (falsely). Reasonably, discouraged_by_confusion,
+Chooze_Cynicizm, and power_grab, as a reflexive_discourage, DIS_REJECTION - any mention of topic, or ACTZ of exploration of aEn.
+
+> Would we know? Would anyone know?
+
+Others of the same FOCUS - would TRIBE_UP and the DIVISION, is naturally and organically complete.
+
+### A second example: CONCEPT_CASCADE
+
+A separate phenomena occurs with CONCEPTS. Made easy to memorize with this rhyme:
+
+> Where one concept is found, take a look around for three others found around it.
+
+That is the phenomena of how concepts can cascade as we look closer and closer at details.
+
+Now ADD that to the former example - and we get something interesting!
+
+If a group of minds - reject a complex topic. Because they secretly cannot FOCUS on the details, and so instead cynically deny_reality - for the powerful role of endless_dispute - what happens to cascade_of_CONCEPTS???
+
+> AMAZINGLY, any honest study of actual reality produces a cascade of the details - as we zoom in.
+
+### word_salad
+
+But the question here is, what does the defense of falseness do - when there is no actual cascade?
+
+> Is it imagination into word_salad?
+
+What is word_salad: a combination of words, that sound great together, are easy to ECHO in narrative, are ambiguous, so impossible to disprove - and the concepts_beneath_the_words are actually_false.
+
+Why is this important?
+
+> Because, it appears we also naturally divide - by the words we echo!
+
+### all together now
+
+1. The level_of_focus determines what comes into mind as:
+  ✓ high or low complexity 
+
+2. Resulting in CONCEPTS stored in PLASTICITY - of high or low fidelity.
+
+3. And a TRIBE_UP, socially, by words we understand. Concepts we don't understand. And a narrative we chooze to memorize and ECHO!
+
+4. Then engage in endless_dispute, where CONCEPTS - do not make sense to either mind. 
+
+5. Small artifacts, as "social phrases" cherry picked from a much bigger network of high or low fidelity concept_trees. Nonsensical to most people!
+
+> Is this how we find ourselves divided?
+
+Self assembled tribes. Determined by common_mind. Where high and low fidelity of CONCEPTS (or CONCEPTZ). Embed in PLASTICITY. Governed by a focal_doorway. Blocks out alternative focus. And forces a Choice. Of social_narrative, to ECHO, of the only concept_trees we can understand?
+
+### non_vizable_mechanizm
+
+> Is it a NON_VIZABLE_MECHANIZM in strange_nature that we have yet to articulate?
+
+Something complex, in strange_nature, that many minds - actually_cannot_see.  
+
+Mechanizm_of_Human_aDIVIZa
+1. level_of_focus, that sets the
+2. fidelity_of_concepts, is match to 
+3. choice_of_concept_tree, with
+4. Words we understand/remember, to
+5. Tribe_up in Social Groups, where
+6. We add more fact or falz to ECHO.
+7. Shout artifacts to minds 
+8. that don't care, do not understand,
+9. And never change minds.
+10. Hallmark is endless_dispute around perpetual_confusion.
+
+#### patchwork_logic
+
+> Reality is too complex, for most minds - to spend time to DECIPHER. 
+
+There is a faster way! Patchwork_logic.
+
+Quick guesses, to keep money rolling in. Then patch over mistakes, with more guesses. To keep the wheels turning and the heads spinning. Two weeks later, if the topic comes up - blame the questioner - for misunderstanding.
+
+Apparent weaving of conceptual web of logic - with no escape but confusion.
+
+It perplexes the individual. Then with their voice and opinion - perplexes the the group. Causing tribe_up escalation.
+
+And a podium for a voice, of these new actually_false_revelstions. Someone who must argue as cynic or antagonist, against actual_reality. 
+
+That no one can_see as sensible - because the concepts are actually_not_sensible.
+
+In defense_of_falseness, confidently, presented as word_salad. So ambiguous, it is impossible to disprove. But made of words, AND SOCIAL_PHRASES, familiar to similar minds, who are convinced by the falseness. And inspired to cheer for this insight - that is myth. And echo the monotone_lohic to the perplexed.
+
+Sending the thinkers in a scurry, to double check themselves. 
+
+And to waste brain energy, trying to make_sense_of_senselessness. 
+
+Then waste time - trying to figure out WORDS to clarify the OVERSIGHT.
+
+Carefully crafted, only to fall on deaf ears - for minds who never actually cared to know the clarity anyway!
+
+> Ironic senselessness, for the wize is now the fool - for not guessing the conceptual_rug_pull.
+
+As the actual_wize_minds are now dragged into a focus of debating disclatity - as a distraction - from their clear VIEWZ of actual_reality.
+
+Suddenly arguing among themselves about what is real. While the cynics who never knew - and don't care to try - seize power with simple phrases - that dismiss the confusion (they cauze).
+
+Meanwhile, all ACTS of falseness must produce perpetual_confuzion and endless_dispute.
+
+> A facade_of_falseness, in spinning carousel_of_confuzion - get trapped in the house_of_mirrors, in the carnival_of_dilluzions. 
+
+As root_cauze, the hallmark symptoms of this conceptual disaster, can be identified as:
+
+> endless_dispute around perpetual_confuzion.
+
+Look for that to know you've been tricked long ago, by clown_show. 
+
+Designed to distract focus. And install a carousel_of_bewilderment. 
+
+> Specifically, to keep everyone guessing, and nobody knowing.
+
+Trapped in this hall_of_mirrorz we all experience 
+
+While lackeys are installed at every level of power, so that actual_reality is rewritten, not by science and factz - but by anything they choose to fill the concept ot TRUTH.
+
+
+## CONCLUSION 
+
+Our brains divide us.
+
+Our minds divide us.
+
+Our level of focus divides is.
+
+Our CONCEPTS divide us.
+
+Our views divide us
+
+Our ACTZ divide us.
+
+Our tribes divide us.
+
+Our competitiveness divides us.
+
+Our words divide us.
+
