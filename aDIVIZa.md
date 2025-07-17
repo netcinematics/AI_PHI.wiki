@@ -92,5 +92,41 @@ And the root_cauze of social_divizion, like bias, stigma, bullying, and war - ap
 
 > Think about it! CONCEPT_NOT_in_MIND.
 
+Example: we do this in schools! We DIVIDE the kids into grades. Then we DIVIDE the labor by jobs.
+
+The whole system seems predicated by division. Yet we are observably perplexed. When this giant_machine - forces into our PLASTICITY, an unfixable glitch - of over_divizion?
+
+We are silent? This aTaboo? And there is Nzo_REMEDY? 
+
+> To this day, this is a tragic human PHENOMENA: aTragicaPhenomza.
+
+### No REMEDY 
+
+> We can't possibly solve a problem, if we do not yet have the WORDS - to correctly articulate reality.
+
+Thereby, we find ourselves in a dilemma, of stalemate, and perpetual_confuzion. Typified by the Hallmark ACTZ of:
+
+- actual false ambiguous solutions,
+
+- bias and stigma, as
+
+- aStigmatza, 
+
+- aBiazaCharadea,
+
+- aDissaSilenzea
+
+Because actually NO ONE LOOKED DEEPLY into the PROBLEM. And once the TRAIN_of_Delusion, got on track - and dominated Solo_Focus.
+
+It becomes impossible for the voice of complex reasoning - to break through the NOISE of the ECHO - in MASS_Social_AMBIGUITY.
+
+> Where simple answers, in complex situations, are actually_false - but they sound so good! We cannot help but ECHO them like a parrot - to gain POWER over a thinker, and instantly distract and diffuse - the burdensome ACTZ of curiosity and cognitive evaluation.
+
+Tragically, the solutions are overlooked daily by EGO. And by those who maintain power. Who appear REQUIRED to reject complexity out-of-hand. So that the perplexing confusion - can be reduced, to a singular, ambiguous word - for the BOSS (for their financial report).
+
+> Where human wizdom dissolves to sand, and washed away, with a downpour of ECHO_LOGIC, to the gutter, beneath all awareness - actually lost to time, and no one notices the cyclic tragedy!
+
+Indeed children, welcome to the giant_machine!
 
 
+~ : )
