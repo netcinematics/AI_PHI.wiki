@@ -8,7 +8,11 @@ Find more on this token in WORDMATHZ.
 
 ## Actual division of people 
 
-There is an observable human phenomena, that we all see implicitly - but rarely (if ever) speak about 
+> WHY?!?
+
+An observable human phenomena, that we all can_see - but rarely (if ever) speak about. Why?
+
+It is the actual (natural) phenomena - of how & WHY we divide ourselves. Simplified to singular_reference with this beauty: aHumanaSocioaDivizaPhenomza.
 
 > This paper speaks to the taboo topic that current society seems to fight around (daily) - but rarely - is seen asking: WHY IS THIS HAPPENING?
 
