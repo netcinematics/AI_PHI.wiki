@@ -1,18 +1,16 @@
-# BIO_SOCIO_LOGICAL
+# aTRIADZa 
 
-~ aTRIADZa 
+A triad appears, in theory, of a BIO_SOCIO_LOGICAL. That is to say:
 
-Actual unseen trifecta_of_actz, long referenced within mythology - awaits scientific articulation.
+> LOGIC, seems impossible without a BIO and SOCIO, and of generation of LOGICAL.
 
-> For_long aMENTaTRIADZa or aTRIADZa for_short.
+Actual unseen trifecta_of_actz to result in aLOGIXa.
 
-Actual_Mental_Triad: theory and thought_experiment.
-
-> The Trifecta is: LOGIX across SOCIETY, and by BIOLOGY. 
+> Like aMENTaTRIADZa or aTRIADZa, this is how to unlock_logix. As a theory and thought_experiment.
 
 #### Simple View:
 
-1. LOGIC, can only arise (gradually)
+1. LOGIC, will only arise (gradually)
 2. Where BIOLOGY, is capable, and
 3. Where SOCIETY, is conducive.
 
@@ -21,6 +19,36 @@ Actual_Mental_Triad: theory and thought_experiment.
 a. Humanity could not develop logic - where the thinkers were eaten by dinosaurs. 
 
 b. Also humanity could not develop logic, if thinkers were bullied or expelled from the tribe... for being accurate 
+
+c. To unlock_logic, alignment of this "trifecta" might be a necessary minimum. 
+
+#### unlock logic
+
+First, an ancient_logic, with a basis in ACTUEALITY - separate of aDistorteality.
+
+Second, a biologic mind, capable of seeing what was accurate, previously, and comparing it to what exists before us. Then with a spark_of_epiphany, adds a new_ACTUEALITY to the puzzle!
+
+Third, with such a JOY_of_epiphany, this mind runs to peers, mentors, teachers with this delicate tiny spark.
+
+And likely witness, a SECOND PHENOMENA - the unbelievable, RIGID OBLIVIOUSNESS of the common human mind.
+
+And the tragic death of a spark, where most minds never even notice!
+
+#### aSocioaSelfDistructicUs
+
+Here, bare witness to aSOCIOa, destroying the tiny spark. 
+
+Again and again, by ego, arrogance, or actual stupidity.
+
+ To Explain_Away the new_ACTUEALITY, with easy, low effort, thoughtless: reject_out_of_hand, and without_a_second_thought. 
+
+> Left in SILENCE - a Concept is Distroyed. Forgotten. Lost.
+
+Clear, aSOCIOaDistructicUs and we never_notice!
+
+> Look how ancient history until now - has more minds that willing to aKillaSparka, than aCultivataSparka!
+
+Therefore, for a spark_of_epiphany to survive - it must be surrounded by cultivators_of_concept, NOT by killers_of_thought.
 
 ___
 
