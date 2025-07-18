@@ -1,4 +1,6 @@
-# ANTI_HEROIZM
+# aDissaHeroza 
+
+ANTI_HEROIZM
 
 In current culture, a CONCEPT flowz from mind_to_mind, called ANTI_HEROIZM. 
 
