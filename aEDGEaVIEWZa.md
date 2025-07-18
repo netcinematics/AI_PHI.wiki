@@ -1,4 +1,4 @@
-# aEDGE_of_aVIEWZa
+# aEDGEaVIEWZa
 
 Means: Actual EDGE of VIEW. It is a metaphorical mechanism, to track, all concepts in existence - that are within views, and also aBeyondUs. Or with humility and forgiveness of strange_nature - naturally concepts_out_of_view.
 
