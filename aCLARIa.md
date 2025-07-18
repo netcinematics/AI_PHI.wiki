@@ -49,11 +49,27 @@ Within strange_nature, we see many perplexing things.
 > Our imagination wants to jump forward, and link observations to:
 PRIOR THOUGHT, PERSONAL GAIN, or to EGO - but all of those are LOGIC_FLAWZ, where disreflective_of_actueality.
 
-So it is clear, actial_clarity must be crafted in a different way than all_human_history - else we would have it already (we don't).
+So it is clear, actual_clarity must be crafted in a different way than all_human_history - else we would have it already (we don't).
 
-#### ENGINE_of_CLARITY
+### ENGINE_of_CLARITY
 
-Aperture, Acuity, PLASTICITY, Frequency.
+> How is it, that humans gain clarity of strange_nature, or shut it out - in favor of actual_falseness.
+
+It is a Theory_of_Minds_Eye
+
+## aTheoryaMINDZaEYEa
+
+> The Theory_of_Minds_Eye, is a quest to: Describe how the mind CAN_SEE a epiphany or CONCEPT or CANNOT_SEE it.
+
+This is a perplexing puzzle for all_time, and it appears we have an advancement using aMindzEyea.
+
+In this thought_experiment, we use the VOCABULARY: 
+
+> Aperture, Acuity, PLASTICITY, Frequency.
+
+For the actual act of mind seeing something accurately in STRANGE_NATURE.
+
+#### APERTURE_of_aMindzEyea
 
 Double Theory
 Triad Theory
