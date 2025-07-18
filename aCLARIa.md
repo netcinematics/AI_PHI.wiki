@@ -55,27 +55,5 @@ So it is clear, actual_clarity must be crafted in a different way than all_human
 
 > How is it, that humans gain clarity of strange_nature, or shut it out - in favor of actual_falseness.
 
-It is a Theory_of_Minds_Eye
-
-## aTheoryaMINDZaEYEa
-
-> The Theory_of_Minds_Eye, is a quest to: Describe how the mind CAN_SEE a epiphany or CONCEPT or CANNOT_SEE it.
-
-This is a perplexing puzzle for all_time, and it appears we have an advancement using aMindzEyea.
-
-In this thought_experiment, we use the VOCABULARY: 
-
-> Aperture, Acuity, PLASTICITY, Frequency.
-
-For the actual act of mind seeing something accurately in STRANGE_NATURE.
-
-#### APERTURE_of_aMindzEyea
-
-Double Theory
-Triad Theory
-Quatorza Theory
-
-
-
-
+It is a Theory_of_Minds_Eye.
 
