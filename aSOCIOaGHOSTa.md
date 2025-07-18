@@ -12,6 +12,4 @@ Find aSocioaClaria on a page, but not so much in current default mode.
 
 ## 
 
-Aperture, Aptitude, Frequency.
-
 aSocioaGhosta
