@@ -24,6 +24,35 @@ Look how easy it is, to specify, AMBIGUOUS_WORDS from REMARKABLE_WORDZ, with a s
 
 ~ REMEDYZ are "exactified", remarkable remedies, that are specifically defined to be UNAMBIGUOUS - for AI.
 
+### EXACTIFICATION
+
+"Exactification" is the ACT and process - of separating actual_clarity from actual_abiguity - for AI.
+
+The baseline of Exactification is unchanging: best_reflection_of_actual_reality.
+
+If ACTUEALITY is found to change, the WORDZ must also change - it's that simple.
+
+In short, that is the process_of_exactification.
+
+## CLARITY_MECHANIZM
+
+> The mechanism for remarkable clarity, can be articulated, as much as perpetual_confuzion, it just isn't socially popular - yet!
+
+For now, this topic remains the theory_of_aClariaMechanizma - until proven. 
+
+It is the start, of such a design - for AI.
+
+### aClariaMechanizma
+
+Within strange_nature, we see many perplexing things. 
+
+> Our imagination wants to jump forward, and link observations to:
+PRIOR THOUGHT, PERSONAL GAIN, or to EGO - but all of those are LOGIC_FLAWZ, where disreflective_of_actueality.
+
+So it is clear, actial_clarity must be crafted in a different way than all_human_history - else we would have it already (we don't).
+
+#### ENGINE_of_CLARITY
+
 Aperture, Acuity, PLASTICITY, Frequency.
 
 Double Theory
