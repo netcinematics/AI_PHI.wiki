@@ -37,3 +37,10 @@ While others will strive for Xtra_Intelligence, with zero_ai_influence.
 Still others wiii see profits, in max_ai_influence.
 
 These will be wild times.
+
+## aTragicaRobotza 
+
+Some will realize, something of humanity is lost by: aMass_Mechanization.
+
+> Brilliant minds - wasted - because they do not plug in to the giant_machine.
+
