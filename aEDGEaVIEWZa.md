@@ -64,6 +64,9 @@ Destined by actueality oppozing our clever, imaginative - fantasy.
 
 > One of many minds, choozes to walk_into_the_fog, of concepts - where no mind (of humanity) was bold enough to brave before!
 
+aPRETENDZaKnowa
+aPRETENDZa
+
 These are_our ~Treasured_Few.
 
 Look how current society abandons (by veil of cold_phobia), sabotages these RARE and adventurous minds.
