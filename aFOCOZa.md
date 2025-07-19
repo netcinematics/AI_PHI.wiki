@@ -42,3 +42,7 @@ APolyaFocoa
 
 aHyperaFocoa
 
+aDOUBLaFOCOa
+
+aSECONDaFOCOA
+
