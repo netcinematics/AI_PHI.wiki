@@ -59,3 +59,41 @@ The problem again, is an overwhelming myriad of complexity.
 > Where on one hand, we are limited at understanding the natural problem - and on the other hand, face BLOX of logic, placed as encoded answers (socially, and in ourselves) - that are actually false.
 
 Third, the WORDS required to dispell the perpetual_confusion, are extra difficult to sequence. Under false social force. And therefore historically abandoned - by false social condemnation.
+
+While in actual_reality, the overwhelm of social mind into perpetual_confuzion - is blizzard, of a myriad of flawz, as root_cauze. 
+
+#### myriad of flawz
+
+The problem now appears reduced to words.
+
+> All problems, appear to reduce - to more accurate words. As the solution seems always - better WORDS - to best_reflect_actual_reality 
+
+#### all_human_confuzion
+
+In the case of all_human_confuzion, it appears we await a solution, as large as mathematics, scientific method, or the industrial revolution.
+
+And AI will be the logic medium.
+
+Because logic flaws exist in such a numerous state of variation - that NO ONE has yet to ONTOLIGIZE them (correctly) yet.
+
+Yes. We have attempts made historically, but they are:
+
+1  INCOMPLETE by OMISSION 
+
+2. Lacking principles of convention
+
+3. Scattered in AMBIGUITY 
+
+4. Causing more confusion than clarity
+
+5. Abandoned in VOCABULARY as obsolete
+
+6. Only used by the disingenuous to force power over others not clearly informed by the insider jargon.
+
+> Let's face it. Our vocabulary - it's a giant_mess!
+
+Tangled in our own AMBIGUITY, with no escape ladder, out of the mud of our own making - for life 
+
+A lifetime sentence - of perpetual_confuzion. Is the exact limit, artificially set by society - upon the biological acuity of the human mind 
+
+
