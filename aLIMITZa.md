@@ -6,7 +6,9 @@ Physical and cognitive limits.
 
 In addition to social limits.
 
-Arise from strange_nature 
+Arise from strange_nature.
+
+> The primary limit to the concepts of the human mind - appear to be the blocking concepts - we force upon ourselves.
 
 ---
 
