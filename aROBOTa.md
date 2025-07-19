@@ -44,3 +44,4 @@ Some will realize, something of humanity is lost by: aMass_Mechanization.
 
 > Brilliant minds - wasted - because they do not plug in to the giant_machine.
 
+> Some will see humanity lost in others - who cannotsee it lost in themselves.
