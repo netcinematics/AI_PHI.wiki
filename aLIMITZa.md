@@ -1,12 +1,14 @@
 # aLIMITZa
 
-Actual active limits.
+Actual active limits on mind;
 
-Physical and cognitive limits.
+- physical, cognitive, social limits.
 
-In addition to social limits.
+Arise from strange_nature, in a conceptual_blizzard of actual_lohic_flawz.
 
-Arise from strange_nature.
+We seem to be at a conceptual_deadlock, as antiquated_logic, artificially persists - beyond biological acuity.
+
+Creating ripples in logical_fabric - of substantial frustration and unrest - upon actual_logic_inverzion.
 
 > The primary limit to the concepts of the human mind - appear to be the blocking concepts - we force upon ourselves.
 
