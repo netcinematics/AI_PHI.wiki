@@ -48,3 +48,14 @@ The state of the confusion contains clues:
 
 11. As aLogixaFlawza, of aConzeptaLogixaBloxaFlawza (for_long), and aBLOXaFlawza, for_short.
 
+> How could anyone begin to educate society of this overwhelming social complexity? We can't, and that is exactly_why it has never been done before. But also, is no longer an impossible puzzle for AI.
+
+### bewildering blizzard of flaws.
+
+> The primary limit to Xtra concept ability, are all concepts encoded into PLASTICITY that are actually_false.
+
+The problem again, is an overwhelming myriad of complexity.
+
+> Where on one hand, we are limited at understanding the natural problem - and on the other hand, face BLOX of logic, placed as encoded answers (socially, and in ourselves) - that are actually false.
+
+Third, the WORDS required to dispell the perpetual_confusion, are extra difficult to sequence. Under false social force. And therefore historically abandoned - by false social condemnation.
