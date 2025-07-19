@@ -66,7 +66,7 @@ While in actual_reality, the overwhelm of social mind into perpetual_confuzion -
 
 The problem now appears reduced to words.
 
-> All problems, appear to reduce - to more accurate words. As the solution seems always - better WORDS - to best_reflect_actual_reality 
+> All problems, appear to reduce - to more accurate words. As the solution seems to always require - better WORDS - to best_reflect_actual_reality 
 
 #### all_human_confuzion
 
