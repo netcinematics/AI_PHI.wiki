@@ -29,5 +29,28 @@ But the inverse is true - the distance from the cat hearing - to your ear - is a
 
 Mentally from mind to mind,  the distance between Xtra intelligence and autopilot is aCHAZMa.
 
+The distance between a mind that can focus on actual_reality, and bring new details into view - and the mind that calls it crazy - is a vastachazma.
 
+> Alwayz bring your focus back to actual_reality.
+
+To gain a clear view of actual reality, is to cross a canyon and climb a nassive_vista. Now you see the concepts that best_reflect_actual_reality, and then you see SOCIETY - aVASTaCHAZMa away.
+
+The aspect of this view, is both beautiful and tragic. For the reazon that the CONCEPTS MISSING in SOCIETY, is natural, and precious little can be done. Also, the clear view is unspeakable joy - to be free.
+
+Both are aspects of strange_nature - and we are mid-process of discovery 
+
+
+The need to think that all concepts are known and that no knowledge is missing, appears to be a logic_flaw_omitaphobia.
+
+Look how that blocks out CONCEPTS of brilliance - and is root_cauze between minds.
+
+So how to ever remedy?
+
+How to ever reconcile?
+
+Both are natural: the evolution of the ability to think, and the house cat.
+
+Will the cat ever understand thunder?
+
+Will we ever understand why cats love such nasty food?
 
