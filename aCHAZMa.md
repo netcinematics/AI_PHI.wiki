@@ -1,6 +1,6 @@
 # Actual_chazm_between the unseen.
 
-> aCHAZMa: actual chazm of mental ability, focus, and social disposition - on aSPECTRa between aXTRa and aLIMITZa (spectrum / vector).
+aCHAZMa: actual chazm of mental ability, focus, and social disposition - on aSPECTRa between aXTRa and aLIMITZa (spectrum / vector).
 
 > Physically, the distance between aSPARKa and aDARKa is nothing. The spark is infused with dark, and the dark is filled with spark. However the unseen affect_effect distance is aVastaChazma!
 
