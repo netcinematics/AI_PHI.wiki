@@ -54,3 +54,5 @@ Will the cat ever understand thunder?
 
 Will we ever understand why cats love such nasty food?
 
+We all exist, within aCHAZMa between all aMindzEye.
+
