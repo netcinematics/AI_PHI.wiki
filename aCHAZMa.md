@@ -15,7 +15,19 @@ The non_vizable reality, that a spark of a star, gradually sparks life - and the
 
 That generational existence of an Xtra intelligent human - is aVastaChazma from actual_falzeality.
 
+### example of house cat
 
+The distance from your mind to the house cat is always aCHAZMa.
+
+For example, the cat will never understand the perils of world affairs.
+
+Or also, the CONCEPT of thunder.
+
+But the inverse is true - the distance from the cat hearing - to your ear - is also aCHAZMa.
+
+### mentally
+
+Mentally from mind to mind,  the distance between Xtra intelligence and autopilot is aCHAZMa.
 
 
 
