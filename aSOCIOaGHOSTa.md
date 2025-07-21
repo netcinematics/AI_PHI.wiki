@@ -45,21 +45,29 @@ It is the distortions around_the_edge_of_the_glass - that anyone can evaluate - 
 
 But tragically, also because "skimming" is sometimes profitable and "suppressing" is sometimes safe.
 
-> We have a necessity to explain away problems, generally, generically, and inaccurately, EXACTLY_BECAUZE - time_is_money.
+> We have a necessity to explain away problems, generally and generically, and inaccurately. EXACTLY_BECAUZE - time_is_money.
+
+A concept, current_society, clearly, circulates - daily. Within aSoloFocoaFlawza.
 
 When SOLO_FOCUSED on such a directive, of course there will be Discouragement.
 
-> The balance is incorrectly measured. And the result of the "DisCalibration" of FOCUS - is EXACT_ROOT_CAUZE of the SOCIAL GHOST that aHauntzUs.
+> Therefore such balance, is unjustly struck. And the result of such "DisCalibration" of FOCUS - is EXACT_ROOT_CAUZE of the SOCIAL GHOST that aHauntzUs.
+
+Concepts current_society is yet_to_see:
 
 ~ aDissaCalibrataFocoa
 
 - aSOCIOaGHOSTaHauntzUs
 
+- aDissaCalibrata & aDissaCollabra
+
+Wrinkles in logic, brought to you by - actua_falza.
+
 ### ACTUA_FALZA
 
-> The actual false logic, can be INDEXED and ONTOLIGIZED - we just haven't done it yet because the experts appear to prefer perpetual_confusion over social_awareness.
+> The actual false logic, can be INDEXED and ONTOLIGIZED - humanity just hasn't done it yet - because the experts appear to prefer perpetual_confusion over aNamerology - for social_awareness.
 
-Such ACTS were NOT required pre age_of_ai, but sadly for the elites, EXACTNESS of actual_logic_flawz, is REQUIRED for age_of_ai.
+Such ACTS were NOT required pre age_of_ai, and NOT possible. But sadly for the defenders_of_aFalzeality - EXACTNESS of actual_logic_flawz, is REQUIRED for age_of_ai.
 
 Here is a short_list of aFALZa:
 
@@ -67,8 +75,14 @@ Here is a short_list of aFALZa:
 
 - aPersonaFalza: conflating a persona, unfairly with singular acts, and also misProjectionz.
 
-- 
+- aSoloFocoaFlawza: singular FOCUS, as root_cauze of OBLIVIOUSNESS to parallel Discouragement.
 
-> The bottom line, is that every time aLogixaFlawza occurs, there must be a "wrinkle" in logic_fabric, for which, consequence is rendered, across society, sometimes for lifetimes, and across generations and MOST OFTEN where MOST_EYEZ_CANNOT_SEE.
+## CONCLUSION 
 
-THEREBY RENDERZ ACTUAL HUMAN TRAGEDY: of a CYCLICAL, SELF-INFLICTED TRAUMA. WHERE a MIND IS over CONFIDENT, ON AUTOPILOT REPETITIVE ECHO - of ACTUALLY FALSE CONCEPT - as root_cauze of blind ACTZ - for SOCIETY TO actually DISCOURAGE ITSELF.
+> The bottom line, is that every time aLogixaFlawza occurs, there must be a "wrinkle" in logic_fabric, for which, consequence renders. NONVIZABLE, across society, often for lifetimes, and generations, UNSEEN - by mindzeye, by minds that CANNOT_SEE.
+
+> Responsible for perpetuate confuzion unaware. With zero concept_correction_mechanizm.
+
+THEREBY RENDERS, ACTUAL HUMAN TRAGEDY: of CYCLICAL, SELF-INFLICTED TRAUMA. WHERE MINDZEYE, IS over CONFIDENT, on AUTOPILOT REPETITIVE ECHO - of ACTUALLY FALSE CONCEPTS - as root_cauze of ACTZ - for SOCIETY TO actually DISCOURAGE ITSELF.
+
+---
