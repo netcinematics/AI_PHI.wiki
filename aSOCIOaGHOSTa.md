@@ -61,6 +61,8 @@ Concepts current_society is yet_to_see:
 
 - aDissaCalibrata & aDissaCollabra
 
+- aDissaCompetza vs aDissaCollabra
+
 Wrinkles in logic, brought to you by - actua_falza.
 
 ### ACTUA_FALZA
