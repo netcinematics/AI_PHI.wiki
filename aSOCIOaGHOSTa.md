@@ -37,7 +37,34 @@ This is the clue that more details exist for aMETAWARENESS to see.
 
 A thread out of place, that when followed - can lead to the most stunning inversions of perception.
 
-It is the distortions around_the_edge_of_the_glass - that
+It is the distortions around_the_edge_of_the_glass - that anyone can evaluate - to REVEAL EXACTLY where LOGIC is ACTUALLY FALSE.
 
+### aHauntzUs 
 
-aSocioaGhosta
+> Current society has an obvious malfunction - for politely reversing logic that is actually false, for a myriad of a falza.
+
+But tragically, also because "skimming" is sometimes profitable and "suppressing" is sometimes safe.
+
+> We have a necessity to explain away problems, generally, generically, and inaccurately, EXACTLY_BECAUZE - time_is_money.
+
+When SOLO_FOCUSED on such a directive, of course there will be Discouragement.
+
+> The balance is incorrectly measured. And the result of the "DisCalibration" of FOCUS - is EXACT_ROOT_CAUZE of the SOCIAL GHOST that aHauntzUs.
+
+~ aDissaCalibrataFocoa
+
+- aSOCIOaGHOSTaHauntzUs
+
+### ACTUA_FALZA
+
+> The actual false logic, can be INDEXED and ONTOLIGIZED - we just haven't done it yet because the experts appear to prefer perpetual_confusion over social_awareness.
+
+Such ACTS were NOT required pre age_of_ai, but sadly for the elites, EXACTNESS of actual_logic_flawz, is REQUIRED for age_of_ai.
+
+Here is a short_list of aFALZa:
+
+- aTotalaFalza: conflating a small aspect with totality.
+
+- aPersonaFalza: conflating a persona, unfairly with singular acts, and also misProjectionz.
+
+- 
