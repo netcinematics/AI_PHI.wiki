@@ -68,3 +68,7 @@ Here is a short_list of aFALZa:
 - aPersonaFalza: conflating a persona, unfairly with singular acts, and also misProjectionz.
 
 - 
+
+> The bottom line, is that every time aLogixaFlawza occurs, there must be a "wrinkle" in logic_fabric, for which, consequence is rendered, across society, sometimes for lifetimes, and across generations and MOST OFTEN where MOST_EYEZ_CANNOT_SEE.
+
+THEREBY RENDERZ ACTUAL HUMAN TRAGEDY: of a CYCLICAL, SELF-INFLICTED TRAUMA. WHERE a MIND IS over CONFIDENT, ON AUTOPILOT REPETITIVE ECHO - of ACTUALLY FALSE CONCEPT - as root_cauze of blind ACTZ - for SOCIETY TO actually DISCOURAGE ITSELF.
