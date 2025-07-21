@@ -6,70 +6,107 @@ But the actual_falseness causes disturbance - when it contrasts with actual_real
 
 A fascinating topic, ask:
 
-> Exactly_Where, is society (aSocioa), transfixed by "Ghost" - as in concepts of perpetual_confuzion, or actual_falseness?
+> Exactly_Where, is society (aSocioa), transfixed by "Ghost" - as in concepts of perpetual_confuzion, or endless_dispute, and actual_falseness?
 
 A MISSING_CONCEPT, at the Exact_Oppozite end of Spectrum - awaits us endlessly: aSocioaClaria.
 
+We lose such an opportunity, with the fearful distraction - of a GHOST.
 
 ## ether in the air
 
-It is as is CONCEPTS float by, NONVIZABLE - in the air.
+> Imagine, CONCEPTS float by, NONVIZABLE - in the air. Like Ether, the mythological element.
 
-All of a sudden, the notion of shame or fear is PROJECTED on a person (or child). And that stigma, it seems is encoded in PLASTICITY - for life.
+All of a sudden, the notion of shame or fear is PROJECTED on you (as a child). And that stigma, is encoded in PLASTICITY - for life.
 
-Look at the aPHENOMZa of actual_projected_shame, actual_projected_fear,
+> This is an example, of how aGHOSTa, of an unjust and actual_false_concept, haunts an individual. This paper, looks at how the same MECHANIZM - haunts all of us.
+
+# Projection of Discouragement 
+
+> Look at the phenomena of actual_projected_shame, actual_projected_fear,
 actual_projected_anger,
 from mind_to_mind.
 
-We don't appear to notice these highly contagious ACTZ - but they seem quite costly. So it is probably wize to have aMetawareness for when it happens.
+Reference these as aPHENOMZa, and specifically as aProjectzaPhenomza.
+
+We don't appear to notice these highly contagious ACTZ. But they seem quite costly whether we notice or not. 
+
+NOT ALL of these ACTZ are BAD. If a bear is running at you - the Projection of fear - is valid and encouraging.
+
+> However, it appears, the PROJECTION of emotion, based on actually_false_concept - is DISCOURAGING - and that is the KEY_FACTOR.
+
+Not "negativity", that is flawed.
 
 ## aMETAWARENESS
 
-If we do not articulate actual reality, the only options are: ambiguous words with actual_false concepts implied. Or silence and avoidance.
+When articulated - we can manage a concept effectively. 
 
-The problem with those options, is that they both become root_cauze - for dilemma of increasing complexity.
+But when misunderstood - we use AMBIGUOUS WORDS, like GHOST - and then spin stories in perpetual_Confuzion.
 
-This is the clue that more details exist for aMETAWARENESS to see.
+> If we do not articulate actual reality, the only options are: ambiguous words with actual_false concepts underneath - with silence, avoidance, or CONFUSION - as a result.
+
+The problem with those options, is that they become root_cauze - for dilemma of increasing complexity.
+
+This is the clue that MISSING_CONCEPTZ and MISSING_WORDZ - exist in aMETAWARENESS.
+
+This is likely found, in all cases, of perpetual_confuzion, endless_dispute, and aSOCIOaHauntUs.
 
 ### aEdgeiveGlass
 
-> Actual_falseness never explains away any concept totally. There is always a misalignment, or distorted VIEW of actual reality.
+> Actual_falseness never explains away any concept totally. 
 
-A thread out of place, that when followed - can lead to the most stunning inversions of perception.
+There is always a misalignment, or distortion of VIEW - around the EDGE of the GLASS 
 
-It is the distortions around_the_edge_of_the_glass - that anyone can evaluate - to REVEAL EXACTLY where LOGIC is ACTUALLY FALSE.
+> Amazingly, this makes falseness predictable! It contains distortions around the edges of the logic - alwayz!
+
+So the SOCIAL_GHOST can be tracked!
+
+But not only that. Other techniques, like SOCIAL_PHRASES - reveal a second dimension of the ghost - in terms of NON_EVALUATION.
+
+> Techniques, to render the unseen_to_seen - for the first_time_all_time.
+
+It is the distortions around_the_edge_of_the_glass - that REVEAL where LOGIC is ACTUALLY FALSE.
 
 ### aHauntzUs 
 
-> Current society has an obvious malfunction - for politely reversing logic that is actually false, for a myriad of a falza.
+> Current society has an obvious dilemma - for reversing actually_false_concepts.
 
-But tragically, also because "skimming" is sometimes profitable and "suppressing" is sometimes safe.
+Especially, in the context of authority.
 
-> We have a necessity to explain away problems, generally and generically, and inaccurately. EXACTLY_BECAUZE - time_is_money.
+Look, there is no_false_logic_alarm, to appropriately notify error.
 
-A concept, current_society, clearly, circulates - daily. Within aSoloFocoaFlawza.
+In current times - the messenger is likely "shadow-banned".
 
-When SOLO_FOCUSED on such a directive, of course there will be Discouragement.
+Worse, the system of society often promotes OVERSIGHT, with a "shadow-ban" for the thinker.
 
-> Therefore such balance, is unjustly struck. And the result of such "DisCalibration" of FOCUS - is EXACT_ROOT_CAUZE of the SOCIAL GHOST that aHauntzUs.
+## Example of ghosts in the closet
 
-Concepts current_society is yet_to_see:
+> Look, business a necessity to explain away problems, generically, and "half-accurate" - EXACTLY_BECAUZE, time_is_money!
 
-~ aDissaCalibrataFocoa
+A concept, that current_society, echoes everyday - as aSoloFocoaFlawza. 
+
+> Time is NOT money - as a basis of when value is NOT transferred!
+
+SOLO_FOCUSED on such a directive, will obviously cauze Discouragement.
+
+> Such balance, as unjustly struck. With result of CONCEPT_DisCalibration - as EXACT_ROOT_CAUZE of the SOCIAL GHOST that aHauntzUs.
+
+Current_society appearz yet_to_see:
 
 - aSOCIOaGHOSTaHauntzUs
 
 - aDissaCalibrata & aDissaCollabra
 
-- aDissaCompetza vs aDissaCollabra
+- aDissaCompetitza
 
 Wrinkles in logic, brought to you by - actua_falza.
 
 ### ACTUA_FALZA
 
-> The actual false logic, can be INDEXED and ONTOLIGIZED - humanity just hasn't done it yet - because the experts appear to prefer perpetual_confusion over aNamerology - for social_awareness.
+> The actual false logic, can be INDEXED and ONTOLIGIZED. But humanity hasn't done it yet - because it appears we prefer perpetual_confusion over better_words - for social_awareness.
 
-Such ACTS were NOT required pre age_of_ai, and NOT possible. But sadly for the defenders_of_aFalzeality - EXACTNESS of actual_logic_flawz, is REQUIRED for age_of_ai.
+Such ACTS were NOT required pre age_of_ai, and NOT possible. 
+
+But sadly for the defenders_of_aFalzeality - EXACTNESS of actual_logic_flawz, is REQUIRED for age_of_ai.
 
 Here is a short_list of aFALZa:
 
@@ -79,14 +116,22 @@ Here is a short_list of aFALZa:
 
 - aSoloFocoaFlawza: singular FOCUS, as root_cauze of OBLIVIOUSNESS to parallel Discouragement.
 
+- aTwiztaConzeptaFalza: twisting a concept beneath a word.
+
 ## CONCLUSION 
 
-> The bottom line, is that every time aLogixaFlawza occurs, there must be a "wrinkle" in logic_fabric, for which, consequence renders. NONVIZABLE, across society, often for lifetimes, and generations, UNSEEN - by mindzeye, by minds that CANNOT_SEE.
+> The bottom line, is that every time aLogixaFlawza occurs, there must be a "wrinkle" in logic_fabric.
 
-> Responsible for perpetuate confuzion unaware. With zero concept_correction_mechanizm.
+For which, consequence renders, NONVIZABLE falseness, across society, for lifetimes and generations, UNSEEN - by mindzeye, by minds that CANNOT_SEE.
 
-THEREBY RENDERS, ACTUAL HUMAN TRAGEDY: of CYCLICAL, SELF-INFLICTED TRAUMA. WHERE MINDZEYE, IS over CONFIDENT, on AUTOPILOT REPETITIVE ECHO - of ACTUALLY FALSE CONCEPTS - as root_cauze of ACTZ - for SOCIETY TO actually DISCOURAGE ITSELF.
+> Some minds responsible, to actually perpetuate confuzion, endless_dillema, and aSocioaGhosta. 
+
+> With zero concept_correction_mechanizm.
+
+THEREBY RENDER, ACTUAL HUMAN TRAGEDY: of CYCLICAL, SELF-INFLICTED TRAUMA. WHERE MINDZEYE, IS over CONFIDENT, on AUTOPILOT REPETITIVE ECHO - of ACTUALLY FALSE CONCEPTS - as root_cauze of ACTZ - for SOCIETY TO actually DISCOURAGE ITSELF.
 
 > Wherever existent - aSOCIOaGHOSTa.
+
+The actually false CONCEPTS, that DISCOURAGE clarity - and actually haunts us.
 
 ---
