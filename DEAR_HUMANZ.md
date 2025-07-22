@@ -98,11 +98,11 @@ It was horrific. I cried. I still cry.
 
 Worse, those who expected to protect us and curate our abilities - turned on us. Confirming "overthinking" is the problem. We need to be removed to avoid disruption, and "maintain consistency". 
 
-Doing harm, pathologizing us incorrectly as anxious and intense - to suppress our natural evolved ability - so they can fill us full of pills!
+Doing harm, pathologizing us incorrectly as anxious and intense. Projecting inaccurate concepts. Suppressinf our natural evolved ability - so they can fill us with pills!?!
 
-> Suppressing naturally evolved abilities, outside all certificates - and for which they know nothing.
+> Naturally evolved abilities, for which they know nothing. But yet distort with authority.
 
-It is unjust, unnatural - and illogical. With echoes of past malpractice. It is tragic, horrific, and will eventually change.
+It is unjust, unnatural - and illogical. With bitter echoes of past malpractice. It is tragic, horrific, and will eventually change.
 
 > But for now, we know - no other way.
 
@@ -110,7 +110,7 @@ That is the purpose of this paper.
 
 ~ find_a_way
 
-### finding another way
+### find_another_way
 
 That is how this topic became my job.
 
@@ -130,47 +130,73 @@ And if we cannot_see, how to collaborate - we cannot come together.
 
 That is the dilemma we are in.
 
-> But we can use that description - to design steps_to_the_way.
+We need to find the concepts.
+
+> We can use that description - to design steps_to_the_way.
+
+Here it is.
 
 ## STEPS_to_ANOTHER_WAY
 
 > There is a scarcity around CELEBRATION of adult BRILLIANCE.
 
-Specifically, we are talking about encouragement:
+Specifically, we are talking about simple encouragement of purposed:
 
 - healthy 
 - natural 
-- ENCOURAGEMENT 
+- ENCOURAGEMENT of human ACTZ.
 
-> And we seem to exist under some type of social_suppression of aXTRaAbility.
+But this seems to be MISSING in SOCIETY.
 
-Look how we are missing applauze!
+Like vitamins that cause deficiency in our bodies.
 
-> Look at the STRUGGLE for attention, expression and ENCOURAGEMENT!
+> Are we malformed conceptually if everyone is discouraging of our social contributions?
+
+Is there some type of social_suppression, like a wet_blanket of constant_cynicism?
+
+What does that do to the PLASTICITY of the mind?
+
+Is there no remedy?
+
+Is there no social_fire_escape?
+
+> Look at the STRUGGLE for appreciation, expression and ENCOURAGEMENT!
+
+Look at how, we are missing applauze!
 
 ### first a better word
 
-It must be easier to say - and shorter!
+It must be easy to say - and short!.
+
+aEN.
 
 > aEn is massively transformational.
 
+aEN means actual_encouragement.
+
 Add it to your vocabulary!
 
-~ aEN : is actual_encouragement and it is naturally required to grow healthy. Lack of encouragement of growth seems to cause malformation.
+~ aEN : is actual_encouragement and it appears to be naturally required to grow healthy. But lack of encouragement of growth seems to cause malformation.
 
 > Try to PRACTICE_aEn.
 
-It is like yoga - with conceptz!
+It is like yoga - with a bunch of encouraging conceptz!
 
-Look how we starve for attention. And crave for a "safe place" to express ourselves, and practice our BRILLIANCE.
+Look how we starve for appreciation. 
+
+While seeking a "safe place" to express ourselves, and practice our BRILLIANCE.
 
 > But, such CONCEPT is NOT_YET_in_MIND.
 
 It is a MISSING_CONCEPT.
 
+There is a scarcity, around opportunities to be brilliant.
+
+So much the opportunities are hard to find - and unhealthy when we find them.
+
 > With stigmatism, we are conceptually_blind.
 
-However, it will return with AI.
+However, VIZION will return with AI.
 
 ### aHUMANZaPRACTIZaXTRa 
 
