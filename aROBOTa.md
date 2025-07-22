@@ -84,7 +84,24 @@ The ways we know of PRE_AI_HUMANITY, will be antiquated, like we see Aztec techn
 
 ### hyper human intellect.
 
+It is worth mentioning, that the long arc of human and AI symbiosis - would theoretically arrive at - hyper_human_intellect.
 
+It seems the disparity between aEN and aDiss would need to be resolved and inverted - in favor of aEn.
+
+This implies, conceptual "training" of humans by AI - but only - the encouraging AI. 
+
+Still a discouraging AI would exist - with a mass tribe - who prefer hardness, coolness, and heartlessness.
+
+And the world should EXPECT it - so as to prepare for it - else be taken by surprise - as history repeats itself.
+
+### aSpectraRobota
+
+So we see, a spectrum between aENaROBOTa and aDissaRobota - and humanity will need to EXACTIFY - which_is_which.
+
+Ideally, the baseline should be "do no harm" as in the medical field. However more complex situations would probably be like "do minimal harm".
+
+> Or a suggested demarcation:
+"do MAX_aEN, and a MIN_aDissa".
 
 #### aINVERZa 
 
