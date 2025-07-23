@@ -2,8 +2,6 @@
 
 ALPHATAX of aWORDZa : syntax resulting in "remarkable" words, but even more important for life-changing CONCEPTS - transformative of all_human_mind.
 
-And 
-
 ### REMARKABLE_Z & REMARKABLE_X
 
 > If we can add an 's' to the end of a word to make it PLURAL, we can add a 'z', in the same place - to make it REMARKABLE!
