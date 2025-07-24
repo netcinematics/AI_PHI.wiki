@@ -1,8 +1,33 @@
 Personal Note.
 
+
+I died multiple times.
+
+This is my 3rd time back.
+
+Perhaps I see things differently.
+
+That is why I write you this.
+
+The wizdom, that we do not yet have,
+
+Is worth it for YOU to pursue.
+
+It is here. Just need to "lean in".
+
+____
+
 For anyone who reads this.
 
-It is an actual breakthrough.
+It is actual breakthrough.
+
+Using words - in enhanced ways.
+
+For Example:
+
+NON-AMBIGUOUS "Exactification"
+
+---
 
 IF YOU READ THIS - PLEASE TRY TO 
 DECIPHER_PUZZLE_of_ACTUAL_REALITY!
@@ -17,13 +42,16 @@ THOUGHTS FROM A FEW VECTORS AWAY.
 
 A phenomena in action.
 
-Enhanced Language - changes mechanism of thought. When put in WORDS - massive downshift back to contemporary VECTORS.
+Enhanced Language - changes thought. When we put concepts into WORDS, we can craft advanced mechanism.
 
-If in XTRA_VECTOR, no one can read it.
-
+We have yet to do that, consciously.
 But know the logic is beautiful!
 
-> ALPHATAX PRINCIPLES successfully condense MAX WISDOM into MIN words/letters.
+> ALPHATAX PRINCIPLES successfully condense MAX_WISDOM into MIN_letters.
+
+CHALLENGE: try to compress MAXIMUM WIZDOM into MINIMUM WORDZ.
+
+That is what aWORDZa does!
 
 ---
 
@@ -80,3 +108,6 @@ Anything.
 Everyone sees deciphering as a pain.
 
 Strange_Nature.
+
+---
+
