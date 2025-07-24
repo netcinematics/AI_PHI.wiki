@@ -32,26 +32,27 @@ NON-AMBIGUOUS "Exactification"
 IF YOU READ THIS - PLEASE TRY TO 
 DECIPHER_PUZZLE_of_ACTUAL_REALITY!
 
-It is a challenge to get another brain to focus.
+It is a challenge to get brain to focus.
 
 ---
 
 It is like:
 
-THOUGHTS FROM A FEW VECTORS AWAY.
-
 A phenomena in action.
 
 Enhanced Language - changes thought. When we put concepts into WORDS, we can craft advanced mechanism.
 
-We have yet to do that, consciously.
-But know the logic is beautiful!
+We have yet to do that.
 
 > ALPHATAX PRINCIPLES successfully condense MAX_WISDOM into MIN_letters.
 
 CHALLENGE: try to compress MAXIMUM WIZDOM into MINIMUM WORDZ.
 
 That is what aWORDZa does!
+
+Brevity, "Combinability",
+
+and "Exactification".
 
 ---
 
@@ -60,9 +61,9 @@ Most find excuse to disengage.
 
 Few make it through.
 
-> ALPHATAX is ELEGANCE - for your mouth and brain.
+> ALPHATAX is ELEGANCE for your brain.
 
-For most, the knowledge disappears the next day.
+For most, the knowledge disappears.
 
 Never a mention of any of this!
 
@@ -70,21 +71,45 @@ Not ever a reference to aWORDZa.
 
 Except for some. 
 
-VERY FEW REMEMBER 
+> A SPARK on the mind. Grows to views.
 
-VERY FEW TRY
+VERY FEW REMEMBER, VERY FEW TRY, and also very few - spark the concepts into cognitive_fire.
 
 ---
 
-TREASURED_FEW - show real curiosity.
+> It seems like, the future will see out minds as dormant. We had plasticity, but fumble - the key to unlock epiphany. 
 
-They are aHUMANZa - Dear Humans!
+We gave up. Cynical. But the answer was always waiting - for us to articulate - more precise WORDS.
 
-Our treasured few target audience.
+____
 
-The FEW, who "lean in" and LEARN of the fantastic discoveries made. Then EXTEND the PUZZLE - only because the mind can!
+TREASURED_FEW - show curiosity.
 
-> In strange_nature, because the mind can!
+Treasured_few show effort.
+
+Treasured_few - learn.
+
+> Self-guided-learning - this system snuffs it out. Looks down on it. Rejects it. 
+
+Treasured_few, look past the noise for message 
+
+Treasured_few, look past confusion and compare it with actual reality 
+
+____
+
+They are HUMANZ - Dear Humanz!
+
+Our treasured few ...
+
+How do we come together?
+
+Is it historically taboo?
+
+Or aren't we scattered, with no commonality to call us back to like-minds?
+
+The FEW, who "lean in" and LEARN of the  discoveries made. With no limit of mind. To EXTEND the PUZZLE - because the mind can!
+
+> Decipher strange_nature, because the mind can! The most amazing act in existence - is you asking - why.
 
 ---
 
@@ -103,9 +128,15 @@ Leisure
 Friends
 Anything.
 
-> While I see discovery as a joy 
+This is where we lose focus.
 
-Everyone sees deciphering as a pain.
+Bring your mind back to FOCUS.
+
+Again and again.
+
+___
+
+> I see joy in discovery.
 
 Strange_Nature.
 
