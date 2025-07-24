@@ -14,3 +14,14 @@ The faces of the corrupted go white and lifeless, with zero emotion on their fac
 
 All plasticity is static, rigid. All individuation called to halt - and with the heart poisoned, turns black - and the human soul is ground to dust.
 
+Entire SOCIETY becomes like a hive of drones, with lifeless white eyes - that cannotsee. Protected within the bosom of the beast. All needs met from its ice cold dripping beak - but none are free to leave.
+
+The key point of this Thought_Experiment is to realize the UNSEEN actual reality.
+
+Beyond all articulations - and transfer concepts by MECHANIZM_of_ANALOGY into perceptual reality.
+
+Where the analogy does NOT reflect_actual_reality - it must be adjusted - and where the analogy is unclear - it must be articulated.
+
+> Overall, the story is woven using threads from ACTUEALITY - NOT from fantasy. So as to send to the perceptions, VIEWS that best_reflect_actual_reality.
+
+
