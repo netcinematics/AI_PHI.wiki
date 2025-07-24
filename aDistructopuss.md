@@ -24,4 +24,18 @@ Where the analogy does NOT reflect_actual_reality - it must be adjusted - and wh
 
 > Overall, the story is woven using threads from ACTUEALITY - NOT from fantasy. So as to send to the perceptions, VIEWS that best_reflect_actual_reality.
 
+Some will criticize, with predicable drawl - that this FOCUS on 'negativity' should be silenced into TABOO - and that is exactly_wrong. 
+
+By REASON of a poisoned tentacle of the distructopuss lurking in to distroy CLARITY.
+
+Becauze, it is by study of this ancient_darkness - that we gain insight of its ice cold contrast with the light. 
+
+First of its kind, articulation of its heartless, thoughtless, senseless drive - to eat everything living.
+
+The insatiable hunger to distroy everything grown. To tear apart everything built in unstoppable 'Distropy', and to killjoy - everything good.
+
+The distructopuss requires understanding for all_human_mind, as to articulate the unseen reality of DISCOURAGEMENT - as it nefariously persists from ancient_time - through all_existence.
+
+
+
 
