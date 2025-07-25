@@ -22,17 +22,19 @@ Hitchhiking through time...
 
 Beyond the innovators mind
 
-Long lost, only words remain.
+Long lost, where only words remain.
 
-A glimmer for younger thoughts...
+A glimmer for younger minds...
 
-To try and imagine the same.
+To try and envision the same.
 
 Was it resolved?
 
-Was it ascribed into deeper fact?
+Was it ascribed to deeper fact?
 
 Was it ascribed into legacy
+
+Was it ascribed into ECHO 
 
 Was it ascribed into falseness 
 
@@ -46,4 +48,4 @@ OR
 
 Was it ascribed into all_human_mind - as truth?
 
-> And finally, as it was ascribed - was it actually real?
+> And finally, was it ascribed - to a reflection that was actually real?
