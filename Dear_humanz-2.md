@@ -106,5 +106,19 @@ In a LONELY, INNOVATE approach of generating intelligence from the bottom-up - N
 
 Before training a billion dollar LLM - and advanced cousins.
 
+It is an impressive innovation. That could result in massive money savings. 
+
+However, it also offers something more compelling - actual_extra_intelligence.
+
+For example:
+
+- methods of FOCUS_PRACTICE
+- CASCADE_of_CONCEPTS
+- mass vocabulary supplements
+- mass thought mechanism enhancements
+
+It changes HOW we think 
+
+And we shouldn't underestimate that.
 
 
