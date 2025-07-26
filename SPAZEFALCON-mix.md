@@ -1,16 +1,16 @@
 SPAZEFALCON has a dream.
 
-- MIX ALL GENRE of ART to ONE.
+- MIX_GENRE of ALL_ART_STYLE_2_1.
 
-by YOUR SPECIAL REQUEST.
+by UR SPECIAL REQUEST.
 
 - So all ART is CELEBRATED.
 
-- And all INNOVATORS REMEMBERED.
+- And all INNOVATORS REMEMBERED/REWARDED (someday)
 
 A concept called: ONE_ARTZ.
 
-- New ART, infuzed with BITZ, of us.
+- New ART, infuzed with BITZ, of us!
 
 A STYLE called - MASS_INFUZION.
 
@@ -32,12 +32,13 @@ MASS_INFUZION also includes:
 
 - Fan_Freedom_Dream: 
 
-A CALL 2 ALL ARTISTZ
-zero copyright (MIT), make your own, mix UR own, sell UR ART, or give away:
+A CALL 2 ALL ARTISTZ 2 add BITZ:
 
-Mix in a genre style. Do not infringe on copyrights of any antique arts. Everything must be CC0/MIT.
+SPAZEFALCON is zero_copyright (MIT/CC0). Avoid antiques, create NEW STYLE. Make UR own, mix UR own, sell UR ART, or give away:
 
-Use SPAZEFALCON MUZIC and ALL ARTZ FREE!
+Mix in GENRE STYLE. Do not infringe copyrights of antique arts! Be AWARE : everything must be CC0/MIT.
+
+Use SPAZEFALCON MUZIC and ALL ARTZ FREE! And make money commercially.
 
  - wherever, whenever ~ whatever!
 
@@ -45,9 +46,9 @@ Use SPAZEFALCON MUZIC and ALL ARTZ FREE!
 
 YOU OWN YOUR ART. SPAZEFALCON not responsible for YOUR derivative art. 
 
-Make it free - give it free.
+Make it free - give freely.
 
-SPAZEFALCON endorses only: peace, happiness, kindness, justice, and ENVOLVERON.
+SPAZEFALCON endorses only: peace, happiness, kindness, justice, and ENVOLVERON - encouragement of everyone.
 
 What else?
 
