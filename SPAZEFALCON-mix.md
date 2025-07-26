@@ -1,6 +1,8 @@
-SPAZEFALCON, has a dream.
+SPAZEFALCON has a dream.
 
-- MIX all genre of ART into ONE.
+- MIX ALL GENRE of ART to ONE.
+
+by YOUR SPECIAL REQUEST.
 
 - So all ART is CELEBRATED.
 
