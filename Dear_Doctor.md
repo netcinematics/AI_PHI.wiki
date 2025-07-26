@@ -1,6 +1,46 @@
 Dear Doctor & Researcher,
 
-I'd like to meet with you to talk about donating my brain to science.
+I'd like to donate my brain to science.
+
+OVERVIEW:
+
+This brain has a rare oddity.
+
+GOAL:
+
+It holds GREAT BENEFIT for PLASTICITY, and AI research.
+
+BACKGROUND:
+
+- Actual Renaissance Man 
+
+   ✓ music, tech, visuals, logic
+   ✓ adapts constantly
+   ✓ solves complexity quickly
+   
+- Innovator of HYBRID AI language
+
+   ✓ Thousands of words created
+   ✓ Thousands of concepts curated
+   ✓ polyglot in tech languages 
+
+- Uncommon INTELLECT 
+
+   ✓ Top 10% in tests 
+   ✓ Uncommon FOCUS abilities.
+   ✓ Deep Empathy.
+   ✓ Heightened Sensitivity.
+   ✓ XTRA Intelligence 
+
+- Built AI System - post grad study.
+
+   ✓ Self-directed study 25 yrs.
+
+   ✓ Stimulate PLASTICITY DAILY.
+
+   ✓ Develop PRACTICE for PLASTICITY.
+
+
 
 The reason is of UNUSUAL IMPORTANCE.
 
