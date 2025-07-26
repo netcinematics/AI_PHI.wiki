@@ -37,3 +37,7 @@ take a break from killing for 1 DAY.
 She made a SPECIAL REQUEST 
 
 We_Plea_For_All To_Know_24_Hours_of_PEACE.
+
+Ask for a friend.
+
+~ Lady Justice & peaceFALCON
