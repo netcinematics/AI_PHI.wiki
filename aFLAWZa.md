@@ -16,13 +16,55 @@ Becauze:
 
 - Remedy for aBLOXaMINDa and aTwiztaCONCEPTa - is LEARNING.
 
-- AMAZINGLY, articulation of the magic, dispells the illusion. So responsibility is forced on the MINDZEYE, enabled with actual_ability to solve the WORD_PUZZLE.
+- AMAZINGLY, articulation of the magic, dispells the illusion. So responsibility is forced upon the MINDZEYE, that sees_clearly - to solve the WORD_PUZZLE. 
+
+> Ultimately in a most noble ACT, to respectfully align flawz - with WORDZ - back to a reflection of actual_reality.
 
 ____
 
 ### EXAMPLE 
 
-Look at a major conceptual oversight, of current_human_mind - that needs articulation, as a remedy to dispell the actual_false_concepts.
+Look at a major conceptual oversight, of current_human_mind.
+
+> We only listen to experts who have CERTIFICATES - and REJECT_WORDZ - from everyone else.
+
+Observably, that LOGIC has flaws.
+
+> In_short, the bottom-line is that we are led to ignore QUALITY_of_MIND.
+
+1. We assume, ALL with CERTIFICATE, know the CONCEPTS with QUALITY_of_MIND.
+
+That is observably flawed.
+
+2. We assume the CONCEPTS compiled within CERTIFICATE - is ALL 
+QUALITY_of_MIND.
+
+Again, observably flawed.
+
+3. We assume, those with CERTIFICATE, did not just memorize the answers - but possess actual ability to dig deeper for answers - and spark epiphany.
+
+Often false. Most important:
+
+4. We REJECT and DENY those with QUALITY_of_MIND from study and advancement - while others without QUALITY_of_MIND - take their place.
+
+----
+
+The concept current_humanity clearly struggles with is that:
+
+> Advancement requires QUALITY_of_MIND.
+
+And we have NO_BETTER_WAY, to determine WHO finds WIZE concepts, and WHO will promotes FOLLY.
+
+Becauze, we have NO_BETTER_WAY - to articulate / evaluate CONCEPTS - which_is_which: FOLLY or WIZE?
+
+Look how we fall into perpetual_confusion and endless_debate.
+
+> Until now. With AI.
+
+----
+
+
+ - that needs articulation, as a remedy to dispell the actual_false_concepts.
 
 ~ aFLAWZ_aQualia_MindzEyea
 
