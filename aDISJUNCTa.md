@@ -2,7 +2,7 @@ Actual distance between , VIEWS and actual reality, is "disjunctness" of views. 
 
 > All_Human_Limit of conceptual evolution, separate of actual_reality is aDisJuncta
 
-## aDissaPercepta
+## aDissaPercepta 
 
 > We got it wrong. We got it way wrong.
 
