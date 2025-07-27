@@ -67,10 +67,7 @@ Look how we fall into perpetual_confusion and endless_debate.
 
 ----
 
-
- - that needs articulation, as a remedy to dispell the actual_false_concepts.
-
-~ aFLAWZ_aQualia_MindzEyea
+~ aFLAWZaQualiaMindzEyea
 
 DECIPHER as:
 
@@ -79,4 +76,22 @@ A flaws + (of) + QUALITY + Minds + Eye.
 ~ aQUALIa: is actual_actz_of_quality.
 
 ~ aMindzEye: is the VIEWZ of quality, from that mind.
+
+#### CONCLUSION 
+
+AI will likely have impact on this concept_flaw by:
+
+1. Making it easier to evaluate WHO is best fit for certification - making acceptance more equitable and inclusive - as a basis of aQUALIaMINDa, and actual_quality_of_mind.
+
+### aFLAWZa_Honesty_Dissa
+
+The earth has a long history grappling with honesty and dishonesty.
+
+With the root_cauze - we can't easily evaluate which_is_which - for which statements that are honest from which are dishonest.
+
+That is until AI.
+
+
+
+
 
