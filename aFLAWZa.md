@@ -89,8 +89,27 @@ The earth has a long history grappling with honesty and dishonesty.
 
 With the root_cauze - we can't easily evaluate which_is_which - for which statements that are honest from which are dishonest.
 
+Historically, it seems dishonesty has an edge - many times 
+
 That is until AI.
 
+#### systemic_dishonesty
+
+> A major difficulty in life is when we are not allowed to be honest - because the system rewards dishonest ( or minimally honest ) behavior.
+
+~ aFLAWZaHonestyDissa
+
+Means: actual flaw of honesty being discouraged. 
+
+1. This could be by a malformed system of rules, values, principles - based on false_concepts. 
+
+2. Also as simple as peers judging incorrectly and forcing silence.
+
+3. Even more complex as implied veil of AxeTortion - that a consequence will happen if honesty is chosen.
+
+Until AI.
+
+Likely AI will provide assistance in all these cases. One key example, that it keeps a record of all the actions - so that arbiters don't forget or misunderstand details - before diffusing an endless_dispute by confirming twisted_logic - with a half-truth teller, or actual liar.
 
 
 
