@@ -34,3 +34,38 @@ And specifically, to be ENCOURAGING, the are BEST_REFLECTIVE_of_ACTUEALITY.
 
 So aVitaminaMinda is exactly - aEnaProjectza.
 
+----
+
+It is clear to OBSERVE, the human race, is NOT THINKING DEEPLY ABOUT THE WORDS WE SAY. 
+
+The stunning aspect of this study, was the pervasiveness around a consistent blindspot. 
+
+The PHENOMENA, of a blindspot - is easy to see as: "I know other people do not evaluate concepts - but not ME". 
+
+Which appears to be - a consistent inability to deeply consider CONCEPTS_BENEATH_WORDS.
+
+The pervasiveness aspect, of such DISJUNCTNESS - was observed in everyday common communication.
+
+But most crucially, in the routine words - of the most educated minds of society - ALL DOCTORS and EXPERTS of field.
+
+A phenomena overwhelming to evaluate, we cansee others blindspots but not our own. 
+
+Using pryzm_mechanizm to restate:
+
+Like a PRYZM, our DISJUNCTNESS projects in all directions, as if a beam of a rainbow.
+
+We cansee - malformation of logic - in a PROJECTION of WORDS by others - light. 
+
+While our PROJECTION appears pristine - looking through the rainbow of unsaid details.
+
+So we seem to be unable - to evaluate - outside the FOCAL PROJECTION - of cansee detail. 
+
+It is like being trapped in a tunnel of cansee - while surrounded in complete darkness - of the cannotsee.
+
+aDisjunctaPhenomena.
+
+In addition, we know the content of chemical and food - immediately distort VIEWS. So the mental_pryzm requires state calibration to see clear.
+
+
+
+
