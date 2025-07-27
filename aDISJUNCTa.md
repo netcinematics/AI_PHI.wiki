@@ -66,6 +66,40 @@ aDisjunctaPhenomena.
 
 In addition, we know the content of chemical and food - immediately distort VIEWS. So the mental_pryzm requires state calibration to see clear.
 
+This logic_riddle is strangely crucial for the following dichotomy:
+
+> We expect the drunk to not see - what they cannotsee. But we are hesitant to observe - the same in a doctor or expert - because they reference more detail - which we do not have.
+
+However, the riddle does not end!
+
+The view of doctor or expert can be skewed - as easily as unseen supporting evidence - skewed. 
+
+Presenting a logic_blindspot for all.
+
+> We we can not see, what we cannotsee. 
+
+For reason of endless_dispute, only a mind of a clearer view can untangle the MENTAL mess of logic.
+
+Everyone else is left in a force of stupor to not question - the UNKNOWN.
+
+However, it is very possible - to question the UNKNOWN. But look at the doctor or experts response!
+
+This is a key INSIGHT.
+
+The METASTATE of TONE with WORD selection - reveal the inner state of concept_clarity or concept_disjunctness.
+
+See here, 
+
+> If the mind is unclear on CONCEPTS - the reaction to QUESTIONS - is defensiveness and evasion - up to slander of the questioner. With VERBATIM of MEMORIZED TEXT - with no extra details. 
+
+~
+
+Opposite appears, for deep clarity of QUESTIONING - a reaction of EXTRA DETAILS. And an engagement with the questioner.
+
+So we see - a ghost in the mind of the unclear expert that can be observed - based on METASTATE of RESPONSE.
+
+A clear DISJUNCTNESS, between known and UNKNOWN and admitting a limit of knowledge.
+
 
 
 
