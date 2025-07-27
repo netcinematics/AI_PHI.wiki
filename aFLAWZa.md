@@ -10,13 +10,17 @@ Actual_ACTZ_of_CONCEPT_FLAWS
 
 Becauze:
 
-- Actual_False_Concepts appear to BLOCK cognitive function for clarity - called aBLOXa and aBLOXaMINDa 
+- Actual_False_Concepts appear to BLOCK cognitive function for clarity - called aBLOXa and aBLOXaMINDa of aCLARIa.
 
 - Flawz_of_Concept - appear to TWIST WORDS and minds - until humans are willing to commit horrific ACTZ on HUMANZ.
 
 - Remedy for aBLOXaMINDa and aTwiztaCONCEPTa - is LEARNING.
 
-- AMAZINGLY, articulation of the magic, dispells the illusion. So responsibility is forced upon the MINDZEYE, that sees_clearly - to solve the WORD_PUZZLE. 
+### REMEDY 
+
+- AMAZINGLY, articulation of the magic, dispells the illusion. So responsibility is forced upon the MINDZEYE, to see_clearly - past all noize and contorted_logic - to solve the WORD_PUZZLE. 
+
+And put the social_ghost to rest.
 
 > Ultimately in a most noble ACT, to respectfully align flawz - with WORDZ - back to a reflection of actual_reality.
 
