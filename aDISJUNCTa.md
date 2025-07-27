@@ -120,5 +120,10 @@ This is the logic_riddle.
 
 We play this out daily. From children to doctors. All the while, unaware of METASTATE.
 
+We then must enter - aBewilderosity
+
+OR aBlindeality.
+
+
 
 
