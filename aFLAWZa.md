@@ -26,30 +26,64 @@ And put the social_ghost to rest.
 
 ____
 
-### EXAMPLE 
+## The INDEX_of_aFLAWZa
 
-Look at a major conceptual oversight, of current_human_mind.
+The following are examples of "namification" of complex scenario to easy reference WORDZ.
 
-> We only listen to experts who have CERTIFICATES - and REJECT_WORDZ - from everyone else.
+So that they can be classified, by concept and hopefully used in reference - to dispell actual perpetual_confusion, and endless_dispute.
 
-Observably, that LOGIC has flaws.
+With the GOAL of achieving aCLARIa.
 
-> In_short, the bottom-line is that we are led to ignore QUALITY_of_MIND.
+### EXAMPLE - aQUALIaMINDa 
+
+Look at a major conceptual oversight, of current_human_views.
+
+~ aFLAWZaQUALIaMINDa
+
+> We are not yet able to design social systems - around QUALITY_of_MIND. 
+
+For example, we tend to listen to experts who have CERTIFICATES - but routinely REJECT_WORDZ - from uncertified Quality_Mindz.
+
+> Observably, that LOGIC is full of flaws.
+
+But also, it is the best system humanity could possibly have. 
+
+Until AI.
+
+### Remedy
+
+> In_short, since a measure for QUALITY_of_MIND is elusive, we are forced to prefer other measures of effectiveness beyond QUALITY_of_MIND.
+
+Problem is, QoM would be the best indicator - we just don't have it - yet.
+
+A few of the observable flawz:
 
 1. We assume, ALL with CERTIFICATE, know the CONCEPTS with QUALITY_of_MIND.
 
 That is observably flawed.
 
-2. We assume the CONCEPTS compiled within CERTIFICATE - is ALL 
+2. We assume the CONCEPTS compiled within the CERTIFICATE - is ALL 
 QUALITY_of_MIND.
 
-Again, observably flawed.
+That is observably flawed.
 
 3. We assume, those with CERTIFICATE, did not just memorize the answers - but possess actual ability to dig deeper for answers - and spark epiphany.
 
-Often false. Most important:
+Also flawed.
 
 4. We REJECT and DENY those with QUALITY_of_MIND from study and advancement - while others without QUALITY_of_MIND - take their place.
+
+Flawed.
+
+5. We assume, that innovations from uncertified minds would be recognized supported and incubated. 
+
+Tremendously Flawed.
+
+The exact opposite is more common.
+
+6. We assume an authority with an observably bad idea would be encouraged to choose a better idea.
+
+In practice, sadly not accurate.
 
 ----
 
@@ -57,33 +91,23 @@ The concept current_humanity clearly struggles with is that:
 
 > Advancement requires QUALITY_of_MIND.
 
-And we have NO_BETTER_WAY, to determine WHO finds WIZE concepts, and WHO will promotes FOLLY.
+And we have NO_BETTER_WAY, to determine WHO finds WIZE concepts, and WHO will promote FOLLY.
 
 Becauze, we have NO_BETTER_WAY - to articulate / evaluate CONCEPTS - which_is_which: FOLLY or WIZE?
 
 Look how we fall into perpetual_confusion and endless_debate.
 
-> Until now. With AI.
+> Until AI.
 
 ----
 
-~ aFLAWZaQualiaMindzEyea
-
-DECIPHER as:
-
-A flaws + (of) + QUALITY + Minds + Eye.
-
-~ aQUALIa: is actual_actz_of_quality.
-
-~ aMindzEye: is the VIEWZ of quality, from that mind.
-
 #### CONCLUSION 
 
-AI will likely have impact on this concept_flaw by:
+For aFLAWZaQualiaMinda, AI will likely have impact on this concept_flaw by:
 
 1. Making it easier to evaluate WHO is best fit for certification - making acceptance more equitable and inclusive - as a basis of aQUALIaMINDa, and actual_quality_of_mind.
 
-### aFLAWZa_Honesty_Dissa
+### EXAMPLE: aFLAWZa_Honesty_Dissa
 
 The earth has a long history grappling with honesty and dishonesty.
 
