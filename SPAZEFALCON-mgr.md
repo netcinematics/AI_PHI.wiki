@@ -137,9 +137,12 @@ The more you CONTRIBUTE,
 
 the more REWARDS will arrive!
 
+Can't EXPORT COLORADO LUV.
+So, EXCLUSIVE to COLORADO.
+
 ## CONTACT
 
-- 
+- email: al@pro
 
 Enzo ~ : )
 
