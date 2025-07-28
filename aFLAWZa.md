@@ -138,5 +138,7 @@ Until AI.
 Likely AI will provide assistance in all these cases. One key example, that it keeps a record of all the actions - so that arbiters don't forget or misunderstand details - before diffusing an endless_dispute by confirming twisted_logic - with a half-truth teller, or actual liar.
 
 
+aFLAWZaTOTALaKnowa
+
 
 
