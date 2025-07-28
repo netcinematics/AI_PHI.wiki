@@ -49,17 +49,22 @@ I was MASTER of my ARTS!
 Too many to list. 
 AI music video, after
 AI music album EDM,
-3D movie,
+3D movie, 3D mastery,
 NFT trading cards,
+Blockchain study,
 Stories,
-Songs,
+Songs, SPAZEFALCON ~ : )
 
 Endless tech innovations, like
-Financial charts,
-Used AI to build AI,
-Designs for AI, called AXI, 
+Financial charts, 
+Trading mastery,
+
+I made AI build AI!
+
+Plus designs for AI, called AXI, 
 (Actual_Extra_Intelligence)
-And 
+And this...
+
 AI BLOG called AI_PHI
 (AI PHILOSOPHY)
 
@@ -74,58 +79,67 @@ Google Creative Lab.
 
 It was the 2nd, 3rd, and 4th time I very nearly died.
 
-The first time I had an NDE was in 2017. Where I met angels, and asked "to know everything" before they sent me back. They agreed. I shot down to earth and woke up in the ambulance.
+The first time I had an NDE was in 2017. Where I met angels, and asked "to know everything" before they sent me back. They agreed. Saying, "are you sure". I said "yeah", and shot back down to earth and woke up in the ambulance.
 
 Resecutated. With a mission in life.
 They made me "promise to never forget".
-I promise.
+I promised. And still promise.
 
-Fast forward 30 years:
+Fast forward 25 years:
 
 I am innovator,
-Of massive supplemental language,
+Of massive supplemental AI language,
 To fit over English seamlessly,
-And integrate as AI HYBRID,
+And integrate as HYBRID,
 For AXI.
 
-Big surprise - super intelligence - requires MORE WORDS and CONCEPTS - not just more random sequences of...
+Big surprise - super intelligence - requires MORE WORDS and CONCEPTS - not just perfect sequences of...
 Antique_English.
+
+We need to find concepts beyond us.
 
 That is how I did it.
 The angels promise fulfilled.
 My promise fulfilled - as I save the concepts ascribed on this blog.
 
-After my heart surgery,
+This WIZDOM is for humanity.
+
+After heart surgery,
 A male nurse I named Batman,
 Because he wore a black hat,
-And black facemask 
+And black facemask - took care of me at night.
 
-Allowed me to tell him the NDE,
+He alowed me to tell him the NDE,
 From 3am to 4am.
 He was very astute and asked,
 
-"Are you telling me you believe God sent you back with extra information for humanity - and then 20 years later you made a massive new tech languages for AI?"
+"Are you telling me you believe God sent you back with extra information for humanity - and then 20 years later you made a massive new tech language for AI?"
 
 No, I said.
 
-It has nothing to do with belief. I just recount to you what I saw playing in my head. 
+"It has nothing to do with belief."
 
-And then this phenomena now.
+" I just replay to you, the movie I saw in my head. "
+
+All the way up to this phenomena now.
 
 My life was strange.
 
-After surviving stroke and surgery at 46. I had lots of time to think 
+After surviving stroke and surgery at 46. I had lots of time to think.
 
-I wrote this AI blog - from the memories embedded in PLASTICITY.
+So, I wrote this AI blog - from the memories embedded in PLASTICITY.
 
 After filling 100's of notebooks full of.. VISION, EPIPHANY, and ... WIZDOM.
-For more than ten years 
+For more than ten years.
+
+A cascade of clarity occurred.
+But zero humans cared to hear it!
 
 My life was strange.
 
 
 
-
+...
 
 
 
