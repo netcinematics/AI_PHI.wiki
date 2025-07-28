@@ -2,6 +2,8 @@
 
 Actual_ACTZ_of_CONCEPT_FLAWS
 
+With INDEX_of_aFALZa, to put a name to unseen, and complex conceptual_flaws - with a hopeful proposal for remedy.
+
 ----
 
 ## Description 
