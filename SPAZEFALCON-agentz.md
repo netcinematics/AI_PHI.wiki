@@ -4,7 +4,7 @@ Looking for energetic EDM enthusiasts, looking to make $ - and change world.
 
 Maybe you are out of school - working side job, trying to break into industry, and you love the music scene. This may be your big break!
 
-Here we go!
+Here we go...
 
 ____
 
