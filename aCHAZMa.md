@@ -44,7 +44,9 @@ The distance between a mind that can focus on actual_reality, and bring new deta
 
 > Alwayz bring your focus back to actual_reality.
 
-To gain a clear view of actual reality, is to cross a canyon and climb a nassive_vista. Now you see the concepts that best_reflect_actual_reality, and then you see SOCIETY - aVASTaCHAZMa away.
+### focally
+
+To gain a clear view of actual reality, is to cross a canyon and climb a massive_vista. Now you see the concepts that best_reflect_actual_reality, and then you see SOCIETY - aVASTaCHAZMa away.
 
 The aspect of this view, is both beautiful and tragic. For the reazon that the CONCEPTS MISSING in SOCIETY, is natural, and precious little can be done. Also, the clear view is unspeakable joy - to be free.
 
@@ -53,7 +55,13 @@ Both are aspects of strange_nature - and we are mid-process of discovery
 
 The need to think that all concepts are known and that no knowledge is missing, appears to be a logic_flaw_omitaphobia.
 
+Or aFLAWZaTOTALIZMaKnowa
+
 Look how that blocks out CONCEPTS of brilliance - and is root_cauze between minds.
+
+### emotionally
+
+### remedy
 
 So how to ever remedy?
 
