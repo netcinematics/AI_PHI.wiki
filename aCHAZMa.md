@@ -55,11 +55,50 @@ Both are aspects of strange_nature - and we are mid-process of discovery
 
 The need to think that all concepts are known and that no knowledge is missing, appears to be a logic_flaw_omitaphobia.
 
-Or aFLAWZaTOTALIZMaKnowa
+Or aFLAWZa_aTOTALIZMa_aKnowa
 
-Look how that blocks out CONCEPTS of brilliance - and is root_cauze between minds.
+Look how that blocks out CONCEPTS of brilliance - and is root_cauze between minds, to exist in aBLOXaFLOWZa.
 
 ### emotionally
+
+> This section is extra profound.
+
+Introducing, a theory - of emotion. Around the XTRA_Ability of aEMOTEZa.
+Unproven, unseen, unappreciated. 
+
+There is this strange theory to fit the bewildering symptoms of observation.
+
+> There appearz no way to measure aEmotezaFlowza - except by words - and AI.
+
+> It would theoretically be possible to ascribed, first_all_time - an "emotability" score, along the spectrum or aSpectraza_aEmoteza.
+
+#### Predictions
+
+This science would be uninteresting, given the assumption - all humans have relatively similar emotability.
+
+> Sadly, observations are exact_oppozite - to an extreme degree 
+
+It appearz, the mind may be like aPRYZM, where alignment of aMyriad of FOCUS - determines the PROJECTION of light (aSPARKa).
+
+Either cloudy or clear - aDistortza or aCLARIa.
+
+So with emotability, we see the same PRYZM affect/effect. Astonishingly, it appearz - a dramatic skew to the dark.
+
+A phenomena of tectonic-shift of mind-set - DISCOURAGING EMOTION. Suppressive of empathy, INTUITION, and of understanding emotions as guides toward conceptual CLARITY.
+
+> Oppozite, it seems - a majority of population CHOOZE to dismiss deeper meanings of emotez, and forget the sulfuric taste - rather LEARN from mistakes.
+
+It appearz the conclusion here, appears to be a phenomena of mutual_confuzion.
+ 
+> aMutual_aConfuza_aEmoteza: meanz, a person existing in rich and deep emotion - cannot possibly VIEW, a state of existence in a deprived and suppressed, malformed, twisted, and void emotion.
+
+With the reverse as valid - themat the mind of twisted emotion (aTWIZTaEMOTEZa), cannot possibly imagine a VIEW - from the mind of aEmotezability, and aDEEP_EMPATHY, for example 
+
+> Does this imply, aVASTa_aCHAZMa_aEMOTEZa, across aSpectraza, of All_aHumana?
+
+Unbelievably, this points to a theory - that a large number of human minds - may not be emoting much - only emulating it, by sight, echo, and MIMICRY? Never actually feeling it? In a state where - NO MIND CAN BE TOTALLY SURE!
+
+Until_AI.
 
 ### remedy
 
@@ -67,11 +106,42 @@ So how to ever remedy?
 
 How to ever reconcile?
 
-Both are natural: the evolution of the ability to think, and the house cat.
+Both are natural: the evolution of the ability to think, focus, or feel and the house cat view.
+
+#### Consider ENVOLVERON's CAT!
 
 Will the cat ever understand thunder?
 
 Will we ever understand why cats love such nasty food?
 
-We all exist, within aCHAZMa between all aMindzEye.
+## CONCLUSION of aCHAZMa 
+
+We all exist, within aCHAZMa - between a aMindzEye.
+
+As observed, no two views are identical - but more - two human VIEWZ can be dramatically distant, disjunct, and disparate. 
+
+> Like a massive canyon, unseen - dividing the CONCEPTS of all_human_mind.
+
+How did this actual_chasm get there?
+
+And what is a better remedy - than SILENCE around the problem - and pretending the distance between us conceptually - doesn't exist?
+
+### aREMEDYa_aCHAZMa
+
+The remedy of a vast distance between all concepts in mind is - aRemedyaChazma.
+
+> All_Humanz take_note, the mind of the wolf and rabbit, is equally NATURAL - of IMPULSE and ABILITY, as a dinosaur and a HUMAN - within a state of STRANGE_NATURE. 
+
+> Every concept is equally NATURAL - even the most vile. So what to do?
+
+"Who is to say, which animal behave in what way?" Is a flawed question. It is a distraction that - aBLOXaVIEWZa.
+
+The remedy awaitzUs in a different direction (of concept_vector).
+
+> That CONCEPT, is aNeedNotBe. 
+
+In some cases a wolf ... can be fed by human, and rabbit can co-exist beyond the need of the wolf to taste blood. 
+
+> Someday, all_humans can exist together, beyond the need to draw blood. Because one day, like the wolf - we might SEE CLEARER - we can co-exist, becauze the CONCEPTS of DISCOURAGEMENT - NEEDNOTBE.
+
 
