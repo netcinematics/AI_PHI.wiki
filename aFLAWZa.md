@@ -160,5 +160,13 @@ aFLAWZa_TOTALIZM_aLogixa
 
 aFLAWZa_TOTALIZM_aKnowa
 
+____
+
+### aFLAWZa_Jealousa
+
+aFLAWZa_Jealous_Ability
+
+AFLAWZa_Jealous_Possessa
+
 
 
