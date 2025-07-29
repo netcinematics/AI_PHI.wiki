@@ -2,9 +2,9 @@ Seeking EDM music manager/promoter/talent agents.
 
 Looking for energetic EDM enthusiasts, looking to make $ - and change world.
 
-Maybe you are out of school - working side job - trying to break into industry. This is your big break.
+Maybe you are out of school - working side job, trying to break into industry, and you love the music scene. This may be your big break!
 
-Let's go!
+Here we go!
 
 ____
 
@@ -12,17 +12,19 @@ ____
 
 Hello, I'm SPAZEFALCON 
 
-I am AI TECH_ARTIST.
+An AI TECH_ARTIST.
+
+Building underground BRAND 5+ years.
 
 ____
 
 ## LOGISTICS 
 
-Building underground BRAND 5+ years.
-
 Gearing up to gig in Denver/Golden/Boulder
 
-- EDM dance club scene.
+- EDM club scene, bars, etc.
+
+- looking for home base.
 
 GOAL: Red Rocks.
 
@@ -32,7 +34,7 @@ ____
 
 ## EXCITING PRODUCT & CONTENT:
 
-The EDM Music Album, contains 
+The EDM Music Album #1, contains 
 
 AI Voices, that tell MUSIC_STORIES.
 
@@ -50,7 +52,7 @@ Dedmau5 Costume with lasers & Fog.
 
 But different audience.
 
-Whole NEW_VIBEZ!
+NEW_VIBEZ!
 
 ____
 
@@ -58,19 +60,21 @@ ____
 
 > SPAZEFALCON luvz ladies, because ladies luvz SPAZEFALCON!
 
-Seeking beautiful women who want to DANCE - like never b4!
+Seeking beautiful women who want 2 DANCE - like never b4!
 
-Based on TaiChi. Feel the LUV!
+- Based on TaiChi, mixed with EDM.
 
 - NEW ART FORM born in CO Mountains.
 
-Also, people who seek STORY_MUSIC,
+Also, seeking fans of STORY_MUSIC.
+
+It's like music anime.
 
 That evolves EPISODICALLY!
 
 Each MONTH. New Story "BITZ"
 
-With SOCIAL channels.
+With SOCIAL channels to stay in touch.
 
 > SPAZEFALCON luvz locals, because
 Locals luvz SPAZEFALCON!
@@ -130,6 +134,8 @@ We build following.
 
 We get bigger gigs - your cut goes up.
 
+It's that simple.
+
 SPAZEFALCON gives generously.
 Because SPAZEFALCON is above $.
 
@@ -137,12 +143,11 @@ The more you CONTRIBUTE,
 
 the more REWARDS will arrive!
 
-Can't EXPORT COLORADO LUV.
-So, EXCLUSIVE to COLORADO.
-
 ## CONTACT
 
 - email: al@pro
+
+- tell me about yourself.
 
 Enzo ~ : )
 
