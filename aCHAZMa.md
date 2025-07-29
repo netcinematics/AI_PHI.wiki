@@ -142,6 +142,9 @@ The remedy awaitzUs in a different direction (of concept_vector).
 
 In some cases a wolf ... can be fed by human, and rabbit can co-exist beyond the need of the wolf to taste blood. 
 
-> Someday, all_humans can exist together, beyond the need to draw blood. Because one day, like the wolf - we might SEE CLEARER - we can co-exist, becauze the CONCEPTS of DISCOURAGEMENT - NEEDNOTBE.
+> Someday, all_humans can exist together, beyond the need to draw blood. Because one day, like the wolf - we might SEE CLEARER - we can co-exist, becauze the CONCEPTS of DISCOURAGEMENT - NEED_NOT_BE.
 
+> The answer, for All_HUMANZ - ALWAYS LEARNING - new concepts in mind - beyond an unjust_rejection of valid concepts - NEEDNOTBE. 
+
+The answer is ALWAYZ_LEARN.
 
