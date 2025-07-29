@@ -168,5 +168,26 @@ aFLAWZa_Jealous_Ability
 
 AFLAWZa_Jealous_Possessa
 
+_____
 
+### aFLAWZa_aLIMITZa_LEARNa
 
+actual_actz_of_limited_learning 
+
+The original concept of "overthinking", was well intentioned, but flawed in the way the poorly named concept - is predictably twisted into - a bias against thinking in general.
+
+This unfortunate dilemma, of DISCOURAGEMENT - forces the "extrathinkers" to articulate the oversight of the misnomer and then clarify VOCABULARY to better match actual_reality. 
+
+Observably, for the "experts", a FOCUS on the plague of "underthinking" - is eventually a more important SOCIAL FOCUS - than of confused promotion of BIAS - against the GIFT of THINKING.
+
+aFLAWZa_aLIMITZa_LEARNa
+
+That is only one EXAMPLE.
+
+Two other logic flaws exist around: ageizm and partial knowledge authority.
+
+Precisely:
+
+- when an older person is unable to learn from a younger person - because the blocking concepts - is that they must always be parent - not ever a collaborator.
+
+- when an authority must always pretend to know information that a subordinate shares - so as to maintain power and never reveal mental conceptuality is always incomplete.
