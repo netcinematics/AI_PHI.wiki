@@ -109,7 +109,9 @@ For aFLAWZaQualiaMinda, AI will likely have impact on this concept_flaw by:
 
 1. Making it easier to evaluate WHO is best fit for certification - making acceptance more equitable and inclusive - as a basis of aQUALIaMINDa, and actual_quality_of_mind.
 
-### EXAMPLE: aFLAWZa_Honesty_Dissa
+### EXAMPLE - aHonestyaDissa
+
+aFLAWZa_Honesty_Dissa
 
 The earth has a long history grappling with honesty and dishonesty.
 
@@ -139,6 +141,21 @@ Likely AI will provide assistance in all these cases. One key example, that it k
 
 
 aFLAWZaTOTALaKnowa
+
+### aFLAWZaTOTALIZMa
+
+aTOTALIZMa
+
+aTOTALIZMa_Persona
+
+aTOTALIZMa_Logixa
+
+
+aFLAWZaTOTALIZMa_Persona
+
+aFLAWZaTOTALIZMa_Logixa
+
+
 
 
 
