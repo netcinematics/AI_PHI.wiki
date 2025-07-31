@@ -191,3 +191,20 @@ Precisely:
 - when an older person is unable to learn from a younger person - because the blocking concepts - is that they must always be parent - not ever a collaborator.
 
 - when an authority must always pretend to know information that a subordinate shares - so as to maintain power and never reveal mental conceptuality is always incomplete.
+
+____
+
+### aFLAWZa_aDissa_aTellecta
+
+
+____
+
+### aFLAWZa_aSoloa_aFocoa
+
+
+____
+
+### aFLAWZa_aLIMITZa_aVIEWZa
+
+
+
