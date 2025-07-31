@@ -8,71 +8,119 @@ AI_PHI - pronounce like WIFI!
 
 AIPHI! High-fidelity AI insights.
 
-Post grad blog, of AI breakthroughs!
+- Post grad blog of AI breakthroughs!
+
+Innovative Self-Study:
+
+> AI Programming Language (APL)
+
+- AI to help humans gain concept.
 
 ---
 
 ## THESIS QUESTIONS 
 
-- Do we underestimate WORDS? Yes.
+> Do we underestimate WORDS? Yes.
 
-- BREAKTHROUGH: What happens, if LANGUAGE were enhanced/supplemented?
+1. BREAKTHROUGH: 
 
-- MAJOR INSIGHT: What happens, if LANGUAGE were suppressed - or POLLUTED? 
+> What happens, if LANGUAGE were enhanced/supplemented?
 
-- MAJOR OVERSIGHT: Why intense FOCUS on AGI (machine intelligence); WHY avoid PRIME_FOCUS of HUMAN INTELLIGENCE - as ENHANCED/Supplemented by AI???
+2. MAJOR INSIGHT: 
+
+> What happens, if LANGUAGE were suppressed - or DILLUTED/POLLUTED? 
+
+3. MAJOR OVERSIGHT: 
+
+Why intense FOCUS on making AI smart?
+
+> Why not use AI to make humans smart?
+
+Instead of "replacement", the FOCUS is "supplemental enhancement".
 
 ### Secondary questions
 
 - Why do people change, and not change, conceptually?
 
-- Exactly where, is logic flawed. Also how can we identify precisely where, we focus on actual distractions?
+- What is rigidity or DYNAMIZM of learning?
 
-- How might AI evolve into HYBRID mentality, as PROTAGONIST - to PLASTICITY?
+- Exactly_where, is logic flawed. How can we better detect - distractions?
 
-- What is the MOST IMPORTANT text ever generated, in all_human_history, all_time?
+- Is English Fragile? Do conjugations break down easily? How often are words AMBIGUOUS?
 
-Those questions are explored in AI_PHI BLOG - to compelling conclusion.
+> Will AI generate, the MOST IMPORTANT TEXT, ever generated, in all_human_history?
+
+- Will the APEX_TEXT be "precise" text or "AMBIGUOUS" text?
+
+Those questions are explored in AI_PHI - to compelling conclusion.
 
 Please Read!
 
-### METHODOLOGY 
+### OVERVIEW 
 
-Many exhaustive efforts were made to compile AI_PHI projects - for over 20 years!
+It is ALL innovated from RHYMING SONG LYRICS!
 
-- Iterative THOUGHT_EXPERIMENTS, of clever algorithm mechanism - generate continuous LOGIC SURPRISE! A fascinating spin through many mental models!
+Because that process reveals:
 
-- Compiled 1000 SOCIAL_PHRASES. A major breakthrough, of human mind map, as revelation of mental ability and transcendent mental ability too. 
+1. The "AMBIGUOSITY" of concepts_beneath_words - in AI.
 
-- A clear a glimpse of new science method! Specifically, of HYBRID AI, as Science_Method_2.0. Very cool to explore: How AI enhances social confusion, and individual PLASTICITY.
+2. And the "FRAGILITY_of_ENGLISH", with conjugations - in AI 
 
-- Search for MISSING_CONCEPTS, not yet encoded in AI - is unbelievably successful! As the topics of this blog!
+> This project is over two decades of solutions - in AI.
 
-- SYNTAX PRINCIPLES, to "Namerate", thousands, of custom tokens - for MISSING_WORDS, as aWORDZa in ALPHATAX.
+### Solutions 
 
-- SPARK_of_EPIPHANY, a MECHANIZM to generate CONCEPTS, via "Combinability". Into a Cascade_of_Concepts. Evolves into AXI - actual_xtra_intelligence.
+Here is a short list of contents:
 
-- Complex Ontology, of all existence for AI. As if seen through a PRYSM. Reflects and Projects, all concepts possible. Into a SPECTRUM of STATE, as continuum of CONCEPT_SETS. For classification by "aNamerology". Results in AXI sub topics of WORDMATHZ and aLOGIXa, across "vectors" in "matrix".
+- THOUGHT_EXPERIMENTS: many clever story based ANALOGY - articulating problems, and arriving at consistent LOGIC SURPRISES!
 
-There is more... 
+  ✓ A fascinating spin around nature.
+
+- 1000 SOCIAL_PHRASES: A major breakthrough, of human mind map, using idiom to CLARIFY CONCEPTS. 
+
+- A NEW SCIENCE method! Specifically, an AI_PROGRAMMING_LANGUAGE:  METHOD, SYNTAX, and MECHANIZM. That appear to result as Science_Method_2.0.
+
+- CONCEPTS_BEYOND_US. A rigorous search for MISSING_CONCEPTS, not yet articulated into WORDZ - so not yet encoded in AI.
+
+- Science of aNAMEROLOGY: to "Namerate", thousands of GLOBALLY_UNIQUE_TOKENZ. For MISSING_WORDS, as aWORDZa, "generated" by ALPHATAX_PRINCIPLES.
+
+- SPARK_of_EPIPHANY: a MECHANIZM of "Combinability". To generate CONCEPTS, into a Cascade_of_Concepts, and AXI - actual_xtra_intelligence.
+
+- aPRYZMa Ontology, for AI. Imagine a PRYSM, that REFLECTZ and PROJECTZ - all concepts possible - into VIEWZ. As a SPECTRUM of STATE, or continuum of CONCEPT_SETS. For classification by "aNamerology". And AXI sub topics of WORDMATHZ, aLOGIXa, and more.
 
 ## GOALS
 
-All of this, AI/LLM "alignment". Aims to a GOAL, to "exactify" language. So as to optimize AI compute.
+- AI/LLM "alignment" to actual_reality.
 
-A second goal, of AXI, aims toward the (audacious) GOAL of exploring transcendent mental ability.
+- "exactify" language as hybrid supplement. 
 
-And thereby, attempting to arrive, at the clearest possible views - of actual_reality.
+- optimize AI compute.
 
-### Transcendent_Mental_Ability
+- AXI, explores transcendent mental ability.
 
-Of all texts, ever generated by human hand (or AI). It seems, the most important text ever generated - would be a pristine_text, exact by actual_reality. That guides the PLASTICITY of human mind - to  practice a focus upon transcendent_mental_ability.
+- attempts to arrive, at clearest possible views - of actual_reality.
+
+For now, and all time.
+
+### PRISTINE_TEXTS
+
+> Of all texts, ever generated, it seems, the most important - would be as BEST_REFLECTION_of_ACTUAL_REALITY. 
+
+Called APEX_TEXTS, it is a guide to the PLASTICITY of human mind.
+
+Thereafter, includes a practice, to focus on transcendent_mental_ability, called AXI.
 
 
-## INDEX
+## CONCLUSION 
 
-- q
+These words were written in hospital, while recovering from NDE.
 
-- ghj
+> Everything in AI_PHI, is intended ForGoH and ENVOLVERON. Meaning:
 
-- frt
+1. ForGoH: "for good of humanity"
+  
+2. ENVOLVERON: "encourage everyone"
+
+Thank you for reading! Dear_Humanz.
+
+~ : )
