@@ -6,7 +6,7 @@ Explore AI, LINGUISTICS, and Human Mind!
 
 AI_PHI - pronounce like WIFI! 
 
-AIPHI! High-fidelity AI insights.
+High-fidelity insights into AI 
 
 - Post grad blog of AI breakthroughs!
 
