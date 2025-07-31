@@ -2,6 +2,8 @@
 
 actual_actz_of_repair
 
+> If we cannot_see a Malady, we cannot repair a Malady, and in such state - we endure trauma in 
+
 Integral to all human existence, but not yet clearly seen. A MECHANIZM awaits us in-between tragedy and epiphany.
 
 > Between aTrauma and aSPARKa is amechanizma of aEN.
