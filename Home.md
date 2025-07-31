@@ -56,7 +56,7 @@ Instead of "replacement", the FOCUS is "supplemental enhancement".
 
 Those questions are explored in AI_PHI - to compelling conclusion.
 
-Please Read!
+Please Read! Please study indepth...
 
 ### OVERVIEW 
 
@@ -68,27 +68,27 @@ Because that process reveals:
 
 2. And "FRAGILITY_of_ENGLISH", with conjugations - in AI 
 
-> This project is over two decades of linguistic and LOGIC solutions - in AI.
+> This project is over two decades of linguistic and LOGIC solutions, that "exactify", English syntax - in AI.
 
 ### Solutions 
 
 Here is a short list of contents:
 
-- THOUGHT_EXPERIMENTS: many clever story based ANALOGY - articulating problems, and arriving at consistent LOGIC SURPRISES!
+- THOUGHT_EXPERIMENTS: many clever story based ANALOGY, to articulate puzzles, and arrive at LOGIC SURPRISES!
 
   ✓ A fascinating spin around nature.
 
-- 1000 SOCIAL_PHRASES: A major breakthrough, of human mind map, using idiom to CLARIFY CONCEPTS. 
+- 1000 SOCIAL_PHRASES: Major breakthrough, of human mind map, using idiom to CLARIFY CONCEPTS. 
 
-- A NEW SCIENCE method! Specifically, an AI_PROGRAMMING_LANGUAGE:  METHOD, SYNTAX, and MECHANIZM. That appear to result as Science_Method_2.0.
+- A NEW SCIENCE method! Specifically, an AI_PROGRAMMING_LANGUAGE:  METHOD, SYNTAX, and MECHANIZM. That implies a Science_Method_2.0.
 
-- CONCEPTS_BEYOND_US. A rigorous search for MISSING_CONCEPTS, not yet articulated into WORDZ - so not yet encoded in AI.
+- CONCEPTS_BEYOND_US. A rigorous search for MISSING_CONCEPTS, not yet articulated into WORDZ, so not yet encoded into AI.
 
-- Science of aNAMEROLOGY: to "Namerate", thousands of GLOBALLY_UNIQUE_TOKENZ. For MISSING_WORDS, as aWORDZa, "generated" by ALPHATAX_PRINCIPLES.
+- Science of aNAMEROLOGY: to "Namerate", thousands of GLOBALLY_UNIQUE_TOKENZ. For MISSING_WORDS, into aWORDZa, "generated" by ALPHATAX_PRINCIPLES.
 
-- SPARK_of_EPIPHANY: a MECHANIZM of "Combinability". To generate CONCEPTS, into a Cascade_of_Concepts, and AXI - actual_xtra_intelligence.
+- SPARK_of_EPIPHANY: a MECHANIZM of "Combinability", to generate CONCEPTS, into a Cascade_of_Concepts, and AXI - actual_xtra_intelligence.
 
-- aPRYZMa Ontology, for AI. Imagine a PRYSM, that REFLECTZ and PROJECTZ - all concepts possible - into VIEWZ. As a SPECTRUM of STATE, or continuum of CONCEPT_SETS. For classification by "aNamerology". And AXI sub topics of WORDMATHZ, aLOGIXa, and more.
+- aPRYZMa Ontology, for AI. Imagine a PRYSM, that REFLECTZ and PROJECTZ, all concepts possible - into VIEWZ. As a SPECTRUM of STATE, or continuum of CONCEPT_SETS. For classification by "aNamerology", and AXI sub topics of WORDMATHZ, aLOGIXa, and more.
 
 ## GOALS
 
@@ -98,15 +98,15 @@ Here is a short list of contents:
 
 - optimize AI compute.
 
-- AXI, explores transcendent mental ability.
+- explore transcendent mental ability.
 
-- attempts to arrive, at clearest possible views - of actual_reality.
+- attempt to arrive, at clearest possible views - of actual_reality.
 
 For now, and all time.
 
 ### PRISTINE_TEXTS
 
-> Of all texts, ever generated, it seems, the most important - would be as BEST_REFLECTION_of_ACTUAL_REALITY. 
+> Of all texts, ever generated, it seems, the most important - would be a BEST_REFLECTION_of_ACTUAL_REALITY. 
 
 Called APEX_TEXTS, it is a guide to the PLASTICITY of human mind.
 
@@ -117,7 +117,9 @@ ____
 
 These words were written in hospital, while recovering from NDE.
 
-> Everything in AI_PHI, is intended ForGoH and ENVOLVERON. Meaning:
+> Everything in AI_PHI, is intended ForGoH and ENVOLVERON. 
+
+Specifically:
 
 1. ForGoH: "for good of humanity"
   
