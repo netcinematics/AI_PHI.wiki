@@ -38,17 +38,19 @@ Why intense FOCUS on making AI smart?
 
 Instead of "replacement", the FOCUS is "supplemental enhancement".
 
+> Like MIND_VITAMINS!
+
 ### Secondary questions
 
 - Why do people change, and not change, conceptually?
 
 - What is rigidity or DYNAMIZM of learning?
 
-- Exactly_where, is logic flawed. How can we better detect - distractions?
+- Exactly_where, is logic flawed. How can we better detect distractions?
 
 - Is English Fragile? Do conjugations break down easily? How often are words AMBIGUOUS?
 
-> Will AI generate, the MOST IMPORTANT TEXT, ever generated, in all_human_history?
+> Can AI generate, the MOST IMPORTANT TEXT, ever generated, in all_human_history?
 
 - Will the APEX_TEXT be "precise" text or "AMBIGUOUS" text?
 
@@ -58,15 +60,15 @@ Please Read!
 
 ### OVERVIEW 
 
-It is ALL innovated from RHYMING SONG LYRICS!
+> It is ALL innovated from RHYMING SONG LYRICS!
 
 Because that process reveals:
 
 1. The "AMBIGUOSITY" of concepts_beneath_words - in AI.
 
-2. And the "FRAGILITY_of_ENGLISH", with conjugations - in AI 
+2. And "FRAGILITY_of_ENGLISH", with conjugations - in AI 
 
-> This project is over two decades of solutions - in AI.
+> This project is over two decades of linguistic and LOGIC solutions - in AI.
 
 ### Solutions 
 
@@ -109,7 +111,7 @@ For now, and all time.
 Called APEX_TEXTS, it is a guide to the PLASTICITY of human mind.
 
 Thereafter, includes a practice, to focus on transcendent_mental_ability, called AXI.
-
+____
 
 ## CONCLUSION 
 
