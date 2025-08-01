@@ -4,7 +4,15 @@ Actual ACTZ of Quality.
 
 This is a ATOMIC_TOKEN, that becomes a parent of many child CONCEPTS.
 
-Notice it chooses the PLAYFUL_SPELLING on purpose - the 'Y' instead of 'I' is a PRINCIPLE_of_ALPHATAX.
+For_Example:
+
+> aQUALYaMINDa - basically, means "healthy mind". 
+
+### technical example
+
+Notice how it chooses, on purpose, the PLAYFUL_SPELLING - of the 'Y' not 'I'.
+
+That is by a PRINCIPLE_of_ALPHATAX to add a playful QUALITY!
 
 aQUALYa is better spelling, than aQUALIa, because the emphasis on sound is more PRECISE.
 
