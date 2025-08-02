@@ -14,7 +14,13 @@ aCenterizma - is a MECHANIZM for seeing selfishness or selflessness spectrum.
 
 ____
 
-### 
+### centralized and decentralized
 
-Public adoration but not actual private encouragement.
+Unbelievably, all human WIZDOM - appears to arrive at a CENTRAL POINT (a mind) - centralized process - thinking 
+
+Then a decentralized process of FLOWZ, as it is a spark - spread from mind_to_mind.
+
+Look how we do not easily switch between modes of learning and echo.
+
+
 
