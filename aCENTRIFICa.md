@@ -1,12 +1,20 @@
 aCENTRIFICa
 
-a phenomena of natural self-centeredness, worth review.
+actual_actz_of_centeredness.
 
-Every view of existence is by a centered view.
+Partly,a strange_nature phenomena, that every human MINDZEYE - exists around a singular point in space 
 
-Also thinking of self while alone.
+But then two other phenomena of VIEWS 
 
-Thinking of others.
+1. Animalistic, self-centeredness.
+
+2. Beyond animalizm - empathy and other abilities.
+
+aCenterizma - is a MECHANIZM for seeing selfishness or selflessness spectrum.
+
+____
+
+### 
 
 Public adoration but not actual private encouragement.
 
