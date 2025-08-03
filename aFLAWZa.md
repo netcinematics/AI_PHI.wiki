@@ -210,3 +210,22 @@ ____
 
 ### aFLAWZa_aLogic_Scope
 
+____
+
+### aFLAWZaCONFLATEZa
+
+Many examples. Two that are very sad 
+
+- aFLAWZaCONFLATEZaDissa
+
+- aFLAWZaCONFLATEZaCOMPEDITa
+
+For both, a shadow is not required to access Xtra. And competition is not required to perform in flow state.
+
+Yes. Both happen - but there are better ways to access Xtra.
+
+The conflation is between the forced way to gain Xtra and that it is the only way - and must be required.
+
+In reality, the opposite is true. When flow and Xtra are accessed anytime - darkness and competition are uninteresting.
+
+
