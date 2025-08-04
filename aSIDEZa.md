@@ -27,6 +27,8 @@ A search for a vocabulary to describe a large concept_set, of evasive VECTORZ - 
 - aPATHZa
 - aVIEWZa
 - aCHOIZEa
+- aDYNAMOa
+- aSTATICa
 
 ### ancient_oppoze_aENa
 
