@@ -203,4 +203,29 @@ We chooze to act kind or project skorn.
 
 > These are CONCEPTS in minds - not a totality of persona.
 
+###
+
+ "taking sides", "off sides", and "farsides". 
+
+"Farsiderz" speak to to with concepts in mind far beyond contemporary incomplete views.
+
+We see that a responsibility is forced, to respond - respectfully - to actual_false_concepts. We also see a massive imbalance between aFalza churning rapidly into the minds of the innocent - and aFactza slowly responding with feeble precision - but easily distracted - twisted - and Distroyed. So as the pollution of logic, continues unopposed - most often in SILENCE.
+
+So it is the creed of farsiderz to see where misinformation divides us, and to seek practical remedy - with clear view of all concepts -  especially the concepts distorted, incomplete, and actually missing from mind.
+
+The falconz of farsidez fly high to see all VIEWZ. Then not to leverage, compete, or argue - but decipher a remedy from the mess, and present in a best_reflection_of_actual_reality, an encoding for PLASTICITY or AI - as minimal Pristine_Text.
+
+Falconz as farsiderz, read and change text within AI - to best augment a view of ACTUEALITY.
+
+Falconz come together around the pursuit of ACTUEALITY and justice it defined for the peaceful who were unable to experience freedom.
+
+That is the ENCOURAGING aspect of SIDEZ. 
+
+Dynamic minds - not static minds.
+
+Study to LEARN - not static to serve.
+
+
+
+
 
