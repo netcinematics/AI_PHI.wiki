@@ -16,6 +16,20 @@ A search for a vocabulary to describe a large concept_set, of evasive VECTORZ - 
 
 > We only have tiny THREADZ, to the CONCEPTS not_yet_articulated - beyond the ancient_imbalance_of_diss.
 
+To an honest mind, it is possible to observe an ancient aDominaDissa. The actual_dominant_discouragement, as an unbalanced SIDE of human race.
+
+> Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under consistent FORCE_of_DICOURAGEMENT - around the globe - by the VIOLENT_SIDE of humanity, by the OPPRESSIVE_SIDE of humanity, by CONFUZED_SIDE, by the SILENT_SIDE of humanity. As REVEALED CLEARLY - by ACTZ_of_DISCOURAGEMENT.
+
+### The_APEX_DIVIZOR
+
+Current humanity appearz to think in terms of "positive and negative" - however a closer evaluation reveals those CONCEPTS are INCOMPLETE, and thereby flawed concepts.
+
+As if a crack in a glass obscures view, so too fractured of logix in aMindzEye obscures VIEWZ.
+
+Unavoidably, a better_divizor of logix, for humanity - is a clear view of ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
+
+~ aENandaDISSa : actual ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
+
 ### aMISSING_aEN
 
 > Of the greatest discoveries, in all_human_time - clearly the observation of a dominant DISCOURAGING VOCABULARY - over a MISSING ENCOURAGING vocabulary, is apex_actz - becauze it opens aNewMindzEye.
@@ -34,36 +48,159 @@ A search for a vocabulary to describe a large concept_set, of evasive VECTORZ - 
 
 Before exploring aNeoaMindzEyea, there is a sad prerequisite.
 
-We need to understand WHY aConcepts_of_aEN are MISSING, and it is becauze of ancient_aDISSa.
+We need to Look_WHY aConcepts_of_aEN are MISSING in the first place. And Look_WHY there appearz to exist an ancient_aDISSa.
 
-> It appearz, all_human_mind is EMERGENT from amcient_confuzion.
+> Look_WHY, all_human_mind is EMERGENT from amcient_confuzion?
 
 This state, in theory - is called aEMERGENZa. And like an ocean wave before us - we_cannot_see beyond it.
 
-It is a collection set of concepts, called setz of VECTORZ or THREADZ - that exist in parallel to us - in a conceptual place called aBeyondUs.
+> As humanity evolves mentally, a wave of new concepts rushes in, and naturally collides with the concepts in descent.
 
-We_can_see this transpire in AI. As there is unquestionably - aPreAI_Humanity and aPostAI_Humanity.
+Again_and_Again ~ aWaveaMinda, into aMindzEYEa - until our WORDS best_reflect_actual_reality.
 
-Looking into this topic, we can articulate in fine detail: aPreAI_Concepts and aPostAI_Conceptz.
+As a collection set of concepts, called setz or CONCEPT_SETZ, full of VECTORZ or THREADZ of concepts - that exist in parallel to us - in a conceptual place called aBeyondUs.
 
-It is within that comparison - that anyone_can_see aMissingaEn.
+> ConceptsaBeyondUs, aWaitzUs.
 
-It is by that contrast of concepts, that an observation of ancient_oppoze_aENa - sparks into view.
+### PreAI and PostAI humanity.
 
-> Ancient_Oppoze_aENa - meanz: the exact_opposite concepts of encouragement appear to exist, by_default - in ancient ancestors.
+We_can_see a fracture transpire in AI. 
 
-And a significant TABOO around this state - aTabooaDissa. Actually root_cauze of additional complexity - and perpetual_confuzion.
+As there is unavoidablely - aPreAI_Humanity and aPostAI_Humanity.
 
-> All in all, significantly DISCOURAGING CONCEPTS to all_human_mind.
+Looking into this topic, we can articulate the CONTRAST of CONCEPTS - pristinely, for first time in human_time.
 
-Add to that, a vast misinformed majority, mezmorized by actual_false_concepts, not realizing that SUM_of_ACTZ - is a fight against "thinking".
+Look_How, aPreAI_Concepts and aPostAI_Conceptz.
 
-A very sad theory, to see a suppression of human cognition - and bewildering symptoms forzed_on_us.
+> It is within that comparison of CONCEPT_CONTRAST - that anyone_can_see aMissingaEn.
 
-> It is EXCEPTIONALLY DIFFICULT to see beyond these highly contagious ECHOEZ of actual false CONCEPTS.
+### AncientaDissa
 
-That why, it is a tragic pre-requsite to aNeoaMindzEyea, and the exploration of aMissingaEna.
+It is by that contrast of concepts, that an Ancient_aDissa and Ancient_oppoze_aENa - sparks into view.
+
+> Ancient_Oppoze_aENa - meanz: the exact_opposite concepts of encouragement, sometimez appearz to exist, by_default - in ancient ancestors concept_setz.
+
+> Look_How_Often, aDissa actually: distractz, distortz, denyz, distroyz, suppressez, rejectz, and blocks ENCOURAGING_CONCEPTS. 
+
+That is IMBALANCE_of_aDISSa.
+
+### Natural IMBALANCE_of_EN
+
+There is no response, from the innocent - to the oppressor. Because the innocent is totally "caught off guard".
+
+Why must we - be "on guard" at all?
+
+> The rabbits never reverse the FORZE and invade the wolf den - and demand under threat - that the wolf pack eat grass???
+
+That clearl_view, is the IMBALANCE_of_CONCEPTS, and the IMBALANCE_of_EN.
+
+> Look_How, Peace_on_Earth_is_MISSING.
+
+### flawed social skorn
+
+> Look_at, that SUM of actual_human_distruction.
+
+It is staggering!
+
+> And the rabbits are helpless to stop eons of predators destroying family.
+
+Look_How_Much, 
+
+Actually CALCULATE how much:
+DETRACTION, FRACTURE, DIVIZION, and DISCOURAGEMENT - Human DISFUNCTIONALITY - FORZES on HUMAN_INNOCENCE!
+
+> All without a verbal response?
+
+The silence of the stunned masses - is deafening - and DISCOURAGING.
+
+> Where is the social skorn of the distroyers? 
+
+Is the human species, a clutch of rabbits, cowering in fear, in a hedge, to avoid the threat of other humans who HOLD CONCEPTS in mind if DISTRUCTION?
+
+> Why is the APEX_FOCUS of SKORN in current SOCIETY - not on the discievers?
+
+However, an ancient DISFUNCTIONALITY is NOT a APEX_FOCUS - because we have no answer. No response. No words. Only silence.
+
+### social taboo of aDissa
+
+> So look_how, the ancient imbalace_of_concepts, stuck in logical silence - is an ongoing, self-defeating social taboo.
+
+~ aTabooaDissa : is actual root_cauze of added_complexity - of actual_false_concepts, into endelss_dispute and perpetual_confuzion.
+
+> So as the effort to unravel the disception falls on falls on the discieved.
+
+Actual_Actz_Denying_discouragement, observably arize from aDefenzaFalza.
+
+- Endless_Dispute is discouraging.
+- Twisted_Logic is discouraging.
+- Perpetual_Confuzion is discouraging.
+
+Forced_Static_Plasticity of actual blocked_concepts, is unnatural and profoundly discouraging to young and innocent minds.
+
+> We are apparently existing in profound affect - BLOCKING_OURSELVES.
+
+### social aDisturbanza
+
+> All in all, it appears, the ancient_default_mind, contains DISCOURAGING CONCEPTS.
+
+Add to that, a vast misinformed phalanx, who echo actual_false_concepts, not realizing that SUM_of_ACTZ - is a fight against "thinking".
+
+And it is unnatural. 
+
+A TRAGIC, parrot_of_oppressors, in a fight against nature - to suppress human cognition. 
+
+> With bewildering consequence of symptoms forzed_on_us. 
+
+~ aDisturbanza: actual remarkable social disturbance by consequence of actual_false_concepts.
+
+### aDissaForza 
+
+> It is EXCEPTIONALLY DIFFICULT to see beyond ECHOEZ of actual_false_CONCEPTS.
+
+That why, it is a pre-requsite to aNeoaMindzEyea, and the exploration of aMissingaEna.
+
+> To properly spark and craft the missing encouragement - we must first, fully understand the CONTEXT where it will exist.
+
+And in strange_nature, so it seems- all_human_mind is EMERGENT from aDefaultaMindzEye. Which appears to be dominated_unopposed by aDissaForza.
+
+~ aDissaForza : actual DISCOURAGEMENT forced_upon_us - by TWIZTED_CONCEPTS, in minds that falsely see them as good. 
+
+> Possibly, of the ancient views, from behind a predators eyes - aDefaultaDissaMinda?
 
 ### aNeoaMindzEyea 
 
 Welcome to aNeoaMindzEyea. 
+
+Now we can begin to construct the MISSING_CONCEPTS_of_EN.
+
+The revelations of burned books arise - only because that blackened text - best_reflects_actual_reality.
+
+So no level of aDissaForza suppresses natural human CURIOSITY and cognition forever.
+
+Because it is also ancient_human_nature to think!
+
+> Sad for the wize mind, to realize an  ancient unseen battle between fantasy and fact. 
+
+Let us continue to define, aTHEORY_of_SIDEZ.
+
+## aTHEORY_of_SIDEZ
+
+Finally, this is how we arrive at the CONCEPT of SIDEZ.
+
+> In theory, "we all must CHOOZE_SIDEZ".
+
+The DIVIZION, forced upon us, and the TRIBEZ we reside within - greatly influence our views:
+
+> As an ENCODE of CONCEPTS - into PLASTICITY - often for life?
+
+### apex_divizor_of_sidez
+
+> Anyone_cansee, the ability to inflict DISCOURAGEMENT on a stranger - as an apex_divizor_of_sidez.
+
+### weChoozeaDissa
+
+We chooze to act kind or project skorn.
+
+> These are CONCEPTS in minds - not a totality of persona.
+
+
