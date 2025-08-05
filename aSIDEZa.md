@@ -1,34 +1,36 @@
 # aSIDEZa
 
-actual ACTZ of remarkable choices.
+From observation of strange_nature, aSIDEZa : is the actual ACTZ of remarkable choices, based on NEW CONCEPTS - so as to result in "two sides" of opinion.
 
 #### DESCRIPTION:
 
-As in "taking sides", "off sides", and "farsides".
+This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
+
+- "taking sides", 
+- "off sides",
+- "farsides".
+- seeing different SIDES
+- choose a side
 
 ## CONTEXT OVERVIEW 
 
-To understand aSIDEZa: the natural occuring conceptual_divizions across humanity - this context review is essential.
+To understand aSIDEZa: it is a strange_nature of conceptual_divizions across humanity.
 
-There may be some flawed CONCEPTS, that are possibly aTaboo, which may need to be overcome - to see clearly.
+So a context overview is essential.
+
+There may be some flawed CONCEPTS, possibly aTaboo, which may need to be cleared up first - to see clearly.
 
 ### concept
 
-This concept of SIDEZ, stems from PATHZ and WAYZ. And is ground-breaking.
+This concept of SIDEZ, is a parent concept above: 
 
-It is an aspect of XTRAVIEWZA.
+PATHZ, WAYZ, TRIBEZ and THREADZ. 
 
-> The theory is that SIDEZ are made of CONCEPTS - and the choice is about CONCEPTS in mind - not a review.
+It is a ground-breaking aspect of XTRAVIEWZA. Detailed elsewhere.
 
-Sub topics from social_phrases:
+> The theory of SIDEZ, is that TRIBEZ are made of CONCEPTS - and we are not fully aware of all VIEWS - before being forced to "Chooze SIDEZ". 
 
-- Society is "off sides"
-
-- Seeing from aFAR_SIDEZ.
-
-- "seeing different SIDES of the same problem".
-
-- "choosing SIDES".
+Thereafter, locked in to TRIBE and CONCEPT - blocking conceptual evaluation.
 
 > Ask: who makes us choose sides - and what if it is based on a MIRAGE?
 
