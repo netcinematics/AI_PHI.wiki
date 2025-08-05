@@ -6,15 +6,60 @@ actual ACTZ of remarkable choices.
 
 As in "taking sides", "off sides", and "farsides".
 
-### Theory
+## CONTEXT OVERVIEW 
 
-This concept of SIDEZ stems from PATHZ and WAYZ.
+To understand aSIDEZa: the natural occuring conceptual_divizions across humanity - this context review is essential.
 
-It is of XTRAVIEWZA, thus a bit blurry in logix ... still.
+There may be some flawed CONCEPTS, that are possibly aTaboo, which may need to be overcome - to see clearly.
 
-A search for a vocabulary to describe a large concept_set, of evasive VECTORZ - actually_missing in the CANNOTSEE.
+### concept
 
-> We only have tiny THREADZ, to the CONCEPTS not_yet_articulated - beyond the ancient_imbalance_of_diss.
+This concept of SIDEZ, stems from PATHZ and WAYZ. And is ground-breaking.
+
+It is an aspect of XTRAVIEWZA.
+
+> The theory is that SIDEZ are made of CONCEPTS - and the choice is about CONCEPTS in mind - not a review.
+
+Sub topics from social_phrases:
+
+- Society is "off sides"
+
+- Seeing from aFAR_SIDEZ.
+
+- "seeing different SIDES of the same problem".
+
+- "choosing SIDES".
+
+> Ask: who makes us choose sides - and what if it is based on a MIRAGE?
+
+This is the exploration of actual_actz_of_sidez.
+
+### Backstory 
+
+An intrepid search, was conducted - for a vocabulary to describe large and unseen concept_setz.
+
+Both, concepts_held_in_mind, and actually_missing - in the CANNOTSEE.
+
+The problem is concepts_in_mind, and concept_voidz - are UNPROVABLE.
+
+But they can be inferred to exist, so what follows is a description of state.
+
+### ancient_imbalance
+
+Look along the time span of ancient _human_mentality.
+
+> We have always had incomplete information, and today still have CONCEPTS not_yet_articulated.
+
+One example, is the ancient_imbalance - between known and UNKNOWN.
+
+### aEMERGENZa 
+
+> Anyone_CanSee, a gradual transition, for all_human_mind, across all_society from UNKNOWN to KNOWN - as aEMERGENZa.
+
+This remarkable emergence of awareness, across all_time - is similar to babies growing up, and a sleeping mind waking up.
+
+
+
 
 To an honest mind, it is possible to observe an ancient aDominaDissa. The actual_dominant_discouragement, as an unbalanced SIDE of human race.
 
@@ -52,7 +97,7 @@ We need to Look_WHY aConcepts_of_aEN are MISSING in the first place. And Look_WH
 
 > Look_WHY, all_human_mind is EMERGENT from amcient_confuzion?
 
-This state, in theory - is called aEMERGENZa. And like an ocean wave before us - we_cannot_see beyond it.
+This state, of aEMERGENZa, is like an ocean wave before us - we_cannot_see beyond it.
 
 > As humanity evolves mentally, a wave of new concepts rushes in, and naturally collides with the concepts in descent.
 
