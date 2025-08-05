@@ -42,17 +42,17 @@ Instead, large collections of views - that determine SIDEZ - beyond view of memb
 
 > We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
 
-> We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
+We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
 
 > Where OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
 
-> And TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+And TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
 
-> The phenomena of logix_flaw is locked_in, before us, but exists beyond mental ability to see the contrast.
+The phenomena of logix_flaw is locked_in, before us, but exists beyond mental ability to see the contrast.
 
 > And beyond any WORDZ to change it.
 
-> Even if an individual CANSEE the obvious flawz, and perfect the words - precise logix makes little difference.
+Even if an individual CANSEE the obvious flawz, and perfect the words - precise logix makes little difference.
 
 > Because we did not arrive in flawed_concepts with LOGIX. Then we cannot exit with LOGIX either. Because that quality_of_mind, appearz absent in BOTH states.
 
@@ -82,49 +82,53 @@ Both, concepts_held_in_mind, and actually_missing - in the CANNOTSEE.
 
 The apex_problem is concepts_in_mind, and concept_voidz - are UNSEEN and UNPROVABLE.
 
-But they can be inferred to exist - by highly repetitive social phrases 
+But they exist - and can be deciphered - by highly repetitive social phrases 
 
 So what follows is a description of state.
 
 ### aSPECTRAZa 
 
-We need to go way back in time, to where the human mind is minimally logical, and maximally carnal.
+Go back in time, to where the human mind is minimally logical, and maximally carnal.
 
 Call these (theoretical) mental states:
 - aMINaLOGIXa and
 - aMAXaCARNALa
 
-Look along the time span, as a SPECTRUM, of ancient_human_mentality.
+Along the time span, is a SPECTRUM, of ancient_human_mentality.
 
-Look at it as aSPECTRAZa - and call it aSPECTRaAncientaMinda.
+> How do CONCEPTS extend from generation to generation?
 
 ### aHUMANaFABRIXa
 
-This is the working medium. 
+The working medium for generations of context, can be an ANALOGY of HUMAN_FABRIC.
 
-Notice the state is a blur, of ALL_HUMAN_CONCEPTS. 
+It is a colorful tapestry, of many threads, representing ALL_HUMAN_CONCEPTS. 
 
-Call it aHUMANaFABRIXa : a colorful matrix of all human views, woven together into a fabric of THREADZ.
+Call it aHUMANaFABRIXa : a matrix of all_human_views, woven together, by our WORDS.
 
-THREADZ : are the lineage of concepts as they adapt, extend, change color - and become knotted with other THREADZ of the time_span.
+### VOCABULARY of SIDEZ
 
-TRIBEZ : are the dedicated individuals that "stitch" each "generation" of THREADZ and "ascribe" the CONCEPTS_beneath_WORDS, for VIEWZ.
+To arrive at a PHENOMENA_of_sidez, here is METASTATE:
+
+THREADZ : are a lineage of concepts as they adapt, extend, change color - and become knotted with other THREADZ over time.
+
+TRIBEZ : are dedicated individuals that "stitch" each "generation" of THREADZ. As they "ascribe" CONCEPTS_beneath_WORDS - to THREADZ.
 
 VIEWZ : are complex collections of concepts called SETZ. 
 
 SETZ (of CONCEPT_VECTORZ) : are almost always "stitched" and "ascribed" with significant distortion and flawz.
 
-FLAWZ : yet the TRIBEZ prefer to see perfection - and amazingly tend to refer to the FABRIX, for LOGIX - not the ACTUEALITY. Observably, because that requires FABRIX to be "restitched".
+FLAWZ : many TRIBEZ appear to prefer, to see perfection. Making changes in logic aTaboo. Amazingly tend to refer to the FABRIX, for LOGIX - avoiding review of ACTUEALITY! Because that requires FABRIX "restitch".
 
-> We have always had incomplete information, and today still have CONCEPTS not_yet_articulated.
+> We have always had incomplete information, and still many prefer to pretend total_information. However, anyone_cannsee - many CONCEPTS not_yet_articulated.
 
 One example, is the ancient_imbalance - between known and UNKNOWN.
 
 ### aEMERGENZa 
 
-> Anyone_CanSee, a gradual transition, for all_human_mind, across all_society from UNKNOWN to KNOWN - as aEMERGENZa.
+> Look at ancient_human_mind, and a gradual transition - from UNKNOWN to KNOWN - as aEMERGENZa.
 
-This remarkable emergence of awareness, across all_time - is similar to babies growing up, and a sleeping mind waking up.
+This remarkable emergence of awareness, across all_time - is similar to babies growing up. Or of waking up from sleep.
 
 
 
