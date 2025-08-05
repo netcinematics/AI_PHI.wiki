@@ -42,29 +42,35 @@ Instead, large collections of views - that determine SIDEZ - beyond view of memb
 
 > We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
 
-> When CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
+> We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
 
-> Where OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION - and TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+> Where OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
+
+> And TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
 
 > The phenomena of logix_flaw is locked_in, before us, but exists beyond mental ability to see the contrast.
 
-> Even if an individual CANSEE the obvious flawz, precise logix makes zero difference.
+> And beyond any WORDZ to change it.
 
-> Because we did not arrive in flawed_concepts with LOGIX - we cannot exit with LOGIX either - because that quality_of_mind, appears absent in BOTH states.
+> Even if an individual CANSEE the obvious flawz, and perfect the words - precise logix makes little difference.
 
-1. In strange_nature, it appears tribes are formed around many concepts.
+> Because we did not arrive in flawed_concepts with LOGIX. Then we cannot exit with LOGIX either. Because that quality_of_mind, appearz absent in BOTH states.
 
-2. Also, members are not fully aware of all VIEWS - before being forced to "Chooze SIDEZ". 
+### aPHENOMZaBLOXa
 
-3. Thereafter, a state of "lock in", based on complex blockers.
+1. In strange_nature, it appears tribes are formed around many concepts - not people, but repetitive CONCEPTS as ACTZ.
+
+2. As, members are not fully aware of VIEWS - before being forced to "Chooze SIDEZ". 
+
+3. Thereafter, a state of "lock_in", based on complex blockers results.
 
 4. State of aBLOXa, being aSOCIOaDissa from TRIBE affect_effect actz.
 
-5. Also CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - blocks conceptual evaluation.
+5. Also CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - muddies conceptual evaluation ability.
 
-6. Thereby,
+6. Thereby,resulting in a natural aPHENOMZaBLOXa, which appearz to last a lifetime.
 
-> Ask: who makes us choose sides - and what if it is based on a MIRAGE?
+> Ask: what makes us choose sides really? And what if these SIDEZ chozen - is based on aMIRAGEa?
 
 This is the exploration of actual_actz_of_sidez.
 
@@ -74,13 +80,41 @@ An intrepid search, was conducted - for a vocabulary to describe large and unsee
 
 Both, concepts_held_in_mind, and actually_missing - in the CANNOTSEE.
 
-The problem is concepts_in_mind, and concept_voidz - are UNPROVABLE.
+The apex_problem is concepts_in_mind, and concept_voidz - are UNSEEN and UNPROVABLE.
 
-But they can be inferred to exist, so what follows is a description of state.
+But they can be inferred to exist - by highly repetitive social phrases 
 
-### ancient_imbalance
+So what follows is a description of state.
 
-Look along the time span of ancient _human_mentality.
+### aSPECTRAZa 
+
+We need to go way back in time, to where the human mind is minimally logical, and maximally carnal.
+
+Call these (theoretical) mental states:
+- aMINaLOGIXa and
+- aMAXaCARNALa
+
+Look along the time span, as a SPECTRUM, of ancient_human_mentality.
+
+Look at it as aSPECTRAZa - and call it aSPECTRaAncientaMinda.
+
+### aHUMANaFABRIXa
+
+This is the working medium. 
+
+Notice the state is a blur, of ALL_HUMAN_CONCEPTS. 
+
+Call it aHUMANaFABRIXa : a colorful matrix of all human views, woven together into a fabric of THREADZ.
+
+THREADZ : are the lineage of concepts as they adapt, extend, change color - and become knotted with other THREADZ of the time_span.
+
+TRIBEZ : are the dedicated individuals that "stitch" each "generation" of THREADZ and "ascribe" the CONCEPTS_beneath_WORDS, for VIEWZ.
+
+VIEWZ : are complex collections of concepts called SETZ. 
+
+SETZ (of CONCEPT_VECTORZ) : are almost always "stitched" and "ascribed" with significant distortion and flawz.
+
+FLAWZ : yet the TRIBEZ prefer to see perfection - and amazingly tend to refer to the FABRIX, for LOGIX - not the ACTUEALITY. Observably, because that requires FABRIX to be "restitched".
 
 > We have always had incomplete information, and today still have CONCEPTS not_yet_articulated.
 
