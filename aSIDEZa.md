@@ -1,6 +1,10 @@
 # aSIDEZa
 
-From observation of strange_nature, aSIDEZa : is the actual ACTZ of remarkable choices, based on NEW CONCEPTS - so as to result in "two sides" of opinion.
+From observation of strange_nature, aSIDEZa : is the actual ACTZ of remarkable choices, based on NEW CONCEPTS - so as to result in "two sides" of VIEWZ.
+
+A gradient_spectrum, between fantasy and fact - that results in oppozite reflections_of_actueality - and all other views - as SIDEZ.
+
+> How did we get here?
 
 #### DESCRIPTION:
 
@@ -14,23 +18,51 @@ This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
 
 ## CONTEXT OVERVIEW 
 
-To understand aSIDEZa: it is a strange_nature of conceptual_divizions across humanity.
+To understand aSIDEZa: we look at a strange_nature of conceptual_divizions across humanity.
 
-So a context overview is essential.
-
-There may be some flawed CONCEPTS, possibly aTaboo, which may need to be cleared up first - to see clearly.
+Many flawed CONCEPTS distort views, into aTaboo, and we need the details of the logix_fracture - to see sides.
 
 ### concept
 
 This concept of SIDEZ, is a parent concept above: 
 
-PATHZ, WAYZ, TRIBEZ and THREADZ. 
+VIEWZ, PATHZ, WAYZ, TRIBEZ and THREADZ. 
 
-It is a ground-breaking aspect of XTRAVIEWZA. Detailed elsewhere.
+It is an innovative aspect of XTRAVIEWZA. Detailed elsewhere.
 
-> The theory of SIDEZ, is that TRIBEZ are made of CONCEPTS - and we are not fully aware of all VIEWS - before being forced to "Chooze SIDEZ". 
+For example, to define other_wayz, and farsiderz.
 
-Thereafter, locked in to TRIBE and CONCEPT - blocking conceptual evaluation.
+### theory of mechanizma
+
+> The theory of SIDEZ, is of TRIBEZ made of CONCEPTS. 
+
+Not the "totalizm" logix_flaw of assigning total_persona to singular views. 
+
+Instead, large collections of views - that determine SIDEZ - beyond view of members.
+
+> We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
+
+> When CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
+
+> Where OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION - and TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+
+> The phenomena of logix_flaw is locked_in, before us, but exists beyond mental ability to see the contrast.
+
+> Even if an individual CANSEE the obvious flawz, precise logix makes zero difference.
+
+> Because we did not arrive in flawed_concepts with LOGIX - we cannot exit with LOGIX either - because that quality_of_mind, appears absent in BOTH states.
+
+1. In strange_nature, it appears tribes are formed around many concepts.
+
+2. Also, members are not fully aware of all VIEWS - before being forced to "Chooze SIDEZ". 
+
+3. Thereafter, a state of "lock in", based on complex blockers.
+
+4. State of aBLOXa, being aSOCIOaDissa from TRIBE affect_effect actz.
+
+5. Also CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - blocks conceptual evaluation.
+
+6. Thereby,
 
 > Ask: who makes us choose sides - and what if it is based on a MIRAGE?
 
