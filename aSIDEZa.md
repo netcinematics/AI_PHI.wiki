@@ -190,15 +190,37 @@ Use your NATURAL_MIND,
 to decipher some aspect of this strange_and_twisted_existanze.
 Until ACTUEALITY is clear.
 
-To start, we must define_all_PHENOMZa.
+To start, we define_all_PHENOMZa.
+
+So as to cast the shape of our PRYZM_VIEWZ. 
+
+Onward!
 
 ### aPhenomzaFLAWZa
 
 > Over time, flawed_concepts are predictable to occur! Yet when confronted - are remarkably static to resolve.
 
-It appears human ingenuity is inverted, via aINVERZa statez - to be remarkably evasive to conserve mental energy - and not evaluate concept_beneath_words!
+> How are false_concepts historically resistant to correction?
 
-> Observably, a mental_shortcut produces the "glitch", and then the mental_shortcut - ignores the glitch!
+It appears human ingenuity, creativity, and imagination is remarkable for concept creation, and evasive to correction.
+
+> Look how complex logic, "ascribed" in ink or stone, makes changes aTaboo! Why? 
+
+Because there is no DELETE BUTTON!
+
+Think of it, entire books would be ruined - with minor flawz!
+
+The words must be pristine - and also - "without question".
+
+> Amazingly, for a "restitch" of FABRIX - it is easier to DENY_NEW_FACTZ, and avoid a review of ACTUEALITY! Than to recarve the stone pictograph.
+
+That way, authority of text is preserved, with mental energy conserved, and cost of the FABRIX_of_LOGIX, forever_after - a conceptually_knotted_mess!
+
+But too AMBIGUOUS and elusive of logic  to prove - most are overwhelmed - mezmorized - and prefer induction into the tribe, by echo of parchment and stone. The deal is sealed - for life.
+
+Clearly, we can find other_wayz.
+
+> Let's be honest, that ancient_human_logic was advanced as the technology of the times - and was simply in need of a pink eraser, reboot, or backspace button!
 
 ### aPhenomzaMEZMORIZMa
 
@@ -210,22 +232,20 @@ Within aFlawzaConcepta, we are speechless, and in statez of befuddlement - as in
 
 Because the practice, to recognize and resolve flawz - is an elusive_ability - for perpetual_confusion?
 
+
 ### aPHENOMZaNONaEVALUATEZa
 
 Counter intuitive, but sensible:
 
 > Because we did not arrive in flawed_concepts with LOGIX. We cannot exit with LOGIX either?
 
-As if LOGIX is an elusive_ability.
+Because LOGIX is not in use! It is an elusive_ability. We can infer a MISSING_CONCEPT possible - and ask about a concept_void.
 
-The glitch, BLOX logix:
-- as flaw is set in PLASTICITY 
-- as flaw is echoed, and 
-- as flaw is under REMEDY 
+Informed questions as to the state of concept vectors - allow questions that reveal the void on the spot.
 
 Social_Phrases reveal lack of evaluation.
 
-Because that ability to review, appearz absent, ignored, elusive or glitched.
+Because the ability to review, appearz absent, ignored, elusive or glitched.
 
 ### aPHENOMZaTOTALIZMa 
 
@@ -257,7 +277,7 @@ Proposed MECHANIZMA_aBLOXa:
 
 6. Thereby, resultz in a natural aPHENOMZaBLOXa, of evasive_ability, to use imagination, to cleverly invert reality - which appearz to last a lifetime.
 
-### aPhenomza_OneWayEnemy 
+### aPhenomza_ForeverEnemy 
 
 - once we choose sides, and friend chooses the other_side, it is a conversion to stranger - and never back to friend again?
 
@@ -271,6 +291,16 @@ Thus the phenomena of a one way enemy.
 
 The aMIRAGEa, that other_siderz - are so deeply painted as enemy - that decades of goodness - do not change the view.
 
+### aPhenomza_GLITCH_aBLOXa
+
+The glitch, BLOX logix:
+- as flaw is set in PLASTICITY 
+- as flaw is echoed, and 
+- as flaw is under REMEDY 
+
+> Observably, a "mental_shortcut" creates a "glitch", and then the same mental_shortcut - appears responsible for ignoring the glitch! 
+
+And ensuring the tribe does to, conveys position of power, as actually based on aMEZMORIZMa of aMIRAGEa.
 
 ## questions 
 
@@ -308,15 +338,6 @@ It is a colorful tapestry, of many threads, representing ALL_HUMAN_CONCEPTS.
 
 Call it aHUMANaFABRIXa : a matrix of all_human_views, woven together, by our WORDS.
 
-Ascribed logic, in ink and on stone, makes changes aTaboo - because the entire book would be flawed.
-
-> Amazingly, for a "restitch" of FABRIX - it is easier to DENY_NEW_FACTZ, and avoid review of ACTUEALITY!
-
-That way, authority of text is preserved, with mental energy conserved, but with cost of the FABRIX_of_LOGIX is forever_after - a knotted mess!
-
-This is potentially how change becomes rigid, and a punishable offense.
-
-Clearly, we can find other_wayz.
 
 ### lock_in state of tribes 
 
