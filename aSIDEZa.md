@@ -157,7 +157,7 @@ It is aFlawza that blocks us from SEEKING - Concepts_Beyond_Us.
 
 One example, is the ancient_imbalance - between known and UNKNOWN. 
 
-> Look how we prefer to think we know - while all along - we never knew.
+> Look how we prefer, to think we know, while all along - we never knew it all.
 
 ### aPHENOMZaBLOXa
 
@@ -213,54 +213,118 @@ It is a colorful tapestry, of many threads, representing ALL_HUMAN_CONCEPTS.
 
 Call it aHUMANaFABRIXa : a matrix of all_human_views, woven together, by our WORDS.
 
-Ascribed logic, in ink, makes changes aTaboo. Otherwise the entire book would be flawed.
+Ascribed logic, in ink and on stone, makes changes aTaboo - because the entire book would be flawed.
 
-Amazingly, a change of factz, calls for a FABRIX "restitch". But to conserve mental energy - it is easier - to avoid review of ACTUEALITY! 
+> Amazingly, for a "restitch" of FABRIX - it is easier to DENY_NEW_FACTZ, and avoid review of ACTUEALITY!
+
+That way, authority of text is preserved, with mental energy conserved, but with cost of the FABRIX_of_LOGIX is forever_after - a knotted mess!
 
 This is potentially how change becomes rigid, and a punishable offense.
 
-#### lock in state of tribes 
+Clearly, we can find other_wayz.
+
+### lock_in state of tribes 
 
 > We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes over complex. 
 
-We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
+One guess, tends to require three guesses - as supporting evidence.
 
-> OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
+The aPretendaVectorza, twists into a rat maze - with no end to confuzion.
 
-While TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+### aPHENOMZa_logix_treez
 
-TRIBEZ also trigger rejection_of_factz and aDefenzaFalza.
+> We CANSEE one branch at a time. But CANNOTSEE all the branches at once 
 
-The phenomena of logix_flaw is before our eyes, but beyond mental ability to see the contrast - and spark epiphany.
+Seeing the CONTRAST between branches of logic - is a human perplexity. 
+
+> The choosing of SIDEZ, has one tribe vote for a logic branch, while the second tribe forces adoption of the oppozite branch - while no brain is capable of holding both in mind.
+
+> The limit of our choices, is the same - as the edge of our viewz.
+
+- OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
+
+- While TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+
+- As TRIBEZ trigger rejection_of_factz and aDefenzaFalza.
+
+- Into perpetual_confuzion and endless_dispute 
+
+The phenomena of logix_flaw is before our eyes, but beyond mental ability to remedy.
+
+So it is reasonable to surrender, and let the aggressive - do as they choose - conceptually.
+
+What is lost however - is the ability to learn from our mistakes. 
+
+Because we never did see the contrast between logic branches.
+
+We never did - spark epiphany - as we collaborate... to combine strengths.
+
+> Here we can clearly_see, the most aggressive TRIBEZ win - not the most logical.
+
+And is this how, under duress_of_time - we are forced to Chooze_SIDEZ?
 
 ### ancient_imbalance
 
-> Though all_human_time, there is an ancient_imbalance between KNOWN and UNKNOWN -ith imbalance toward UNKNOWN as we grow.
+> Though all_human_time, there is an ancient_imbalance between KNOWN and UNKNOWN.
+
+With imbalance toward UNKNOWN, as we grow - into brief reflection of a aPartlyKnown.
+
+### ancient_imbalance_of_DISS
 
 Observe, an ancient_imbalance between ENCOURAGEMENT and DISCOURAGEMENT. 
 
-Observe, aDominaDissa, as an actual_dominant_discouragement. 
+> Isn't the "dog eat dog world" of our ancestors "on guard" - etched into our psyche - and ENCODED into our vocabulary?
 
-All of these are imbalanced SIDEZ of human race.
+Indeed it is! But only if you look.
 
-> Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under FORCE_of_DICOURAGEMENT - around the globe.
+> This study of SIDEZ, runs deep! There is much more... 
 
-By the VIOLENT_SIDE of humanity, by the OPPRESSIVE_SIDE of humanity, by CONFUZED_SIDE, by the SILENT_SIDE of humanity?
+The aggressiveness of the violent_tribez, was not only encoded in our vocabulary - via ACTZ and linguistics - the concepts_beneath_words appearz etched into the PLASTICITY of all_human_mind.
+
+### aImbalanzaHumana
+
+Observe, aDominaDissa, is ACTZ of actual_dominant_discouragement. 
+
+> Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under FORCE_of_DICOURAGEMENT - around the globe?
+
+All of these are imbalanced SIDEZ of human race, as evidenced by aMISSING_aEN.
+
+> The cost of ancient_imbalance is aMISSING_aEN.
+
+Not of a person, or a group - but by the concepts_under_words, unseen, passed implicit - generation_to_generation, and mind_to_mind.
+
+By the OPPRESSIVE_SIDE of view? By CONFUZED_SIDE? By the SILENT_SIDE of mind?
 
 As REVEALED by ACTZ_of_DISCOURAGEMENT.
 A new standard candle for logical reasoning.
 
 ### The_APEX_DIVIZOR
 
-Current humanity appearz to think in terms of "positive and negative" - however a closer evaluation reveals those CONCEPTS are INCOMPLETE, and flawed concepts.
+> Current humanity appearz to think in terms of "positive and negative".
 
-As if a crack in a glass obscures view, so too fracture of logix obscures VIEWZ.
+However, this logic appears to be holdover from electric engineering - applied (imperfectly) to ACTZ and VIEWZ.
 
-Unavoidably, a better_divizor of logix, for humanity - is ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
+In short, a closer evaluation proves those CONCEPTS are INCOMPLETE, and  flawed.
 
-It is a major breakthrough - if you look.
+Because of aEn_and_aDiss - we overlook two statez of aINVERZa - to our peril 
+
+> As a crack in a glass obscures view, so too a fracture of logix, distorts ACTZ and obscures VIEWZ.
+
+Unavoidably, a better_divizor of logix, for humanity - is ACTZ of ENCOURAGEMENT and DISCOURAGEMENT. 
+
+> It is a major breakthrough - if you look.
 
 ~ aEN_and_aDISSa : actual ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
+
+#### language supplemental
+
+> Society, needs to supplement vocabulary and social_phrases, where it encodes actual logic_flawz. 
+
+A reasonable place to start, is to more accurately define:
+
+- "positive & negative" ACTZ and VIEWZ.
+
+- "hero & villain" totalizms.
 
 ### aMISSING_aEN
 
@@ -268,9 +332,43 @@ It is a major breakthrough - if you look.
 
 Let's be honest, over eonz of human warz - did the violent TRIBEZ win?
 
-What of the flowz of concepts, from generation_to_generation?
+> What of the concept_flowz, from generation_to_generation?
 
-> Clearly imprints of our history exist in our vocabulary!
+Clearly imprints of our history exist in our vocabulary!
+
+#### study of parallels
+
+An intrepid study was conducted to MATCH OPPOSITES across vocabulary.
+
+> The CONCEPTS were closely reviewed:
+
+Using example aSPECTRAZa: 
+
+1. "dark & light"
+
+2. "bad & good"
+
+3. "villain & hero"
+
+4. "negative & positive"
+
+5. "DISCOURAGEMENT & ENCOURAGEMENT"
+
+6. "DISTRUCTION & ENSTRUCTION"
+
+7. "DISCODE & ENCODE"
+
+8. "DISPELL & ENSPELL"
+
+> A cornucopia of insight was derived by that exercise.
+
+#### Example summary
+
+First you notice 1-4 are familiar.
+
+Also notice the BINARY STATE of 1 - 4. aSPECTRa is also familiar! 
+
+
 
 the observation of a dominant DISCOURAGING VOCABULARY - over a MISSING ENCOURAGING vocabulary, is apex_actz - becauze it opens aNewMindzEye.
 
