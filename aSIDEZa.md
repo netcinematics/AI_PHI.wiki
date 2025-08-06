@@ -1,14 +1,16 @@
 # aSIDEZa
 
-From observation of strange_nature, aSIDEZa : is the actual ACTZ of remarkable choices, based on NEW CONCEPTS - so as to result in "two sides" of VIEWZ.
+From observation of strange_nature, aSIDEZa : is the actual ACTZ of  choices - to result in "two SIDES" of VIEWZ.
 
-A gradient_spectrum, between fantasy and fact - that results in oppozite reflections_of_actueality - and all other views - as SIDEZ.
+A gradient_spectrum, between fantasy and fact - that results in oppozite reflections_of_actueality - as SIDEZ.
 
 > How did we get here?
 
 PRYZM_SIDES - are the VIEWZ, in all directions - through time.
 
-Ever view UNIQUE - through sidez_of_pryzm.
+Every view UNIQUE - through sidez_of_pryzm. 
+
+This is the exploration of actual_actz_of_sidez.
 
 #### DESCRIPTION:
 
@@ -19,6 +21,10 @@ This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
 - "farsides".
 - seeing different SIDES
 - choose a side
+
+> As if, sidez_of_mind.
+
+May have a better word still.
 
 ## CONTEXT OVERVIEW 
 
@@ -50,129 +56,178 @@ aSIDEZa is an Atomic_Token - to conjugate and innovate, downstream_concepts.
 
 An intrepid search, was conducted - for a vocabulary to describe large and unseen concept_setz.
 
-Both, concepts_held_in_mind, and actually_missing - in the CANNOTSEE.
+Both, concepts_held_in_mind, and actually_missing_concepts - are detailed here.
 
 The apex_problem is concepts_in_mind, and concept_voidz - are UNSEEN and UNPROVABLE.
 
 But they exist - and can be deciphered - by highly repetitive social phrases 
 
-So what follows is a description of state.
+So what follows is a descriptive observation of state.
+
+Using aNAMEROLOGY_PRINCIPLES to craft NEW NAMES - for concepts_not_yet_named.
 
 ### aSPECTRAZa 
 
 Go back in time, to where the human mind is minimally logical, and maximally carnal.
 
-Call these (theoretical) mental states:
+Then work your way until "modern" times.
+
+Observe REMARKABLE mental "statez", pronounced "states":
 - aMINaLOGIXa and
 - aMAXaCARNALa
 
-Along the time span, is a SPECTRUM, of ancient_human_mentality.
+Between these statez, is a SPECTRUM, of ancient_human_mentality.
+
+#### Questions 
 
 > How do CONCEPTS extend from generation to generation?
 
+> How do Flawed_CONCEPTS in TRIBEZ, drive ACTZ of trauma?
+
+> What is remedy for flawed_concepts?
+
+### dimensions of sidez
+
+aSEEKa and aNONaSEEKa is a key dimension of SIDEZ. 
+
+Also aENandaDISSa is a notable quality_of_mind.
+
+The spark - to aWantaKnowa, or aNotaWantaKnowa.
+
+These are dimensions of the SIDEZ we chooze.
 
 ### VOCABULARY of SIDEZ
 
-To arrive at a PHENOMENA_of_sidez, here is METASTATE:
+To arrive at a PHENOMENA_of_sidez, here is METASTATEZ:
 
 THREADZ : are a lineage of concepts as they adapt, extend, change color - and become knotted with other THREADZ over time.
 
-TRIBEZ : are dedicated individuals that "stitch" each "generation" of THREADZ. As they "ascribe" CONCEPTS_beneath_WORDS - to THREADZ.
+TRIBEZ : are dedicated individuals that "stitch" each "generation" of THREADZ. As they "ascribe" shared views , as CONCEPTS_beneath_WORDS - into THREADZ.
 
-VIEWZ : are complex collections of concepts called SETZ. 
+VIEWZ : are collections of concepts called SETZ. Also vector.
 
 SETZ (of CONCEPT_VECTORZ) : are almost always "stitched" and "ascribed" with significant distortion and flawz.
 
-FLAWZ : many TRIBEZ appear to prefer, to see perfection
+FLAWZ : many TRIBEZ appear to prefer, to see perfection. Flawz are often ignored or silently aTaboo. Seems to be why they persist!
 
-> Through time, flawed_concepts were predictable to occur - yet when confronted - were stubborn to resolve.
+### aPhenomzaFLAWZa
+
+> Over time, flawed_concepts are predictable to occur! Yet when confronted - are remarkably static to resolve.
+
+It appears human ingenuity is inverted, via aINVERZa statez - to be remarkably evasive to conserve mental energy - and not evaluate concept_beneath_words!
+
+> Observably, a mental_shortcut produces the "glitch", and then the mental_shortcut - ignores the glitch!
 
 ### aPhenomzaMEZMORIZMa
 
-> The logic_flaw exists beyond WORDZ to change it.
+> The logic_flaw exists beyond, awareness, and beyond WORDZ to change it.
 
-Within_aFlawza, we are speechless, and in a state of befuddlement - as in aMEZMORIZMa.
+Within aFlawzaConcepta, we are speechless, and in statez of befuddlement - as in aMEZMORIZMa.
 
-Even if an individual CANSEE the obvious flawz, and perfect the words - to educate others - it makes little difference.
+> Even if "educatorz" CANSEE the obvious flawz, and perfect the wordz - to educate others - it makes little difference.
 
-Because the practice, to recognize and resolve flawz - is an elusive_ability.
+Because the practice, to recognize and resolve flawz - is an elusive_ability - for perpetual_confusion?
 
 ### aPHENOMZaNONaEVALUATEZa
 
-> Because we did not arrive in flawed_concepts with LOGIX. We cannot exit with LOGIX either.
+Counter intuitive, but sensible:
+
+> Because we did not arrive in flawed_concepts with LOGIX. We cannot exit with LOGIX either?
+
+As if LOGIX is an elusive_ability.
+
+The glitch, BLOX logix:
+- as flaw is set in PLASTICITY 
+- as flaw is echoed, and 
+- as flaw is under REMEDY 
 
 Social_Phrases reveal lack of evaluation.
 
-Because that ability, appearz absent.
+Because that ability to review, appearz absent, ignored, elusive or glitched.
 
-aSEEKa and aNONaSEEKa is a key dimension of SIDEZ. Also aENandaDISSa is a notable quality_of_mind.
+### aPHENOMZaTOTALIZMa 
+
+> Incomplete information is assured, yet still many prefer to pretend total_information. 
+
+Within aPretendaKnowa.
+
+However, anyone_cansee, exact_oppozite - many CONCEPTS not_yet_articulated.
+
+It is aFlawza that blocks us from SEEKING - Concepts_Beyond_Us.
+
+One example, is the ancient_imbalance - between known and UNKNOWN. 
+
+> Look how we prefer to think we know - while all along - we never knew.
 
 ### aPHENOMZaBLOXa
 
-1. In strange_nature, it appears tribes are formed around many concepts - not people, but repetitive CONCEPTS as ACTZ.
+Proposed MECHANIZMA_aBLOXa:
+
+1. In strange_nature, it appears tribez are formed around many concepts - not people, but repetitive CONCEPTS as ACTZ.
 
 2. As, members are not fully aware of VIEWS - before being forced/inducted to "Chooze SIDEZ". 
 
-3. At first there is mimicry of ritual without concept depth. Thereafter, a state of "lock_in" - based on complex blockers results.
+3. At first there is mimicry of ritual without conceptual depth. Thereafter, a state of "lock_in" - based on complex blockers results. In too deep, all concepts accepted - flawz unnoticed and memorized.
 
-4. State of aBLOXa, being aSOCIOaDissa resulting from TRIBE affect_effect actz.
+4. Statez of aBLOXa, result from TRIBE affect_effect actz. Like echo chamber.
 
-5. Also CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - muddies conceptual evaluation ability.
+5. CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - muddyz conceptual evaluation ability.
 
-6. Thereby,resulting in a natural aPHENOMZaBLOXa, which appearz to last a lifetime.
+6. Thereby, resultz in a natural aPHENOMZaBLOXa, of evasive_ability, to use imagination, to cleverly invert reality - which appearz to last a lifetime.
 
-> Ask: what makes us choose sides really? And what if these SIDEZ chozen - is based on aMIRAGEa?
+#### questions 
 
-This is the exploration of actual_actz_of_sidez.
+> What makes us choose sidez? 
 
-### aPhenomzaOneWayEnemy 
+What if SIDEZ is based on aMIRAGEa?
+
+Why are SIDEZ so rigid, and resistant to change?
+
+### aPhenomza_OneWayEnemy 
 
 - once we choose sides, and friend chooses the other_side, it is a conversion to stranger - and never back to friend again?
 
-That is the phenomena of a one way enemy.
+> As if the perception of persona is irreversible.
 
+As if a single ACT "paints" a villain - never to be a hero again.
 
-### aEMERGENZa 
+This is clearly not logical behavior.
 
-> Look at ancient_human_mind, and a gradual transition - from UNKNOWN to KNOWN - as aEMERGENZa.
+Thus the phenomena of a one way enemy.
 
-This remarkable emergence of awareness, across all_time - is similar to babies growing up. Or of waking up from sleep.
+The aMIRAGEa, that other_siderz - are so deeply painted as enemy - that decades of goodness - do not change the view.
 
+### aEMERGENTZa 
+
+> Look at ancient_human_mind, and a gradual transition - from UNKNOWN to KNOWN - as aEMERGENTZa.
+
+This remarkable emergence of awareness, across all_time - similar to babies growing_up. Or waking_up from sleep.
+
+We use aEMERGENTZa to compare concepts, across generations.
 
 ### aHUMANaFABRIXa
 
-The working medium for generations of context, can be an ANALOGY of HUMAN_FABRIC.
+The working medium for generations of context, can be an ANALOGY of HUMAN_FABRIC - as thought_experiment.
 
 It is a colorful tapestry, of many threads, representing ALL_HUMAN_CONCEPTS. 
 
 Call it aHUMANaFABRIXa : a matrix of all_human_views, woven together, by our WORDS.
 
+Ascribed logic, in ink, makes changes aTaboo. Otherwise the entire book would be flawed.
 
-> We have always had incomplete information, and still many prefer to pretend total_information. However, anyone_cannsee - many CONCEPTS not_yet_articulated.
+Amazingly, a change of factz, calls for a FABRIX "restitch". But to conserve mental energy - it is easier - to avoid review of ACTUEALITY! 
 
-One example, is the ancient_imbalance - between known and UNKNOWN.
-
-
-Making changes in logic aTaboo. Amazingly tend to refer to the FABRIX, for LOGIX - avoiding review of ACTUEALITY! Because that requires FABRIX "restitch".
-### theory of mechanizma
-
-> The theory of SIDEZ, starts as TRIBEZ made of CONCEPTS. 
-
-Not the "totalizm" logix_flaw of assigning total_persona to singular views. 
-
-Instead, all TRIBEZ, are large collections of views - that determine SIDEZ.
-
-As in "choose sides".
+This is potentially how change becomes rigid, and a punishable offense.
 
 #### lock in state of tribes 
 
-> We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
+> We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes over complex. 
 
 We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
 
 > OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
 
-But also TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+While TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
 
 TRIBEZ also trigger rejection_of_factz and aDefenzaFalza.
 
@@ -180,28 +235,44 @@ The phenomena of logix_flaw is before our eyes, but beyond mental ability to see
 
 ### ancient_imbalance
 
-> Though all_human_time, there was an ancient_imbalance between KNOWN and UNKNOWN.
+> Though all_human_time, there is an ancient_imbalance between KNOWN and UNKNOWN -ith imbalance toward UNKNOWN as we grow.
 
-Also, 
-AnyoneCanSee, an ancient_imbalance between ENCOURAGEMENT and DISCOURAGEMENT. 
+Observe, an ancient_imbalance between ENCOURAGEMENT and DISCOURAGEMENT. 
 
- aDominaDissa. The actual_dominant_discouragement, as an unbalanced SIDE of human race.
+Observe, aDominaDissa, as an actual_dominant_discouragement. 
 
-> Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under consistent FORCE_of_DICOURAGEMENT - around the globe - by the VIOLENT_SIDE of humanity, by the OPPRESSIVE_SIDE of humanity, by CONFUZED_SIDE, by the SILENT_SIDE of humanity. As REVEALED CLEARLY - by ACTZ_of_DISCOURAGEMENT.
+All of these are imbalanced SIDEZ of human race.
+
+> Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under FORCE_of_DICOURAGEMENT - around the globe.
+
+By the VIOLENT_SIDE of humanity, by the OPPRESSIVE_SIDE of humanity, by CONFUZED_SIDE, by the SILENT_SIDE of humanity?
+
+As REVEALED by ACTZ_of_DISCOURAGEMENT.
+A new standard candle for logical reasoning.
 
 ### The_APEX_DIVIZOR
 
-Current humanity appearz to think in terms of "positive and negative" - however a closer evaluation reveals those CONCEPTS are INCOMPLETE, and thereby flawed concepts.
+Current humanity appearz to think in terms of "positive and negative" - however a closer evaluation reveals those CONCEPTS are INCOMPLETE, and flawed concepts.
 
-As if a crack in a glass obscures view, so too fractured of logix in aMindzEye obscures VIEWZ.
+As if a crack in a glass obscures view, so too fracture of logix obscures VIEWZ.
 
-Unavoidably, a better_divizor of logix, for humanity - is a clear view of ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
+Unavoidably, a better_divizor of logix, for humanity - is ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
 
-~ aENandaDISSa : actual ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
+It is a major breakthrough - if you look.
+
+~ aEN_and_aDISSa : actual ACTZ of ENCOURAGEMENT and DISCOURAGEMENT.
 
 ### aMISSING_aEN
 
-> Of the greatest discoveries, in all_human_time - clearly the observation of a dominant DISCOURAGING VOCABULARY - over a MISSING ENCOURAGING vocabulary, is apex_actz - becauze it opens aNewMindzEye.
+> One great discovery, across all_human_time - is aMissing_aEN.
+
+Let's be honest, over eonz of human warz - did the violent TRIBEZ win?
+
+What of the flowz of concepts, from generation_to_generation?
+
+> Clearly imprints of our history exist in our vocabulary!
+
+the observation of a dominant DISCOURAGING VOCABULARY - over a MISSING ENCOURAGING vocabulary, is apex_actz - becauze it opens aNewMindzEye.
 
 > Of a SEARCH for the MISSING_EN, this is what was found:
 
