@@ -6,7 +6,9 @@ A gradient_spectrum, between fantasy and fact - that results in oppozite reflect
 
 > How did we get here?
 
-PRYZM_SIDES - are the infinite VIEWZ, in all directions - through time.
+PRYZM_SIDES - are the VIEWZ, in all directions - through time.
+
+Ever view UNIQUE - through sidez_of_pryzm.
 
 #### DESCRIPTION:
 
@@ -28,11 +30,11 @@ Many flawed CONCEPTS distort views, and below - is a search for details of logix
 
 COUNTER-INTUITIVE:
 
-> Details of logic_fracture are ESSENTIAL, because they define the dimension of LENZ and SIDEZ.
+> Details of logic_fracture are ESSENTIAL, because they define the dimension of SIDEZ.
 
 ### concept
 
-This concept of SIDEZ, is a parentconcept for: 
+This concept of SIDEZ, is a parent for a family of concepts: 
 
 VIEWZ, LENZ, PATHZ, WAYZ, TRIBEZ and THREADZ. 
 
@@ -42,41 +44,7 @@ It is an innovative aspect of XTRAVIEWZA. Representing multiple topics under art
 
 Define: other_wayz, farsiderz and nearsiderz.
 
-aSIDEZa is important as an Atomic_Token - to conjugate and innovate, many downstream_concepts.
-
-### aPhenomzaMEZMORIZMa
-
-> The logic_flaw exists beyond WORDZ to change it.
-
-So we are speechless - and in a state of befuddlement, as in aMEZMORIZMa.
-
-Even if an individual CANSEE the obvious flawz, and perfect the words - to educate others - it makes little difference.
-
-Because the ability to resolve flawz is elusive.
-
-### aPHENOMZaNONaEVALUATEZa
-
-> Because we did not arrive in flawed_concepts with LOGIX. Then we cannot exit with LOGIX either. 
-
-Because that quality_of_mind, appearz absent in BOTH states.
-
-### aPHENOMZaBLOXa
-
-1. In strange_nature, it appears tribes are formed around many concepts - not people, but repetitive CONCEPTS as ACTZ.
-
-2. As, members are not fully aware of VIEWS - before being forced to "Chooze SIDEZ". 
-
-3. Thereafter, a state of "lock_in", based on complex blockers results.
-
-4. State of aBLOXa, being aSOCIOaDissa from TRIBE affect_effect actz.
-
-5. Also CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - muddies conceptual evaluation ability.
-
-6. Thereby,resulting in a natural aPHENOMZaBLOXa, which appearz to last a lifetime.
-
-> Ask: what makes us choose sides really? And what if these SIDEZ chozen - is based on aMIRAGEa?
-
-This is the exploration of actual_actz_of_sidez.
+aSIDEZa is an Atomic_Token - to conjugate and innovate, downstream_concepts.
 
 ### Backstory 
 
@@ -115,7 +83,53 @@ VIEWZ : are complex collections of concepts called SETZ.
 
 SETZ (of CONCEPT_VECTORZ) : are almost always "stitched" and "ascribed" with significant distortion and flawz.
 
-FLAWZ : many TRIBEZ appear to prefer, to see perfection. 
+FLAWZ : many TRIBEZ appear to prefer, to see perfection
+
+> Through time, flawed_concepts were predictable to occur - yet when confronted - were stubborn to resolve.
+
+### aPhenomzaMEZMORIZMa
+
+> The logic_flaw exists beyond WORDZ to change it.
+
+Within_aFlawza, we are speechless, and in a state of befuddlement - as in aMEZMORIZMa.
+
+Even if an individual CANSEE the obvious flawz, and perfect the words - to educate others - it makes little difference.
+
+Because the practice, to recognize and resolve flawz - is an elusive_ability.
+
+### aPHENOMZaNONaEVALUATEZa
+
+> Because we did not arrive in flawed_concepts with LOGIX. We cannot exit with LOGIX either.
+
+Social_Phrases reveal lack of evaluation.
+
+Because that ability, appearz absent.
+
+aSEEKa and aNONaSEEKa is a key dimension of SIDEZ. Also aENandaDISSa is a notable quality_of_mind.
+
+### aPHENOMZaBLOXa
+
+1. In strange_nature, it appears tribes are formed around many concepts - not people, but repetitive CONCEPTS as ACTZ.
+
+2. As, members are not fully aware of VIEWS - before being forced/inducted to "Chooze SIDEZ". 
+
+3. At first there is mimicry of ritual without concept depth. Thereafter, a state of "lock_in" - based on complex blockers results.
+
+4. State of aBLOXa, being aSOCIOaDissa resulting from TRIBE affect_effect actz.
+
+5. Also CONCEPT_BLOX, as ECHOZ of narrative, and loop-back thinking of aREPETOa - muddies conceptual evaluation ability.
+
+6. Thereby,resulting in a natural aPHENOMZaBLOXa, which appearz to last a lifetime.
+
+> Ask: what makes us choose sides really? And what if these SIDEZ chozen - is based on aMIRAGEa?
+
+This is the exploration of actual_actz_of_sidez.
+
+### aPhenomzaOneWayEnemy 
+
+- once we choose sides, and friend chooses the other_side, it is a conversion to stranger - and never back to friend again?
+
+That is the phenomena of a one way enemy.
 
 
 ### aEMERGENZa 
