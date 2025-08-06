@@ -6,95 +6,89 @@ A gradient_spectrum, between fantasy and fact - that results in oppozite reflect
 
 > How did we get here?
 
-PRYZM_SIDES - are the VIEWZ, in all directions - through time.
+#### analogy
 
-Every view UNIQUE - through sidez_of_pryzm. 
+Every human view is UNIQUE - through sidez_of_pryzm. 
+
+OR
+
+Every human "stitches" their concepts into threads of human_fabric.
 
 This is the exploration of actual_actz_of_sidez.
 
-#### DESCRIPTION:
+### DESCRIPTION:
 
 This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
 
 - "taking sides", 
 - "off sides",
 - "farsides".
-- seeing different SIDES
-- choose a side
+- "seeing different SIDES"
+- "choose a side"
 
-> As if, sidez_of_mind.
-
-May have a better word still.
+> Exploring the idea: sidez_of_mind.
 
 ## CONTEXT OVERVIEW 
 
 To understand aSIDEZa: we look at a strange_nature of conceptual_divizions across humanity.
 
-NON-CONVENTIONAL LOGIC.
+Advisory NON-CONVENTIONAL MECHANIZMS.
 
 Many flawed CONCEPTS distort views, and below - is a search for details of logix_fracture - across SOCIETY.
 
-COUNTER-INTUITIVE:
+Because...
 
-> Details of logic_fracture are ESSENTIAL, because they define the dimension of SIDEZ.
+> Details of logic_fracture are ESSENTIAL, because to define the dimension_of_SIDEZ.
 
-### concept
+### overview of aSIDEza
 
 This concept of SIDEZ, is a parent for a family of concepts: 
 
-VIEWZ, LENZ, PATHZ, WAYZ, TRIBEZ and THREADZ. 
+VIEWZ, LENZ, PATHZ, WAYZ, TRIBEZ, THREADZ, and more. 
 
-It is an innovative aspect of XTRAVIEWZA. Representing multiple topics under articulation simultaneously.
+It is an innovative aspect of XTRAVIEWZA. 
+
+Where multiple topics are under articulation simultaneously.
 
 ## Key topics, goals
 
 Define: other_wayz, farsiderz and nearsiderz.
 
-aSIDEZa is an Atomic_Token - to conjugate and innovate, downstream_concepts.
+aSIDEZa is an Atomic_Token - to conjugate and innovate, many downstream_concepts.
 
 ### Backstory 
 
 An intrepid search, was conducted - for a vocabulary to describe large and unseen concept_setz.
 
-Both, concepts_held_in_mind, and actually_missing_concepts - are detailed here.
+You will see both: false_concepts_in_mind, and actually_missing_concepts - detailed here.
 
-The apex_problem is concepts_in_mind, and concept_voidz - are UNSEEN and UNPROVABLE.
+### METHODOLOGY 
 
-But they exist - and can be deciphered - by highly repetitive social phrases 
+The apex_problem is the UNSEEN and UNSPOKEn - strange_nature - of false_concepts_in_mind, and concept_voidz - are UNPROVABLE.
 
-So what follows is a descriptive observation of state.
+But they exist - and can be deciphered - by social phrases.
 
-Using aNAMEROLOGY_PRINCIPLES to craft NEW NAMES - for concepts_not_yet_named.
+So what follows is a linguistic observation of state.
+
+Then aNAMEROLOGY_PRINCIPLES are used to craft NEW NAMES - for concepts_not_yet_named.
 
 ### aSPECTRAZa 
 
-Go back in time, to where the human mind is minimally logical, and maximally carnal.
+Let's go back in time, to where the human mind is Minimally_Logical, and Maximally_Carnal.
 
-Then work your way until "modern" times.
+Then work your way until "modern" times, considering how concepts extend from dinosaur to human.
 
-Observe REMARKABLE mental "statez", pronounced "states":
+Observe these REMARKABLE mental "statez",(pronounced "state + zzz") as:
+
 - aMINaLOGIXa and
+
 - aMAXaCARNALa
 
-Between these statez, is a SPECTRUM, of ancient_human_mentality.
+Between these statez, is a SPECTRUM, of ancient_human_mentality. And it defined our workspace called aSPECTRAZa.
 
 #### Questions 
 
 > How do CONCEPTS extend from generation to generation?
-
-> How do Flawed_CONCEPTS in TRIBEZ, drive ACTZ of trauma?
-
-> Is there no remedy for flawed_concepts?
-
-### dimensions of sidez
-
-aSEEKa and aNONaSEEKa is a key dimension of SIDEZ. 
-
-Also aENandaDISSa is a notable quality_of_mind.
-
-The spark - to aWantaKnowa, or aNotaWantaKnowa.
-
-These are dimensions of the SIDEZ we chooze.
 
 ### VOCABULARY of SIDEZ
 
@@ -109,6 +103,16 @@ VIEWZ : are collections of concepts called SETZ. Also vector.
 SETZ (of CONCEPT_VECTORZ) : are almost always "stitched" and "ascribed" with significant distortion and flawz.
 
 FLAWZ : many TRIBEZ appear to prefer, to see perfection. Flawz are often ignored or silently aTaboo. Seems to be why they persist!
+
+### dimensions of sidez
+
+aSEEKa and aNONaSEEKa is a key dimension of SIDEZ. 
+
+Also aENandaDISSa is a notable quality_of_mind.
+
+The spark - to aWantaKnowa, or aNotaWantaKnowa.
+
+These are dimensions of the SIDEZ we chooze.
 
 ### aPhenomzaFLAWZa
 
@@ -175,14 +179,6 @@ Proposed MECHANIZMA_aBLOXa:
 
 6. Thereby, resultz in a natural aPHENOMZaBLOXa, of evasive_ability, to use imagination, to cleverly invert reality - which appearz to last a lifetime.
 
-#### questions 
-
-> What makes us choose sidez? 
-
-What if SIDEZ is based on aMIRAGEa?
-
-Why are SIDEZ so rigid, and resistant to change?
-
 ### aPhenomza_OneWayEnemy 
 
 - once we choose sides, and friend chooses the other_side, it is a conversion to stranger - and never back to friend again?
@@ -196,6 +192,20 @@ This is clearly not logical behavior.
 Thus the phenomena of a one way enemy.
 
 The aMIRAGEa, that other_siderz - are so deeply painted as enemy - that decades of goodness - do not change the view.
+
+
+### questions 
+
+> What makes us choose sidez? 
+
+What if SIDEZ is based on aMIRAGEa?
+
+Why are SIDEZ so rigid, and resistant to change?
+
+
+> How do Flawed_CONCEPTS in TRIBEZ, drive ACTZ of trauma?
+
+> Is there no remedy for flawed_concepts?
 
 ### aEMERGENTZa 
 
