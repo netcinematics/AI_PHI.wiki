@@ -84,7 +84,7 @@ Between these statez, is a SPECTRUM, of ancient_human_mentality.
 
 > How do Flawed_CONCEPTS in TRIBEZ, drive ACTZ of trauma?
 
-> What is remedy for flawed_concepts?
+> Is there no remedy for flawed_concepts?
 
 ### dimensions of sidez
 
@@ -265,27 +265,59 @@ And is this how, under duress_of_time - we are forced to Chooze_SIDEZ?
 
 ### ancient_imbalance
 
-> Though all_human_time, there is an ancient_imbalance between KNOWN and UNKNOWN.
+> Though all_human_time, there appearz an ancient_imbalance between KNOWN and UNKNOWN.
 
-With imbalance toward UNKNOWN, as we grow - into brief reflection of a aPartlyKnown.
+With imbalance toward UNKNOWN, as we grow - into brief reflection of aPartlyKnown.
 
-### ancient_imbalance_of_DISS
+### ancient_imbalance_of_EN_and_DISS
 
-Observe, an ancient_imbalance between ENCOURAGEMENT and DISCOURAGEMENT. 
+Importantly, an ancient_imbalance, appearz between ENCOURAGEMENT and DISCOURAGEMENT - as well. 
 
-> Isn't the "dog eat dog world" of our ancestors "on guard" - etched into our psyche - and ENCODED into our vocabulary?
+For example, sometimes humanity choozes ACTZ of encouragement or DISCOURAGEMENT.
+
+> What is the ratio of en to diss?
+
+### Encoded_aDissa?
+
+Isn't the "dog eat dog world" of our ancestors "on guard" - etched into our psyche - and ENCODED into our vocabulary?
 
 Indeed it is! But only if you look.
 
-> This study of SIDEZ, runs deep! There is much more... 
+> This study of SIDEZ, runs deep! There is more... 
 
-The aggressiveness of the violent_tribez, was not only encoded in our vocabulary - via ACTZ and linguistics - the concepts_beneath_words appearz etched into the PLASTICITY of all_human_mind.
+It seems reasonable, via concepts_beneath_words, that imbalance is etched into the PLASTICITY of all_human_mind.
+
+Seemingly, the violent_tribez, not only encoded our vocabulary and ACTZ but also set askew - the PLASTICITY of our default concepts?
+
+> And it is a MEASURABLE RATIO, by social_phrases!
+
+It's ASTONISHING!
 
 ### aImbalanzaHumana
 
-Observe, aDominaDissa, is ACTZ of actual_dominant_discouragement. 
+The actual_imbalance_of_humanity, if it exists - is called aImbalanzaHumana.
 
-> Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under FORCE_of_DICOURAGEMENT - around the globe?
+In relation to this theory_of_sidez, numerous imbalances were observed:
+
+- aEn_and_aDiss
+
+- aWantaKnowa & aNotaWantaKnowa 
+
+- aSeeka & aNONaSEEKa 
+
+- aKnowa & aPretendaKnowa 
+
+These are the dimensions that appear to demarcate the unseen and unspoken SIDEZ.
+
+### ancient_imbalance_of_DISS
+
+Observe, aDominaDissa : as ACTZ of actual_dominant_discouragement. 
+
+> Where the PEACEFUL_SIDE of humanity, is forced to endure war.
+
+And where the CURIOUS_SIDE of humanity, is suppressed, or the INNOCENT_SIDE is encoded with actual_perpetual_confuzion - for life.
+
+> Such a clear_voewz of ACTZ, are aFORCE_of_DISS - around the globe - and the ratio is massively inequivalent to aFORCE_of_EN.
 
 All of these are imbalanced SIDEZ of human race, as evidenced by aMISSING_aEN.
 
