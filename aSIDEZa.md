@@ -1,24 +1,37 @@
-# aSIDEZa
+# aSOCIOaSIDEZa
 
 From observation of strange_nature, aSIDEZa : is the actual ACTZ of  choices - to result in "two SIDES" of VIEWZ.
 
-A gradient_spectrum, between fantasy and fact - that results in oppozite reflections_of_actueality - as SIDEZ.
+> aSIDEZa is an Atomic_Token - to conjugate and innovate, many downstream_concepts.
 
-> How did we get here?
+For example:
+
+aSIDEZaSPECTRa : a spectrum, between fantasy and fact -
+ that results in oppozite SIDEZ.
+
+AND
+
+aSOCIOaSIDEZa: a phenomena of social VIEWZ, that organically align - to result in groups of humans with oppozite VIEWZ - or SIDEZ.
+
+How did we get here?
+
+> It is all strange_nature, until we decipher the details into WORDZ.
 
 #### analogy
 
 Every human view is UNIQUE - through sidez_of_pryzm. 
 
-OR
+OR ALSO,
 
 Every human "stitches" their concepts into threads of human_fabric.
+
+> Often we combine favored CONCEPTS into TRIBES, for ECHO narrative.
 
 This is the exploration of actual_actz_of_sidez.
 
 ### DESCRIPTION:
 
-This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
+This paper studies the CONCEPTS behind SOCIAL_PHRASES like:
 
 - "taking sides", 
 - "off sides",
@@ -26,21 +39,40 @@ This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
 - "seeing different SIDES"
 - "choose a side"
 
-> Exploring the idea: sidez_of_mind.
+> Explore the idea of: sidez_of_mind.
+
+As aSIDEZaMINDa, 
+or the CONCEPT_SETZ, that make up a 
+Projection_Vector_of_aMINDZEYEa.
+
+Don't worry, it's fun!
 
 ## CONTEXT OVERVIEW 
 
-To understand aSIDEZa: we look at a strange_nature of conceptual_divizions across humanity.
+To understand aSIDEZa: we look at conceptual_divizions across humanity.
 
-Advisory NON-CONVENTIONAL MECHANIZMS.
+Called aSOCIOaSIDEZa : the actual_social_sides, formed naturally by strange_nature. Soon to be deciphered here 
 
-Many flawed CONCEPTS distort views, and below - is a search for details of logix_fracture - across SOCIETY.
+#### thought experiment : PRYZM 
+
+> Imagine a PRYZM, that projectz FRACTAL_VIEWZ - in all directions.
+
+It is analog, to human mind, focus in all directions.
+
+The spectrum of light is equivalent to all_human_concepts, sometimes clear - also heavily distorted. Changing mind_to_mind and generation_to_generation.
+
+> Look how actually_false_CONCEPTS distort views, and reverberate across SOCIETY.
+
+Below - is articulation study of logix_fracture - across SOCIETY.
+
+With emphasis on NAMING the UNSEEN and UNSPOKEN social metastates.
 
 Because...
 
-> Details of logic_fracture are ESSENTIAL, because to define the dimension_of_SIDEZ.
+> Details of logic_fracture are ESSENTIAL, to define
+PROJECTION Dimensions, for a dimension_of_SIDEZ.
 
-### overview of aSIDEza
+### overview of aSIDEZa
 
 This concept of SIDEZ, is a parent for a family of concepts: 
 
@@ -52,43 +84,77 @@ Where multiple topics are under articulation simultaneously.
 
 ## Key topics, goals
 
-Define: other_wayz, farsiderz and nearsiderz.
+Define concept_setz like: other_wayz, farsiderz, insiderz, nearsiderz, better_wayz, and aBetterPathza.
 
-aSIDEZa is an Atomic_Token - to conjugate and innovate, many downstream_concepts.
+This is unexplored territory - with significant potential for conceptual transcendence.
 
 ### Backstory 
 
-An intrepid search, was conducted - for a vocabulary to describe large and unseen concept_setz.
+An intrepid search, was conducted - for a vocabulary to describe large and unseen, unspoken - concept_setz.
 
-You will see both: false_concepts_in_mind, and actually_missing_concepts - detailed here.
+You will see both:
+- false_concepts_in_mind, and 
+- actually_missing_concepts,
+detailed here.
+
+Using Principles_of_aNamerology.
 
 ### METHODOLOGY 
 
-The apex_problem is the UNSEEN and UNSPOKEn - strange_nature - of false_concepts_in_mind, and concept_voidz - are UNPROVABLE.
+The apex_problem, of false_concepts_in_mind, and concept_voidz - is their UNSEEN and UNSPOKEN - strange_nature.
 
-But they exist - and can be deciphered - by social phrases.
+> Like concepts actually missing from aMindzEyea. How do we ever detect a conceptual_void?
 
-So what follows is a linguistic observation of state.
+Likewise, how do we best articulate; logic_fracture, distortion, or flawz?
 
-Then aNAMEROLOGY_PRINCIPLES are used to craft NEW NAMES - for concepts_not_yet_named.
+Realize both are UNPROVABLE.
+
+But they exist - and can be deciphered; - by MECHANIZM of social_phrasez.
+- retold by MECHANIZM of story_craftz,
+- and best named by MECHANIZM of word_craftz.
+
+> That's the process!
+
+So again, what follows is an observation of various states.
+
+Then aNAMEROLOGY_PRINCIPLES are used to craft NEW NAMES - for any concepts_not_yet_named.
+
+Then we gradually improve the WORDZ to best_reflect_actual_reality.
+
+> It's FUN, here we go!
 
 ### aSPECTRAZa 
 
-Let's go back in time, to where the human mind is Minimally_Logical, and Maximally_Carnal.
+Let's go back in time, to where all_human_mind is Minimally_Logical, and Maximally_Carnal.
 
-Then work your way until "modern" times, considering how concepts extend from dinosaur to human.
+A wild guess is, that we were thinking about food and mates!
 
-Observe these REMARKABLE mental "statez",(pronounced "state + zzz") as:
+Now work your way forward in time.
+Through all_concepts, sparked into mind - until "modern times".
+
+Need more contrast? 
+
+> Consider all_concepts that extend from dinosaur to human.
+
+Observe REMARKABLE mental "statez",(pronounced "state + zzz") as:
 
 - aMINaLOGIXa and
 
-- aMAXaCARNALa
+- aMAXaCARNALa (dinosaur)
 
-Between these statez, is a SPECTRUM, of ancient_human_mentality. And it defined our workspace called aSPECTRAZa.
+To...
 
-#### Questions 
+- aMAXaLOGIXa and
 
-> How do CONCEPTS extend from generation to generation?
+- aMINaCARNALa (AI)
+
+Between these statez, is a SPECTRUM, of ancient_human_mentality, extending CONCEPTS, for eonz - until now!
+
+Called aSPECTRAZa, it defines our workspace. To name unamed concepts - for AI.
+
+Call it, aSPECTRAZaHumana : actual spectrum of all human ACTZ and remarkable concepts.
+
+That is literally legendary!
 
 ### VOCABULARY of SIDEZ
 
@@ -113,6 +179,18 @@ Also aENandaDISSa is a notable quality_of_mind.
 The spark - to aWantaKnowa, or aNotaWantaKnowa.
 
 These are dimensions of the SIDEZ we chooze.
+
+## aPHENOMZa
+
+> For all_human_mind, we are born into a PHENOMENA of strange_nature - where every one of us - exists - for an important in - in stitching a link in human history, to add UNIQUENESS - of everykind - to HUMANFABRIC!
+
+We are, in fact - aHUMANaPHENOMZa!
+
+Use your NATURAL_MIND, 
+to decipher some aspect of this strange_and_twisted_existanze.
+Until ACTUEALITY is clear.
+
+To start, we must define_all_PHENOMZa.
 
 ### aPhenomzaFLAWZa
 
@@ -194,18 +272,25 @@ Thus the phenomena of a one way enemy.
 The aMIRAGEa, that other_siderz - are so deeply painted as enemy - that decades of goodness - do not change the view.
 
 
-### questions 
+## questions 
 
 > What makes us choose sidez? 
+
+What if humanity had no SIDEZ?
 
 What if SIDEZ is based on aMIRAGEa?
 
 Why are SIDEZ so rigid, and resistant to change?
 
+Why might change in SIDEZ trigger ancient_rage?
+
 
 > How do Flawed_CONCEPTS in TRIBEZ, drive ACTZ of trauma?
 
 > Is there no remedy for flawed_concepts?
+
+> How do CONCEPTS extend from generation to generation?
+
 
 ### aEMERGENTZa 
 
