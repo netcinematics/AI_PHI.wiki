@@ -20,41 +20,59 @@ This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
 
 To understand aSIDEZa: we look at a strange_nature of conceptual_divizions across humanity.
 
-Many flawed CONCEPTS distort views, into aTaboo, and we need the details of the logix_fracture - to see sides.
+Many flawed CONCEPTS distort views, and we seek details of logix_fracture - to reveal sides.
 
 ### concept
 
-This concept of SIDEZ, is a parent concept above: 
+This concept of SIDEZ, is a parent concept for: 
 
 VIEWZ, PATHZ, WAYZ, TRIBEZ and THREADZ. 
 
-It is an innovative aspect of XTRAVIEWZA. Detailed elsewhere.
+It is an innovative aspect of XTRAVIEWZA. Representing multiple topics under articulation simultaneously.
 
-For example, to define other_wayz, and farsiderz.
+#### Key topics, goals
+
+Define: other_wayz, farsiderz and nearsiderz.
+
+aSIDEZa is important as an Atomic_Token - to conjugate and innovate, many downstream_concepts.
 
 ### theory of mechanizma
 
-> The theory of SIDEZ, is of TRIBEZ made of CONCEPTS. 
+> The theory of SIDEZ, starts as TRIBEZ made of CONCEPTS. 
 
 Not the "totalizm" logix_flaw of assigning total_persona to singular views. 
 
-Instead, large collections of views - that determine SIDEZ - beyond view of members.
+Instead, all TRIBEZ, are large collections of views - that determine SIDEZ.
+
+As in "choose sides".
+
+#### lock in state of tribes 
 
 > We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
 
 We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
 
-> Where OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
+> OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
 
-And TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+But also TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
 
-The phenomena of logix_flaw is locked_in, before us, but exists beyond mental ability to see the contrast.
+TRIBEZ also trigger rejection_of_factz and aDefenzaFalza.
 
-> And beyond any WORDZ to change it.
+The phenomena of logix_flaw is before our eyes, but beyond mental ability to see the contrast - and spark epiphany.
 
-Even if an individual CANSEE the obvious flawz, and perfect the words - precise logix makes little difference.
+#### aPhenomzaMEZMORIZMa
 
-> Because we did not arrive in flawed_concepts with LOGIX. Then we cannot exit with LOGIX either. Because that quality_of_mind, appearz absent in BOTH states.
+> The logic_flaw exists beyond WORDZ to change it.
+
+So we are speechless - and in a state of befuddlement, as aBEFUDDLIZMa, in aMEZMORIZMa.
+
+Even if an individual CANSEE the obvious flawz, and perfect the words - to educate others - makes little difference.
+
+
+
+> Because we did not arrive in flawed_concepts with LOGIX. Then we cannot exit with LOGIX either. 
+
+Because that quality_of_mind, appearz absent in BOTH states.
 
 ### aPHENOMZaBLOXa
 
