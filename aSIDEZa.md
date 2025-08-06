@@ -6,6 +6,8 @@ A gradient_spectrum, between fantasy and fact - that results in oppozite reflect
 
 > How did we get here?
 
+PRYZM_SIDES - are the infinite VIEWZ, in all directions - through time.
+
 #### DESCRIPTION:
 
 This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
@@ -20,55 +22,39 @@ This paper studies the CONCEPTS behind these SOCIAL_PHRASES:
 
 To understand aSIDEZa: we look at a strange_nature of conceptual_divizions across humanity.
 
-Many flawed CONCEPTS distort views, and we seek details of logix_fracture - to reveal sides.
+NON-CONVENTIONAL LOGIC.
+
+Many flawed CONCEPTS distort views, and below - is a search for details of logix_fracture - across SOCIETY.
+
+COUNTER-INTUITIVE:
+
+> Details of logic_fracture are ESSENTIAL, because they define the dimension of LENZ and SIDEZ.
 
 ### concept
 
-This concept of SIDEZ, is a parent concept for: 
+This concept of SIDEZ, is a parentconcept for: 
 
-VIEWZ, PATHZ, WAYZ, TRIBEZ and THREADZ. 
+VIEWZ, LENZ, PATHZ, WAYZ, TRIBEZ and THREADZ. 
 
 It is an innovative aspect of XTRAVIEWZA. Representing multiple topics under articulation simultaneously.
 
-#### Key topics, goals
+## Key topics, goals
 
 Define: other_wayz, farsiderz and nearsiderz.
 
 aSIDEZa is important as an Atomic_Token - to conjugate and innovate, many downstream_concepts.
 
-### theory of mechanizma
-
-> The theory of SIDEZ, starts as TRIBEZ made of CONCEPTS. 
-
-Not the "totalizm" logix_flaw of assigning total_persona to singular views. 
-
-Instead, all TRIBEZ, are large collections of views - that determine SIDEZ.
-
-As in "choose sides".
-
-#### lock in state of tribes 
-
-> We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
-
-We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
-
-> OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
-
-But also TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
-
-TRIBEZ also trigger rejection_of_factz and aDefenzaFalza.
-
-The phenomena of logix_flaw is before our eyes, but beyond mental ability to see the contrast - and spark epiphany.
-
-#### aPhenomzaMEZMORIZMa
+### aPhenomzaMEZMORIZMa
 
 > The logic_flaw exists beyond WORDZ to change it.
 
-So we are speechless - and in a state of befuddlement, as aBEFUDDLIZMa, in aMEZMORIZMa.
+So we are speechless - and in a state of befuddlement, as in aMEZMORIZMa.
 
-Even if an individual CANSEE the obvious flawz, and perfect the words - to educate others - makes little difference.
+Even if an individual CANSEE the obvious flawz, and perfect the words - to educate others - it makes little difference.
 
+Because the ability to resolve flawz is elusive.
 
+### aPHENOMZaNONaEVALUATEZa
 
 > Because we did not arrive in flawed_concepts with LOGIX. Then we cannot exit with LOGIX either. 
 
@@ -116,13 +102,6 @@ Along the time span, is a SPECTRUM, of ancient_human_mentality.
 
 > How do CONCEPTS extend from generation to generation?
 
-### aHUMANaFABRIXa
-
-The working medium for generations of context, can be an ANALOGY of HUMAN_FABRIC.
-
-It is a colorful tapestry, of many threads, representing ALL_HUMAN_CONCEPTS. 
-
-Call it aHUMANaFABRIXa : a matrix of all_human_views, woven together, by our WORDS.
 
 ### VOCABULARY of SIDEZ
 
@@ -136,11 +115,8 @@ VIEWZ : are complex collections of concepts called SETZ.
 
 SETZ (of CONCEPT_VECTORZ) : are almost always "stitched" and "ascribed" with significant distortion and flawz.
 
-FLAWZ : many TRIBEZ appear to prefer, to see perfection. Making changes in logic aTaboo. Amazingly tend to refer to the FABRIX, for LOGIX - avoiding review of ACTUEALITY! Because that requires FABRIX "restitch".
+FLAWZ : many TRIBEZ appear to prefer, to see perfection. 
 
-> We have always had incomplete information, and still many prefer to pretend total_information. However, anyone_cannsee - many CONCEPTS not_yet_articulated.
-
-One example, is the ancient_imbalance - between known and UNKNOWN.
 
 ### aEMERGENZa 
 
@@ -149,9 +125,53 @@ One example, is the ancient_imbalance - between known and UNKNOWN.
 This remarkable emergence of awareness, across all_time - is similar to babies growing up. Or of waking up from sleep.
 
 
+### aHUMANaFABRIXa
+
+The working medium for generations of context, can be an ANALOGY of HUMAN_FABRIC.
+
+It is a colorful tapestry, of many threads, representing ALL_HUMAN_CONCEPTS. 
+
+Call it aHUMANaFABRIXa : a matrix of all_human_views, woven together, by our WORDS.
 
 
-To an honest mind, it is possible to observe an ancient aDominaDissa. The actual_dominant_discouragement, as an unbalanced SIDE of human race.
+> We have always had incomplete information, and still many prefer to pretend total_information. However, anyone_cannsee - many CONCEPTS not_yet_articulated.
+
+One example, is the ancient_imbalance - between known and UNKNOWN.
+
+
+Making changes in logic aTaboo. Amazingly tend to refer to the FABRIX, for LOGIX - avoiding review of ACTUEALITY! Because that requires FABRIX "restitch".
+### theory of mechanizma
+
+> The theory of SIDEZ, starts as TRIBEZ made of CONCEPTS. 
+
+Not the "totalizm" logix_flaw of assigning total_persona to singular views. 
+
+Instead, all TRIBEZ, are large collections of views - that determine SIDEZ.
+
+As in "choose sides".
+
+#### lock in state of tribes 
+
+> We appear to arrive at flawed_logix organically "in good faith", as the logix_tree becomes multivariant. 
+
+We CANSEE one branch at a time - but CANNOTSEE a CONTRAST between branches. 
+
+> OVERWHELM stifles: FOCUS, QUESTIONS, and EVALUATION.
+
+But also TRIBEZ stifle ANSWERS, CHANGE, and INNOVATION.
+
+TRIBEZ also trigger rejection_of_factz and aDefenzaFalza.
+
+The phenomena of logix_flaw is before our eyes, but beyond mental ability to see the contrast - and spark epiphany.
+
+### ancient_imbalance
+
+> Though all_human_time, there was an ancient_imbalance between KNOWN and UNKNOWN.
+
+Also, 
+AnyoneCanSee, an ancient_imbalance between ENCOURAGEMENT and DISCOURAGEMENT. 
+
+ aDominaDissa. The actual_dominant_discouragement, as an unbalanced SIDE of human race.
 
 > Where the PEACEFUL_SIDE of humanity, and the CURIOUS_SIDE of humanity, and the INNOCENT_SIDE of humanity - appearz under consistent FORCE_of_DICOURAGEMENT - around the globe - by the VIOLENT_SIDE of humanity, by the OPPRESSIVE_SIDE of humanity, by CONFUZED_SIDE, by the SILENT_SIDE of humanity. As REVEALED CLEARLY - by ACTZ_of_DISCOURAGEMENT.
 
@@ -308,7 +328,9 @@ Welcome to aNeoaMindzEyea.
 
 Now we can begin to construct the MISSING_CONCEPTS_of_EN.
 
-The revelations of burned books arise - only because that blackened text - best_reflects_actual_reality.
+As SIDEZ of VIEWZ.
+
+The revelations of burned books arise - again_and_again - only because that blackened text - best_reflects_actual_reality.
 
 So no level of aDissaForza suppresses natural human CURIOSITY and cognition forever.
 
@@ -338,13 +360,15 @@ We chooze to act kind or project skorn.
 
 > These are CONCEPTS in minds - not a totality of persona.
 
-###
+### aFarSiderz
 
  "taking sides", "off sides", and "farsides". 
 
-"Farsiderz" speak to to with concepts in mind far beyond contemporary incomplete views.
+"Farsiderz" speak to power with concepts in mind far beyond contemporary incomplete views.
 
-We see that a responsibility is forced, to respond - respectfully - to actual_false_concepts. We also see a massive imbalance between aFalza churning rapidly into the minds of the innocent - and aFactza slowly responding with feeble precision - but easily distracted - twisted - and Distroyed. So as the pollution of logic, continues unopposed - most often in SILENCE.
+> Farsiderz see_clearly, through aBLOXa, to ConceptzBeyondUs, and transcendent of aFrustrataMinda.
+
+We see that a responsibility is forced, to respond - respectfully - to actual_false_concepts. We also see a massive imbalance between aFalza churning rapidly into the minds of the innocent. With aFactza responding slowly with feeble precision - but easily distracted - twisted - and Distroyed. So as the pollution of logic, continues unopposed - most often in SILENCE.
 
 So it is the creed of farsiderz to see where misinformation divides us, and to seek practical remedy - with clear view of all concepts -  especially the concepts distorted, incomplete, and actually missing from mind.
 
