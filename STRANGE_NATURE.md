@@ -1,9 +1,8 @@
 # STRANGE_NATURE
 
-Definition: surprises, that turn out to be reality. 
+Definition: surprises, that arrive in mind from reality. 
 
-Especially the quirks of human society,
-we accept as standard.
+> Can anyone define, where the illusion ends and actual_reality begins?
 
 > But just because, it_is_as_it_is,
 does not mean it_must_be.
