@@ -12,7 +12,9 @@ It is all natural, within strange_nature - as EXTENSION of earth matter - into a
 
 In AI, this is crucial to see_clearly, the PATTERN_of_aMACHINEZa - especially the: 
 
-> unavoidable STRANGE_NATURE of BINARY_REALITY and a consequence of machines
+> unavoidable STRANGE_NATURE of BINARY_REALITY and a consequence of machines.
+
+Including the PHENOMENA, it seems - it all returns to the dirt.
 
 
 ### CONTEXT 
@@ -79,4 +81,16 @@ While it is a natural consequence - aren't we also ambivalent or evasive rejecti
 Isn't that hive_like_mind the root cause, of the aSTATICa minds and the reflexive need to resist mental suppression?
 
 Where on earth is the place to escape the machine?
+
+### aTRANZa
+
+Look how the REMEDY of Malady appears disjunct and disjointed.
+
+> An important concept for humanity is  malady_remedy. 
+
+It appearz, actual_machine_rigidity is aENaTranza and aDISSaTranz. This is to say, actual TRANSCENDENCE of human existence - PREDICTABLY occurs with BOTH aEN and aDISS.
+
+The human AMBIGUITY and OBLIVIOUSNESS, rejectiveness and patchwork solutions to ACTUALLY deeper problems - is the aTRANZaDISSa!
+
+
 
