@@ -4,9 +4,16 @@ Actual ACTZ of machines.
 
 It is observed, 
 
-Every technology existent is of this earth. It is all natural, within strange_nature - as an extension of earth matter - into aMACHINIZMa
+> Every technology existent, is of this earth. 
 
-> Look how all_human_machine, is an extension of ENERGY - across "exactified" matter.
+It is all natural, within strange_nature - as EXTENSION of earth matter - into aMACHINIZMa
+
+> Look how all_human_machine, is an aEXTENZa of ENERGY - across "exactified" matter.
+
+In AI, this is crucial to see_clearly, the PATTERN_of_aMACHINEZa - especially the: 
+
+> unavoidable STRANGE_NATURE of BINARY_REALITY and a consequence of machines
+
 
 ### CONTEXT 
 
