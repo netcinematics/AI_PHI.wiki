@@ -20,7 +20,9 @@ Innovative Self-Study:
 
 ## THESIS QUESTIONS 
 
-> Do we underestimate WORDS? Yes.
+> Do we UNDER ESTIMATE WORDS? 
+
+   ✓ Yes. Look for a dramatic deficit.
 
 1. BREAKTHROUGH: 
 
@@ -30,15 +32,28 @@ Innovative Self-Study:
 
 > What happens, if LANGUAGE were suppressed - or DILLUTED/POLLUTED? 
 
-3. MAJOR OVERSIGHT: 
+> What happens, if LANGUAGE were "exactified"?
+
+  ✓ xtratellecta.
+
+3. CONTEMPORARY OVERSIGHT: 
 
 Why intense FOCUS on making AI smart?
 
 > Why not use AI to make humans smart?
 
-Instead of "replacement", the FOCUS is "supplemental enhancement".
+  ✓ Instead of "replacement", 
+  ✓ FOCUS on "supplement".
 
 > Like MIND_VITAMINS!
+
+### Primary question
+
+ - Are we on a path to enhance human intellect?
+
+ - OR are we on a path to delegate intellect to machines?
+
+ - What are prediction of the sociological psychological implications?
 
 ### Secondary questions
 
