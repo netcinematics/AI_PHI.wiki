@@ -29,4 +29,16 @@ The logic_flawz, within MAXimum expanse of tech and intellect - is we may exist 
  - maximum_rigidity
  - maximum_static_machine
 
+### aSOCIOaMACHINEZa 
 
+What is happening to us?
+
+META matrix of self transcendence
+
+aTRANZa
+
+Will there be a place on this earth to exist outside the machines we create?
+
+Is there any place to escape the any distructive ACTZ, potentially exacted by machines?
+
+Where and when and how - will humanity be permitted to practice XTRA?
