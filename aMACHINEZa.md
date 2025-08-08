@@ -1,0 +1,32 @@
+# aMACHINEZa 
+
+Actual ACTZ of machines.
+
+It is observed, 
+
+Every technology existent is of this earth. It is all natural, within strange_nature - as an extension of earth matter - into aMACHINIZMa
+
+> Look how all_human_machine, is an extension of ENERGY - across "exactified" matter.
+
+### CONTEXT 
+
+For AI, we delegate memory - to microchips - and "extend" a "super_matrix" until the energy_sphere - emulates intellect.
+
+### aTOTALIZMa
+
+To our delight, we transform and transist, and transcend - every challenge comprehensible.
+
+However, there exists ancient_binary of consequence that naturally exacts unavoidable logic_flawz.
+
+> In the CONTEXT of AI, anyone_cansee a perpetual_flawz of aTOTALIZMa.
+
+~ aTOTALIZMa : actual_acts_of_totality.
+
+The logic_flawz, within MAXimum expanse of tech and intellect - is we may exist under the illusion that:
+
+ - we know everything 
+ - we have all answers
+ - maximum_rigidity
+ - maximum_static_machine
+
+
