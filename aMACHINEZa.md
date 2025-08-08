@@ -42,3 +42,14 @@ Will there be a place on this earth to exist outside the machines we create?
 Is there any place to escape the any distructive ACTZ, potentially exacted by machines?
 
 Where and when and how - will humanity be permitted to practice XTRA?
+
+Is there no escape from aROBOTaMINDa or aROBOTIZMa?
+
+What is healthy for human mentality?
+
+Is there no acceptance of resistance from rigid process?
+
+Is there only aSTATICaMACHINEZa? 
+
+Will there be a predictable aRESISTaMACHINEZa?
+
