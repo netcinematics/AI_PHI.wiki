@@ -92,5 +92,37 @@ It appearz, actual_machine_rigidity is aENaTranza and aDISSaTranz. This is to sa
 
 The human AMBIGUITY and OBLIVIOUSNESS, rejectiveness and patchwork solutions to ACTUALLY deeper problems - is the aTRANZaDISSa!
 
+### aTRANZaDISSa
+
+Important note, aTRANZaDISSa is : actual_actz_of_TRANCENDENCE_discouraging. 
+
+Meaning, the transcendence - like cars or internet, phones or AI - has an actual_discouraging consequence.
+
+> Which, by_Nature, is to EXPECTED!
+
+However, aTRANZaDISSa triggers defensive ACTZ - by those with vested interest - protecting assets. 
+
+> And aDISSa is AMPLIFIED_UNJUSTLY.
+
+This is the true problem with tech costs - it's the denial_of_reality.
+
+Thereby such ACTZ drip into the system as if social_toxin in our water.
+
+> Not only are the innocent_minds unaware, but also the devious_minds praise the social_toxicity for its unobstructed profitability!
+
+That is the APEX_DISS of aTRANZaDISSa.
+
+#### aDISSaTRANZa
+
+Important distinction that aDISSaTRANZa - is a very separate concept.
+
+
+~ aDISSaTRANZa : is actual DISCOURAGEMENT of TRANSCENDENCE. Which has occurred in history - and may reappear with anti AI sentiment.
+
+
+
+
+
+
 
 
