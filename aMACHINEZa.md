@@ -53,3 +53,23 @@ Is there only aSTATICaMACHINEZa?
 
 Will there be a predictable aRESISTaMACHINEZa?
 
+Will there be aMACHINEZaMINDa?
+
+Which amplifies the voizaminda?
+
+Will there be aXTRAMINDa of aXTRaVIEWZa?
+
+Which amplifies the natural XTRA_Abilities of all_human cognitive ability?
+
+### binary_diseality
+
+For all transfer of energy, look how a transcendence is gained - while a dirty consequence dookies out the back: of horses, cars, factories - social_machines?
+
+Aren't we a bit oblivious to discouraging cost of transcendence.
+
+While it is a natural consequence - aren't we also ambivalent or evasive rejective of the symptoms?
+
+Isn't that hive_like_mind the root cause, of the aSTATICa minds and the reflexive need to resist mental suppression?
+
+Where on earth is the place to escape the machine?
+
