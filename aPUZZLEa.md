@@ -2,6 +2,22 @@
 
 Actual remarkable ACTZ of puzzlement or bewilderment or stupification - with added ability - to seek | aSEEKa - and decipher root_cauze.
 
+> All_Human_Mind has yet to aDECIPHERZaPUZZLEa - as SOLUTION_INCOMPLETE. 
+
+Still misunderstood, and malformed by aDissaProjecta, and aDissRejecta is aEMOTEZa.
+
+We basically misunderstand our own emotions, based on chemicals - and have yet_to_clarify:
+
+- shame, fear, guilt, sexuality.
+
+- anxiety, intuition, ability.
+
+- imagination, ingenuity, creativity.
+
+> Look_how, human_mind has a_default_viewz: of shame and fear. 
+
+SeeClear, when we project aDEFAULTZa: inward with CONFUZION, and outward - with injustice.
+
 ____
 
 ### SOLUTION_ILLUZION
@@ -28,4 +44,9 @@ Because, MISNOMER in CONTEXT of CONCEPTS_BEYOND_US - should be EXPECTED to:
 
 > As a second_root_cauze for some minds, to be compelled astray, by UNSPOKEN_AMBIGUOSITY.
 
-The misnomer compounds the issue beyond "overwhelm" - by misunderstanding the root_cauze, then blocking clarity - with "wet blanket" of AMBIGUOSITY - then AMPLIFIED_CON
+The misnomer compounds the issue beyond "overwhelm" - by misunderstanding the root_cauze, then blocking clarity - with "wet blanket" of AMBIGUOSITY - then AMPLIFIED_CONFUZION.
+
+### aDEFAULTZa
+
+To decipher_stramge_nature, into words of actual_reality.
+
