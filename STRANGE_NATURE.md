@@ -60,6 +60,8 @@ All STRANGE_NATURE.
 
 The list is endless. 
 
+> Thus is aPUZZLEa, we are all born_unto - called STRANGE_NATURE.
+
 #### key point 
 
 All existence is strange.
