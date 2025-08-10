@@ -73,4 +73,8 @@ For instance, there will always be a distant moon with life forms that we will n
 In addition to singular FOCUS and overconfidence, is a twist in logic - to not see multiple views of a topic.
 
 
+### aDISSaTWIZTa
 
+One of the saddest ACTZ, of any on earth - is one human twisting clarity into falseness - so as to DISCOURAGE another human.
+
+> Perhaps, the worst events in human history can be found to be falsely_justified by aDISSaTWIZTa.
