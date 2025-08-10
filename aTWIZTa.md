@@ -12,3 +12,49 @@ Historically, the human mind had very little ability to confront actual_falsness
 
 ____
 
+### aSOLOaFOCOa
+
+An act exists where human mind twists logic to support bias. 
+
+A phenomena occurs in this state, where multiple minds may not notice the FLAWZ - including the mind discieving itself.
+
+How is this possible?
+
+One possibility, is that each mind runs a singular FOCUS - of confirmation bias, as a concept_echo, in a loop - called aSOLOaFOCOa.
+
+### aECHOaMECHANIZMa
+
+The echo_MECHANIZM of the mind is fascinating in many ways.
+
+It appears the purpose is to maximize concept accuracy, through power of hive_mind.
+
+But a paradox appears, as new concepts are contorted to fit within past echo.
+
+And with great irony, the very MECHANIZM followed for accuracy - becomes the antithesis - to dilute new clarity.
+
+Additionally, the defensiveness triggered by default - appears to be over dramatic.
+
+> Why do such mechanisms fire by default in our mind?
+
+### myriad of twistedness
+
+An example can be seen of any teacher having a student - who corrects the actual falseness of the teacher.
+
+In current times, it is easy to imagine - the teacher flying into an emotional outburst, reciting an echo about disrespect and ingratitude.
+
+> Why is that behavior in us?
+
+It is not LOGICAL for a teacher to dispute a clever student - so why is it so common?
+
+> Why can we not all teach each other?
+
+Is it because the power_of_podium is lost, or maybe because the teacher can never_admit_wrongness?
+
+And what about condescension of the child - are they just? And what CONCEPTS are conveyed to the class in this way?
+
+### twisted_ribbon
+
+It seems that the more a concept gets twisted - it is like a ribbon -  becoming more challenging to realign.
+
+
+
