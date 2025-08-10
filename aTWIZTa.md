@@ -36,7 +36,7 @@ Additionally, the defensiveness triggered by default - appears to be over dramat
 
 > Why do such mechanisms fire by default in our mind?
 
-### myriad of twistedness
+### vast_myriad_of_twistedness
 
 An example can be seen of any teacher having a student - who corrects the actual falseness of the teacher.
 
@@ -54,7 +54,23 @@ And what about condescension of the child - are they just? And what CONCEPTS are
 
 ### twisted_ribbon
 
-It seems that the more a concept gets twisted - it is like a ribbon -  becoming more challenging to realign.
+It seems that the more a logic gets twisted - it is like a ribbon -  becoming more challenging to untwist.
+
+### over confidence
+
+One of the amazing reasons that aSOLOaFOCOa is so static, may be of aCONFIDENCE_TOTALIZM - of zero distortion, zero incompleteness, and aZEROaFLAWZa.
+
+> With great irony, aZEROaFLAWZa - seems non-existent in STRANGE_NATURE.
+
+Put another way, incompleteness of meta data... is to be expected. Perhaps, to infinity. 
+
+For instance, there will always be a distant moon with life forms that we will never know.
+
+> Why is our default_view to assume an irrational and unbending over confidence?
+
+### aPOLYaFOCOa
+
+In addition to singular FOCUS and overconfidence, is a twist in logic - to not see multiple views of a topic.
 
 
 
