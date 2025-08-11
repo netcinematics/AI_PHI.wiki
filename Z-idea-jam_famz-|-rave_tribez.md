@@ -1,4 +1,4 @@
-Plan
+# RAVE_SYNTH Plan
 
 How to
 
@@ -6,96 +6,212 @@ How to
 
 - close knit DANCE FAMILY
 
-Hike and Jam
+- jam_famz and rave_tribez
 
-Camp and Jam
+- RANDOM venues everywhere 
 
-Tai Chi and Jam
+- zero_middlemen
 
-Jam Family
+- MONTHLY_PARTIES.
 
-Fliers off college and malls
+> NOT IMPOSSIBLE!
 
-Non traditional RAVE_SYNTH system.
+✓ NON - TRADITIONAL - DANCE - PARTYZ.
 
-Not about big shows. Local. 
+_______
 
-Think SYNTHESIS - JAM_SYNTH system.
+### Clever use of tech.
 
-Open source MIT CC0 - free_artz 
+Use latest tech and free resources
 
-System.
+Digital Game, Ending in Rave.
 
-In cooperation with merchants... 
+Incorporate driving game:
+
+- to mystery location 
+- find jam_man or jam_grrl 
+- for next stops
+ - to many "flash mob" locations 
+- and overflow locations. 
+
+Including invite only locations.
+
+SPONSORED.
+
+_______
+
+### Fam_Jams
+
+Family Friendly Day events (before Sat)
+
+- Hike and Jam
+
+- Camp and Jam
+
+- Tai Chi and Jam
+
+- Pub Jam
+
+- Pizza Jam | Taco Jam
+
+Etc.
+
+Then ... 
+
+> Last_Saturday_Night_DANCE_JAMZ
+
+_______
+
+### JAM_SYNTH
+
+> Non traditional system (JAM_SYNTH)
+
+Think max SYNTHESIS, on clever tech.
+
+- Fliers off college and malls
+
+- Not about big shows. Local. 
+
+- flash mob, pub crawl, Meetup spotz.
+
+- discord, YouTube, twitch.
+
+- location SPONSORS.
+
+- live broadcasts and
+
+- earbuds broadcasts (discreet)
+
+- SOLVE CLUES to find a RAVE game.
+
+  ✓ "everyTHING is free"
+
+  ✓ "everyONE is free"
+
+  ✓ "safe_party" system.
+
+  ✓ "Dance_Party_Cooperative"
+
+
+> free_artz_now : Open source MIT CC0
+
+Even music and videos are free - make money on merch, water, and sponsors.
+
+___
+
+### JAM_GAMEZ
 
 Distributed shows.
 
 Overflow locations - maps.
 
+Called SPOTZ 
+
+SEEK_and_FIND - JAM_GAMEZ.
+
 72 hour notice on Wednesday (noon),
 
-for Last Saturday (noon) 
+Clues POSTED for Last Saturday (noon) 
 
-Locationz. "Follow_Pathz".
+"Follow_Pathz" - to "Rave_Guidez"
 
-Pub crawl to jamz.
+Rave_Guidez hand you printed Rave_Tix
 
-Innovate off new technology 
+Along Pub crawl to jamz.
+
+____
+
+You get ,
+
+Party Location on Saturday Night.
+
+... If you decipher location!
+
+_____
 
 Secret sauce
 
-  ✓ we need promotion system 
+  ✓ free promo system 
 
-RAVE CO-OP (cooperative)
+  ✓ free location system
 
-Family_Friendly - dance families
+  ✓ free merch system 
 
-Healthy_Rave, SAFE_RAVES.
+______
 
-Sell water, fruit leather
+### RAVE CO-OP (cooperative)
 
-Zero money squabbles - ALL_FREE
+✓ Family_Friendly - dance families
 
-Everyone is welcome
+✓ Healthy_Rave, SAFE_RAVES.
 
-Make money from car. 
+✓ Sell bottled water, fruit leather
 
-Or buy merch off Amazon???
+✓ Zero money squabbles - ALL_FREE
 
-MUSIC_STORY
+✓ Everyone is welcome.
 
-Lovable characters in music
+✓ Make money from car. 
 
-Rendered by AI vids
+✓ Buy merch off Amazon???
 
-Watch VIDZ on phone.
+___
 
-Utilize free resources
+### MUSIC_STORYZ
+
+Projected music video loops
+
+Lovable characters in music_vidz
+
+Monthly Episodes.
+
+Rendered by AI 
+
+- Watch VIDZ on phone...
+
+- Around town ...
+
+- With - earbuds
+
+____
+
+### Utilize free resources
 
 - hike trail (sell earbuds)
 - campsites 
 - malls
 - parks
 
-- house parties
-- find a warehouse
-- rent a movie theatre
+> Merchant Sponsor SPOTZ.
 
-AI Music Videos (episodic)
+- by invite only house parties
+- rent a warehouse
+- rent a movie theatre?
+- rent a stage
 
-Projection system. 
+______
 
-Loop elaborate video audio mix.
+### Episodic_Storyz
 
-Full video on YouTube 
+Projection system Loopz
 
-With text resources to read epic.
+Full video on YouTube and
+
+at Dance_Partyz.
+
+With TEXT resources to read 
+
+about the story.
 
 Podcast story_jams.
 
-Start NEO_NOIR waves 
+Start NEO_VIBE_WAVEZ.
 
-DEPUTIZE FAMILY GUIDES
+____
+
+### JAM_FAM guidelines
+
+DEPUTIZE JAM_GUIDEZ:
 
 - no one gets hurt 
 
@@ -103,15 +219,17 @@ DEPUTIZE FAMILY GUIDES
 
 - no broken laws 
 
-- don't break stuff
+- don't break anything.
 
-- everyone has fun
+- keep dance fun
 
 - keep dance "Family Friendly"
 
 - keep dance peaceful and safe.
 
 - no party doomers (gotta go)
+
+### free_artz_now:
 
 SELL your own stuff:
 
@@ -123,6 +241,8 @@ Vapes? Water! Fruit leather.
 
 Frisbees. Blankets. Tents. Pillows.
 
+Remix music. Remix videos.
+
 FREE MUSIC, FREE SHOW,
 
 Sell stuff from back of car.
@@ -131,17 +251,43 @@ BACK of CAR party support.
 
 No money squabbles system.
 
-Rave Collective.
+> Rave Collective.
 
-Ranks and REWARDS for rave family.
+### Ranks and REWARDS
+
+  rave family ranks and rewards
 
 All on streaming.
 
-Tai Chi dance expertise into live stream and 
+Medals around neck.
 
-"handHeld Rave" music over ear buds in public park or pub - to watch MUSIC VIDEO and follow Rave_Storyz.
+____
 
-Rave family rewards, medals, Ranks.
+### park tour
+
+Tai Chi dance in Park
+
+Through earbud 
+
+And live stream  
+
+Through phones.
+
+_____
+
+# Handheld jamz 
+
+"handHeld Rave" 
+
+music over ear buds in public park 
+
+or pub - to watch MUSIC VIDEO 
+
+and follow Rave_Storyz.
+
+____
+
+# Rave family Ranks.
 
 Rave_Protector
 
@@ -161,6 +307,12 @@ Rave_DevTech
 
 Rave_Merch
 
+Rave_Core
+
+____
+
+### clever tech
+
 Use Flash Mob
 
 Use Discord
@@ -173,7 +325,7 @@ RAVE_TRIBEZ
 
 VenueTour - every flash mob location is UNKNOWN and random... Until RAVE_CORE decides. 
 
-We drive to location with 72 hour notice.
+location with 72 hour notice 
 
 Every location has a satellite overflow location map. Of many artists.
 
