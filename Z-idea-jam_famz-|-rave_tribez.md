@@ -6,47 +6,69 @@ How to
 
 - close knit DANCE FAMILY
 
-Hike and Rave
+Hike and Jam
 
-Camp and Rave
+Camp and Jam
 
-Tai Chi Rave 
+Tai Chi and Jam
 
 Jam Family
 
 Fliers off college and malls
 
-Non traditional Rave_Symbioza system.
+Non traditional RAVE_SYNTH system.
 
-Not about big show. 
+Not about big shows. Local. 
+
+Think SYNTHESIS - JAM_SYNTH system.
+
+Open source MIT CC0 - free_artz 
+
+System.
+
+In cooperation with merchants... 
 
 Distributed shows.
 
 Overflow locations - maps.
 
-72 hour notice. Last Saturday.
+72 hour notice on Wednesday (noon),
+
+for Last Saturday (noon) 
+
+Locationz. "Follow_Pathz".
+
+Pub crawl to jamz.
 
 Innovate off new technology 
 
 Secret sauce
 
+  ✓ we need promotion system 
+
 RAVE CO-OP (cooperative)
 
 Family_Friendly - dance families
 
-Healthy_Rave
+Healthy_Rave, SAFE_RAVES.
 
 Sell water, fruit leather
 
-Zero money squabbles
+Zero money squabbles - ALL_FREE
 
-Everyone is welcome.
+Everyone is welcome
+
+Make money from car. 
+
+Or buy merch off Amazon???
 
 MUSIC_STORY
 
 Lovable characters in music
 
 Rendered by AI vids
+
+Watch VIDZ on phone.
 
 Utilize free resources
 
