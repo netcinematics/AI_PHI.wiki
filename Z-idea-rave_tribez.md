@@ -16,7 +16,15 @@ Jam Family
 
 Fliers off college and malls
 
-Build up for big show.
+Non traditional Rave_Symbioza system.
+
+Not about big show. 
+
+Distributed shows.
+
+Overflow locations - maps.
+
+72 hour notice. Last Saturday.
 
 Innovate off new technology 
 
