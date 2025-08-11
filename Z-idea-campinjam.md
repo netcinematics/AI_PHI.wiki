@@ -6,9 +6,11 @@ How to
 
 - close knit DANCE FAMILY
 
-Hike and Jam
+Hike and Rave
 
-Camp and Jam
+Camp and Rave
+
+Tai Chi Rave 
 
 Jam Family
 
@@ -31,6 +33,7 @@ Utilize free resources
 - hike trail (sell earbuds)
 - campsites 
 - malls
+- parks
 
 - house parties
 - find a warehouse
@@ -70,7 +73,15 @@ STICKERS and TShirts and party beads.
 
 Glowsticks and earbuds.
 
-Vapes? 
+Vapes? Water! 
+
+FREE MUSIC, FREE SHOW,
+
+Sell stuff from back of car.
+
+BACK of CAR party support.
+
+
 
 
 
