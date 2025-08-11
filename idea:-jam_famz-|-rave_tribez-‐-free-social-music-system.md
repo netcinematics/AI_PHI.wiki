@@ -370,7 +370,7 @@ New City Park each week.
 With hintz and cluez!
 _____
 
-# Handheld jamz 
+### Handheld jamz 
 
 "handHeld Rave" 
 
@@ -410,13 +410,15 @@ ____
 
 ### clever tech
 
+Use Kickstarter 
+
 Use Flash Mob
+
+Use Meetup
 
 Use Discord
 
-Use MeetUp
-
-Go to Online-Underground
+Go to Online-Underground to join
 
 RAVE_TRIBEZ
 
