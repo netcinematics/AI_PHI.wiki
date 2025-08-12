@@ -471,6 +471,45 @@ switch up VIBEZ!
 ~ : )
 
 
+Artist FREE_ARTZ pledge
+
+We recognize art is now in AGE_of_AI.
+
+Therefore we all contribute value.
+
+- you may remix my music and videos 
+
+- you may use my music / videos 
+
+   Commercially 
+
+- you may do so without attribution
+
+   to SPAZEFALCON.
+
+- you may remix the SPAZEFALCON 
+
+- you may call youself a SPAZEFALCON 
+
+- SPAZEFALCON is a concept for everyone 
+
+- everything by SPAZEFALCON is CC0
+
+- everything under CC0 is called "ARTZ"
+
+- these ARTZ are freed from copyright
+
+  as in age of AI - copyright appears functionality obsolete 
+
+- as such, we must jump to the next reality 
+
+- no enslaved antiques were used in these artz
+
+- the new expectation is to welcome and curate fan_artz ecosystem.
+
+- before age of AI , it was not reasonable to create ARTZ, in relation to AI reuse. It is time to embrace the change and turn the page to ai_artz.
+
+
 
 
 
