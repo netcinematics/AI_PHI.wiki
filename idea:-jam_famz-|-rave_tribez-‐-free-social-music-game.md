@@ -40,16 +40,16 @@ _______
 
 Use latest tech and free resources
 
-Digital Game, Ending in Rave.
+Digital/Social Game - Ending in Rave.
 
-Incorporate:
+Incorporate City:
 
 - driving around Colorado:
 - to mystery locations
 
-- find jam_man or jam_grrl 
+- to find "jam_man or jam_grrl "
 
-- for next stops or "SPOTZ"
+- for next "SPOTZ" in "spot_hopz"
 
    ✓ like "flash mob" locations 
 
@@ -62,6 +62,8 @@ Incorporate:
    ✓ House Parties
 
    ✓ Warehouse Parties
+
+> We just gotta do it!
 
 _______
 
@@ -85,9 +87,15 @@ Monthly, between Wednesday and "LAST_SATURDAY"
 
 ✓ Promo in park, pub and pizza shop.
 
+✓ Hand out fliers...
+
 As build up for ... 
 
 > Last_Saturday_Night DANCE_JAMZ
+
+(always on last Saturday of month)
+
+(And we can skip months)
 
 _______
 
@@ -97,13 +105,11 @@ _______
 
 Think max SYNTHESIS, on clever tech.
 
-- Fliers off college and malls
+- Fliers off college and malls AND
 
-- Focus on COLORADO LOCAL.
+- Focus on COLORADO LOCAL spotz
 
-- location SPONSOR_SPOTZ
-
-> flash mob, pub crawl, Meetup spotz.
+> flash mob, pub crawl, Meetup style.
 
 - discord, YouTube, twitch.
 
@@ -123,8 +129,6 @@ Lilly_Pad SPOT_HOPZ GAME!
 
   ✓ "everyTHING is free"
 
-  ✓ "everyONE is free"
-
   ✓ "safe_party" system.
 
   ✓ "Dance_Party_Cooperative"
@@ -135,9 +139,9 @@ ____
 
 Open source MIT CC0
 
-"All_ART_is_FREE_Policy"
+"All_my_ART_is_FREE_Policy"?
 
-Make money on merch, water, and sponsors. 
+Make money on MERCH, bottled water, and sponsors. 
 
 > Music and VIDZ are FREE_ARTZ!
 
@@ -146,6 +150,8 @@ FREE to remix and promote community.
 ✓ FAN_ARTZ ecosystem 
 
 ✓ Tech & Music EDUCATION | mentors
+
+✓ Awards Show
 
 ____
 
@@ -171,15 +177,21 @@ SEEK_and_FIND - JAM_GAMEZ.
 
 72 hour notice on Wednesday noon,
 
-Clues POSTED for Last Saturday noon.
+Cluez POSTED for Last_Saturday noon.
 
 "Follow_Pathz" - to "Rave_Guidez"
 
-> Jam_MAN and Jam_GRRL.
+- Find Jam_MAN and Jam_GRRL.
+
+- in time to get 
+
+- TIX, SPOTZ, or CLUEZ!
 
 Rave_Guidez hand you printed Rave_Tix
 
-Along Pub crawl to jamz.
+Or scan QR code for SPOTZ and cluez links!
+
+> Follow Pub crawl, PATHZ_to_JAMZ.
 
 ____
 
@@ -189,7 +201,13 @@ You get ,
 
 - pub crawl, flash mob, social_gamez
 
-... If you decipher locationz!
+- AI Music_VIDZ
+
+- Fan_Artz_Showcase
+
+- Promoter_Hall_of_Fame
+
+... If you decipher SPOT_HOPZ!
 
 _____
 
@@ -205,7 +223,7 @@ _____
 
   ✓ party ppl night events
 
-  ✓ monthly episodic system 
+  ✓ monthly episodic VIDEOS 
 
 ______
 
@@ -245,7 +263,7 @@ Rendered by AI
 
 - With earbuds ...
 
-- City_Tourz...
+- City_Tourz... Videos?
 
 ____
 
@@ -255,6 +273,7 @@ ____
 - campsites 
 - malls
 - parks
+- city history?
 
 > Merchant Sponsor SPOTZ.
 
@@ -263,7 +282,7 @@ ____
 - rent a movie theatre?
 - rent a stage?
 
-Or free exchange for promotion?
+Or venue is free in exchange for promotion?
 
 Turn any place into a party for free, 
 
@@ -287,21 +306,21 @@ about the story.
 
 Podcast story_jams.
 
+Start "SOCIAL_GAMEZ".
+
 Start NEO_VIBE_WAVEZ.
 
 ____
 
 ### JAM_FAM guidelines
 
-RAVE_DEPUTY JAM_GUIDEZ:
+RAVE_DEPUTY && JAM_GUIDEZ:
 
 - no one gets hurt 
 
 - no broken bones
 
 - no broken laws 
-
-- don't break anything at all 
 
 - keep dance fun
 
@@ -368,13 +387,17 @@ Through phones.
 New City Park each week.
 
 With hintz and cluez!
+
+History of park.
 _____
 
 ### Handheld jamz 
 
 "handHeld Rave" 
 
-music in ear buds in public park 
+music in ear buds 
+
+in public park 
 
 or pub 
 
@@ -420,13 +443,13 @@ Use Discord
 
 Go to Online-Underground to join
 
-RAVE_TRIBEZ
+RAVE_TRIBEZ.. JAM_CLANZ
 
 ### VenueTour
 
  every flash mob location is UNKNOWN and random... Until RAVE_CORE decides. 
 
-location posted with 72 hour notice 
+location posted with only 72 hour notice 
 
 Lillypad_spotz - places to "hop" before show.
 
@@ -438,6 +461,10 @@ On map.
 Many artists - represent different: clanz, famz, and TRIBEZ 
 
 SIMULTANEOUSLY!
+
+You arrive at the party that suits your taste. And go to the others to 
+
+switch up VIBEZ!
 
 ...
 
