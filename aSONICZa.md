@@ -6,13 +6,22 @@ Key_Point: animals communicate with sounds, and humans take it to another level 
 
 > Ability to see METADATA of CONCEPTS_BENEATH_WORDS, and then aEXACTaWORDZa - are two XTRA levels of aMENTALIZMa - called aSONIXaMINDa.
 
-Where aSONIXa is actual actz of sonic, like a cricket - with XTRA_ABILITY levelz, like dog sonix, human sonix, and next levelz as - aXTRaSONIXa
+BASICALLY, the intent to make sounds, with supplements - to transfer concepts with "EXACTNESS" from mond_to_mind.
+
 
 > SYNTAX_NOTE: the 'X' replacement of 'C' specifies "study of".
 - similar to aLOGIXa and aNAMEaNOMIXa.
 - every study can be POSTFIXED with aNOMIXa (yet unexplored).
 
 ____
+
+### aXTRaSONIXa
+
+Where aSONIXa is actual actz of sonic, like a cricket.
+
+But look, at XTRA_ABILITY levelz.
+
+Like dog sonix, human sonix, and next levelz as - aXTRaSONIXa
 
 ### aSONIXaVIEWZa
 
