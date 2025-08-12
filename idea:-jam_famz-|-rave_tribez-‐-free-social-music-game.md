@@ -1,4 +1,4 @@
-# RAVE_SYNTH Plan
+# RAVE_CLANZ Plan
 
 Dance party SYNTHESIS!
 
