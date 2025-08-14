@@ -1,10 +1,16 @@
-# aENTHUZa 
+# aENTHUZIAZMa 
 
 Actual ACTZ of enthusiasm.
 
-Apex topic of missing_en in all_human_mind.
+And remarkable social aENTHUZIAZMa.
 
-Be warned, this is a concept we have yet to discover, and that we_have_yet_see. So it is extra difficult to comprehend - while existing in plain sight.
+A key topic of missing_en in all_human_mind.
+
+Be advized, it is difficult to conceptualize.
+
+Missing_en, is a concept we have yet to discover, and we_have_yet_see. 
+
+So it is extra difficult to comprehend.
 
 Exact_Oppozite discouraged_enthusiasm seems common.
 
@@ -34,5 +40,11 @@ Also, consider the human_to_human restrictions, within autocracy or monarchy.
 
 How does this work?
 
-### vigilante enforcers
+### vigilante aDissaForcerz 
+
+Some enforcers of rules, are actual abusers inflicting trauma - but the rule is unjust and as senseless - as the abuse enforcers - better_named aDissaForcerz.
+
+### aDissaTeacha
+
+Actual ACTZ of discouraging teaching.
 
