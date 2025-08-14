@@ -1,58 +1,89 @@
-# aENTHUZIAZMa 
+# aENaTHUZIAZMa 
 
 Actual ACTZ of enthusiasm.
 
-And remarkable social aENTHUZIAZMa.
+And remarkable social aENaTHUZIAZMa.
 
 > Within family of MISSING_aEN.
+
+By_Strange_Nature, we appear to exist - within aDISSaTHUZIAZMa - by_default_mind.
+
+____
 
 #### warning
 
 Be advized, these concepts are difficult to conceptualize.
 
-This topic appearz to exist aBeyondaVeilaDissa, meaning - we were taught_exact_oppozite, ("don't encouragement him"), and only_know_aDissa - rooted deep in default_mind.
+> As if a fish is trying to understand a fisherman - it is a_far_away_world of concepts.
+
+These topic appear aBeyondaVeilaDissa. Meaning - we must first_escape_default_mind before any view can be clear_viewz.
+
+Often, were taught_exact_oppozite, "don't encouragement him", by_ancient_views, and so only_know_aDissa - rooted deep in default_mind.
 
 Missing_en, is a concept we have yet to discover, and we_have_yet_see. 
 
-#### aDissFocusBreak
+#### aDissaFocusBreak
 
-aDissFocus, alwayz contains flawz around clear spotz - so find aEnaFocus_Point, to hold_focus, as aDissaFocusBreak.
+Examine aDissaFocoa, for flawz around the edge_of_aLOGIXa. Clear_Viewz await, aEnaFocoa, but to hold_focus, first a aDissaFocusBreak.
 
 That ability is REQUIRED before reading. Very few can hold_focus in that way.
 
+LookAway, from the aFalzaGazea. LookAgain_for_aClearViewz.
+
 #### view calibration 
 
-You have to orient your view to the see_clearly - before distructing the actual_falze_viewz - that dominate_focus - near_totality.
+You have to orient your view to the see_clearly - before distructing the actual_falze_viewz.
 
-There exists a tiny pinhole of light. You need to get your MINDZEYE to look - as if through a keyhole - to see the chicanery behind the door - is exact_opposite of the aDissaProjectza up front.
+Sometimes the echoez, dominate_focus - near_totality. We do not notice the same narrative - again_and_again.
 
-#### look through a pinhole
+> To think outside the box, we have to stop the narrative_loop, get our of the box - and start_from_aNewaViewza for aNewaKnowa.
 
-Here is the en_pinhole_concept:
+In the darkest_confuzion, there exists a tiny pinhole of light - to guide you to spark_epiphany.
 
-> Look for common_concept, then consider the Exact_Oppozite.
+You need to force your MINDZEYE,  to gaze_into_keyhole. Then examine the afalza behind the facade, as exact_opposite of the aDissaProjectza up front.
 
-- discouraged_enthusiasm is common?
-- where is encouraged_enthusiasm?
-- is encouraged_enthusiasm - lost within a missing_en?
+#### look into keyhole
+
+Here is the aEn_Keyhole_Mechanizma:
+
+> Look for common_concept, then consider the Exact_Oppozite
+
+We must first do this for aTHUZIa - to escape ancient_twisted_viewz:
+
+1. First examine common_cobceprs'
+- discouraged_enthusiasm exists where?
+- how often, how repetitive?
+2. Then, examine exact_oppozite
+- encouraged_enthusiasm exists where?
+- how often, how repetitive?
+3. Attempt a_spark_of_epiphany by_contrast:
+- is encouraged_enthusiasm a_missing_en?
 
 ### default_mind
 
-Both appear on "AUTOPILOT" as CONCEPTS of default_mind. Meaning BOTH aEn_and_aDiss are in UNAWARE METASTATE within ACTZ.
+Both sides of aTHUZIa appear on "AUTOPILOT", or as CONCEPTS of default_mind. 
 
-> We do not appear to see - exactly what is encouraged and discouraged - we tend to follow aResponzaTrigger - whatever is encoded into PLASTICITY.
+Meaning BOTH aEn_and_aDiss are in UNAWARE METASTATE within ACTZ.
 
-These unseen and UNSPOKEN concepts, of affect_into_effect - are critical.
+> We do not appear to see - exactly what is encouraged and discouraged.
 
-incomprehensible to MINDZEYE - because we were taught_wrong - from ancient_carnal_views.
+We tend to follow aResponzaTrigger - whatever is encoded into PLASTICITY.
 
-> Actual aFlawza aBLOXa ability_to_be.
+These UNSEEN and UNSPOKEN concepts, of affect_into_effect - are critical.
 
-### questions
+However, also incomprehensible to MINDZEYE - id we were taught_wrong - by ancient_carnal_views, based on default_mind.
 
-What is the root_cauze of a compulsion to restrict other humans?
+> It is reasonable, that eons of fish, can never understand the fisherman.
 
-> Why are we so deeply entrenched with bias and isms?
+### questions to escape default_views
+
+- What is the root_cauze of compulsion to restrict other humans?
+
+> Why do ACTZ of bias and IZM, seem so deeply entrenched - and lifelong?
+
+- Why is it that logic and reason - seem incapable of adaptation, by illusion, fantasy and default_views?
+
+> What EXACTLY, by all_ACTZ - do we ENCOURAGE and DISCOURAGE?
 
 ### ability_to_be
 
@@ -60,9 +91,31 @@ What is the root_cauze of a compulsion to restrict other humans?
 
 Examples include racism and sexism.
 
-Also, consider the human_to_human restrictions, within autocracy or monarchy.
+> Actual aFlawza, aBLOXa, ability_to_be.
+
+Examine, how all_society, either aDissaThuziazma your growth, or aEnaThuziazma your growth.
+
+Examine the human_to_human RESTRICTIONS, applied by ACTZ - within autocracy, totalitarian or monarchy individuals.
 
 How does this work?
+
+### aECHOaVIEWSa 
+
+Is it something like a_hive_mind?
+
+Is it based on a_cult_views?
+
+Or is it simpler - aECHOaVIEWSa and aRepetoaMindzEyea?
+
+How does that work?
+
+### aFlawza_Memetix_Not_Logix
+
+This is a true gem_of_wizdom.
+
+Often, there
+
+
 
 ### vigilante aDissaForcerz 
 
