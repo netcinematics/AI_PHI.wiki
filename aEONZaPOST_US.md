@@ -60,4 +60,5 @@ The people of the future, will see these social_cycles, clearer than us, and dev
 
 They will see we are a young species, that has yet to learn of itself, and yet to learn from its mistakes, and yet to develop remedy to Malady.
 
+### aKNOTZaMINDa and aBLOXaMINDZEYEa 
 
