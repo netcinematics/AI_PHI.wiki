@@ -2,7 +2,21 @@
 
 Actual ACTZ of conceptual spark of epiphany.
 
+Where everything else is actual_falseness, aDefenzaFalza, and aPretendaKnowa.
 
+Ending only in lifelong perpetual_confuzion - for all minds unable to dispell the self-inflicted illuzion.
+
+The spark_of_epiphany, is proven historically, by the quiet voice, not the loud boisterous bully. But the mind of rigor, evaluation and EXACTNESS.
+
+The spark of wisdom cannot occur in the mind focused on amassing power, through authority - because the work of seeing through static to actual_reality was never done.
+
+And in addition, is antithetical, exact_opposite - of the static systems designed to force false_authority into authoritative role.
+
+The humble role, of NAMECRAFING_ACTUALREALITY, can only be done by the artisan that finds a way to see_clearly, and then of great individual restraint and principle - delivers the VIEWZ, untwisted, undistorted, undisturbed, and unpolluted - for the good of humanity.
+
+Not for riches or applause - because those ACTZ invariably POLLUTE the clear_view, as it slowly TWUSTZ around the bias of financial benefit.
+
+> Of confuzion perpetuated on society - where all are in the dark. Only keyholes of truth remains, like pinholes of light, is all we have to gaze upon actual_reality again.
 ____
 
 ### aMECHANIZMaSPARKa
