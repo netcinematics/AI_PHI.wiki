@@ -78,3 +78,11 @@ In addition to singular FOCUS and overconfidence, is a twist in logic - to not s
 One of the saddest ACTZ, of any on earth - is one human twisting clarity into falseness - so as to DISCOURAGE another human.
 
 > Perhaps, the worst events in human history can be found to be falsely_justified by aDISSaTWIZTa.
+
+### aSocioaDissaTwizta
+
+- What if you are born to exist in an actual twisted society - then what?
+
+- Look how it is impractical, for a good person in a bad existence, to be reborn - into a sensible family.
+
+- Is there no escape ladder, for the good people trapped in a twizted society?
