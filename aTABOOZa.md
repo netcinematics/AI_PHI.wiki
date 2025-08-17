@@ -49,4 +49,7 @@ DISTORTIONZ are passed to each generation, until someone courageous - finds a wa
 
 Ironically, the clarification of confusion is resisted by those who tied the knots.
 
+To leave the twisted mess in place, without pointing out the obvious flawz, and future consequence - is the ACTZ of aTABOOZa and aSocioaTabooza.
+
+
 
