@@ -48,21 +48,31 @@ Unbelievably, these critically IMPORTANT WORDS - are too long - to be functional
 
 They are awkward!
 
+Better_wordz are:
+
+- aEN_and_aDiss
+
+Also
+
+- aENaCOIZMa and aDISSaCOIZMa
+
 NO ONE WANTS TO WRITE THE WORD "ENCOURAGING" and "ENCOURAGEMENT - because they are a mouthful! 
 
 > We NEED BETTER_WORDZ.
 
-To be more functional: aEN_and_aDISS.
+To be more functional: aEN_and_aDIS.
 
 Existing without better WORDS is a problem for aTELLECTa - actual ACTZ of intellect.
 
 > Because, missing VOCABULARY, is missing CONCEPT - is MISSING intellect. 
 
-And missing civility, is missing fairness - is missing aEN.
+And missing encouragement, is missing fairness - is missing aEN.
 
 There is much more.
 
 EXAMPLE: enable "Combinability"
+
+Without BREVITY_ability, over_long_words, cannot function as ATOMIC_TOKENZ, and combine into a matrix of related, derived concepts. 
 
 ____
 
