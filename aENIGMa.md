@@ -96,3 +96,63 @@ Or was the daily FOCUS within the impulse, to follow whatever objective was comm
 Were we but ants in a hive_mind, or were we insistent to see all the way to ANSWERS of all_existenza?
 
 > If we each stitch a hallow stitch - what is your stitch?
+
+### aContemplatanza
+
+What if, we were supposed to DECIPHER this ENIGMA of existence - and live a HEALTHY, bountiful - and peaceful existence - on earth and space - for eonz.
+
+> How are we doing?
+
+Why can't humanity come together to make a existence on earth - HEALTHY?
+
+> Not wealthy, but HEALTHY. What of it?
+
+Is there no chance, for a child to be born into a healthy life - free of aToxicaSocioa, and forced PLASTICITY of aPollutaThotza?
+
+The elders, are not looking for children who are biologically smarter than the last generation?
+
+Instead, plastering down falsifications onto minds of innocent youth - with mezmorizms, encoded for life?
+
+> What_have_we_done?
+
+ - At long last, review your canvas_of_ACTZ and ask: what_have_we_done in this moment_of_life?
+
+### conclusion
+
+Shouldn't our existence align, with empowering the next generation, of clearer view, and an easier road - to haul - than the last 
+
+Shouldn't our struggle align with, the next generation knowing a little less struggle?
+
+Where is that conversation?
+
+What happened to the forum?
+
+We never talk?
+
+Where was the study?
+
+Where was the follow up?
+
+It was non existent.
+
+When did the hearts turn cold?
+
+Where did the eyes turn away?
+
+Was it an absence_of_mind?
+
+Focused on other things?
+
+A lapse of concepts of peace and prosperity, traded away for gross ACTZ of warz?
+
+Weren't we all complicit in that silence?
+
+Not screaming to the human race a reason to stop a futile fight for scarcity - and come_together over WAYZ to simply exist in harmony.
+
+We did, but the talks break down. Each time an attempt at resolution - backfires - and we spin out of control.
+
+So we agree to disengage and ignore - with our nose on the ritual - there is very little FOCUS left over to question the purpose_if_life.
+
+> Why must one human, exert power - over other humans? It is all false?
+
+Such enigma_of_existenza is far from resolved.
