@@ -88,14 +88,61 @@ Last the MECHANISM articulated, would be aTOTALIZMaMECHANIZa.
 
 Careful observation revealz, 
 beneath UNSPOKEN and UNSEEN, concept_QOM (Quality_of_Mind) - aDisjunctness apparent - of a flow_state, of minds askew of rationality - by silent preference,
-of (aDIODZa) self-benefit.
+of (aDIODEZa) self-benefit.
 
-- aPHENOMZaKNOTZaMINDa, underexplored concepts, to be articulated as aSOCIOaDIODZa.
+- aPHENOMZaKNOTZaMINDa, underexplored concepts, to be articulated as aSOCIOaDIODEZa.
 
-If such a cognitive_metastate were measured, and shown to exist (in ACTUEALITY). It represents here, an apex_of_tranzforma (APEXaTRANZa), for all_human_mind_all-time. For the treasured_few, aPATHZaVIEWZa - from actual_polluted_metastate, into view, and clear remedyamalady subsequent. 
+If such a cognitive_metastate were measured, and shown to exist (in ACTUEALITY). It represents here, an apex_of_tranzforma (APEXaTRANZa), for all_human_mind_all-time. 
+
+And theultimate, aKnotzaMAXa, which appearz, to be the self-inflicted supprezion_of_mind.
+
+#### aIMPOSSIBLaKNOTZa_aXploraStorya
+
+The impossible_Knot, is the concept, where the MINDZEYE refuzes - alteration, adaptation, correction or METASTATE input - so as to "untie" an actual_false_concept.
+
+Where a key aspect to OBSERVE, of the aKNOTZaMECHANIZMa - is how the knot_of_logic becomes TIGHTER not looser - upon all attempts to untie, or untangle, or correct the aFALZa.
+
+Now apparent, this is because of a a_yet_to_be_articulated_QOM. As if a NONVIZABLE pollutant to healthy function, were applied UNSEEN and UNSPOKEN - by repetition. Like leaded_water, for example, but of a much more complex social dilemma now.
+
+#### LEADED_WATER_aXploraStorya
+
+Every mind becomes tranzfixed (aTRANZaFIXa), where very few (TreasuredFew) exist off roman grid of leaded_water. 
+
+The slow, UNSPOKEN and UNSEEN malady of leaded_water would have been aMAXaPERPLEXa for all minds involved in the symptoms.
+
+> However, such actual ENIGMA, forced on MINDZEYE - is not_impossible to DECIPHER. It requires aXTRaTACTa.
+
+#### aTreasuredaFewa
+
+Observe, the aREMEDYaMALADYa, of roman leaded_water requires a mindzeye off the grid, not conceptually_poisoned by the water, not collusively_biased, by self-benefit of leaded_water. 
+
+And this mind must be of extraordinary pugnacious_perceptiveness. An aXTRaPERZEPTa, like a bulldog mind_clench mindless on a bone. 
+
+Unflinching, mind_clench, by asolofocus - of deterrence of actual_toxin, soon to be matched, with an unbending_mind_clench bulldog bite upon a false_offender.
+
+Such TreasuredFew, willing to endure actual_social_abuzeUs. 
+
+Unbending_by_aFACTZa, while under diabolical scrutiny, of the mentally_biased (aSOCIOaBIAZMa), becomes unbending_by_aFLAWZa.
+
+WhoAmongUs, has such aClench_of_aFACTZa, enough to summon the courage to withstand,  a_pernicious_onslaught, of actual_wrongness, by a_falzly_empowered, a_pretend_authority, of the diabolic_majority?
+
+Who collude unjustly, to dispute, reject, and impune the messenger_of_aFACTZa. With aDissPaintz and AxeTortion, unapologetically smeared on the face of the wize. 
+
+Under actual_polluted_mentality of leaded_water, aSOCIOaFESTERZa_of_aFALZa spreads like aBlackaDeatha through aMINDZEYEa - prompted to dispoze of the troublesome speaker_of_truth_to_power.
+
+Driven_by_bias to erect aRobust_aDefenzaFalza. The actual_leaded_minds - engage Affect_to_Effect - a campaign to sequester and actually_aSuppreza_aFACTZa.
+
+> This is who, are aTreazuredFew, of all_human_mindzeye_of_all_time. 
+
+With such aCLENCHaFACTZa, under aDissaForza,to go_bulldog_to_bulldog, up against the actual_aFALZa of the social majority of leaded_water_minds.
+
+For those treasured_few, aPATHZaVIEWZa - from actual_polluted_metastate, into view, of clear aREMEDYaMALADYa subsequent - aWaitzUs. 
+
 As actual_dual_tranza, from: 
 unseen aQOMaBLOXa, into actual_conceptual_transcendence, 
-into aQOMaXTRa. For treasured_few, who decipher such pristine_txtz - the resultz are more than stunning. It is in short, aCognicElectricity.
+into aQOMaXTRa. 
+
+For treasured_few, who decipher such pristine_txtz - the resultz are more than stunning. It is in short, aCognicElectricity.
 
 ## aKNOTZaMECHANIZMa
 
