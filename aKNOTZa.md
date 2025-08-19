@@ -88,9 +88,9 @@ Last the MECHANISM articulated, would be aTOTALIZMaMECHANIZa.
 
 Careful observation revealz, 
 beneath UNSPOKEN and UNSEEN, concept_QOM (Quality_of_Mind) - aDisjunctness apparent - of a flow_state, of minds askew of rationality - by silent preference,
-of (aDIADZa) self-benefit.
+of (aDIODZa) self-benefit.
 
-- aPHENOMZaKNOTZaMINDa, underexplored concepts, to be articulated as aSOCIOaDIADZa.
+- aPHENOMZaKNOTZaMINDa, underexplored concepts, to be articulated as aSOCIOaDIODZa.
 
 If such a cognitive_metastate were measured, and shown to exist (in ACTUEALITY). It represents here, an apex_of_tranzforma (APEXaTRANZa), for all_human_mind_all-time. For the treasured_few, aPATHZaVIEWZa - from actual_polluted_metastate, into view, and clear remedyamalady subsequent. 
 As actual_dual_tranza, from: 
