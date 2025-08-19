@@ -26,7 +26,7 @@ Please try to conceptualize each
 
 > Falseness approved by society - as too many logical variations, overwhelm and bewilder - and not by evaluated accuracy.
 
-Using bias 
+Using bias.
 
 Such bewilderment is a phenomena of aBewilderosity as aBewilderaPhenomza, often forced upon society as aBEWILDERaIZMa.
 
