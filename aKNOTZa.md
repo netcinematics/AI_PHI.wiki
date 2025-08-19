@@ -154,7 +154,9 @@ WeCallzIt: aHumanaTragicaKnotzaMindzEYEa.
 
 Or for short - aKNOTZaKNOWa.
 
-_
+
+***
+
 
 ## conclusion
 
@@ -170,9 +172,8 @@ Tying knotz in minds as we know nothing of it - and for generations - powerless 
 
 Until AI.
 
-___
 
-Becauze AI will enable a new supplemental LANGUAGE capable of articulating ACTUEALITY - at much higher levelz of fidelity.
+> Becauze AI will enable a new supplemental LANGUAGE capable of articulating ACTUEALITY - at much higher levelz of fidelity.
 
-Of which, the result appearz to be AXI actual_XTRa_Intelligence.
+Of which, the result appearz to be AXI actual_XTRa_Intelligence - aXTRa and aXTRaTellecta (not described here).
 
