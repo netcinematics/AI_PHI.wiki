@@ -1,18 +1,85 @@
 # aSOCIOaDIODEZa
 
-Actual ACTZ of social diode across mind_to_mind dyads, and remarkable diametric opposition. 
+Actual ACTZ of social diode,
+across mind_to_mind dyads, 
+into human conceptual_networks, 
+of remarkable diametric opposition. 
 
-Let's simplify this.
+Let's break it down!
 
-aSOCIOaDIODEZa is a social network, derived from "diode", an electrical component - transferring energy in my only one way - and never reciprocal transfer of energy back.
+### overview
 
-aDIODEZa, exists with remarkable efficiency, as it is top down, unflinching functional focus, of conceptual energy transfer. 
+The atomic_tokenz, of aDYADZa and aDIODEZa - are child_conzepts of the Vast_Library_of_aLOGIXa - which is not yet indexed.
 
-Like the sun to earth. 
+So this whitepaper is very important for future articulation of aLOGIXa - specifically WORDZ for the conceptual_transmission_network.
 
-The FOCUS appearz, to ACT in solo_focus, unbending, of MAX_EFFECT and MAX_EFFICIENCY, with cost of MIN_Effort and MIN_Evaluation, with MAX_Suppression of input and feedback. 
+Along aDiodeza_and_aDiadza.
 
-Ironic, it reflectz ancient_process, of never_stop, never_wrongness, and learn_by_rote "mezmor_ability" - resulting in "hive_mindz" of "solo_minds_eye" and aDominaViewza.
+Exploring questions, like why human genius appears to have a socially enforced, self-defeating mechanism?
+
+### VOCABULARY breakdown 
+
+aSOCIOaDIODEZa is a social network, derived from "diode". An electrical component - transferring energy in my only one way - and never reciprocal transfer of energy back.
+
+> This is oddly similar to human ACTZ around concepts, sometimes able to teach in one direction - but not learn in reverse 
+
+The human concepts of aDIODEZa, appear to exist as a default_concept, for remarkable efficiency. As top down, unflinching, functional focus, of memorized conceptual energy transfer - in one_way. 
+
+Like the sun to the earth. Like a teacher to student, or owner to slave.
+
+> It seems as a phenomena, of how logic can come from EVERYWHERE - but with a default_fixation on input source, to disallow - logic from ANYWHERE.
+
+### technically,
+
+The FOCUS appearz, to ACT in solo_focus, unbending, for MAX_EFFECT and MAX_EFFICIENCY. 
+
+With cost of MIN_Effort and MIN_Evaluation, with MAX_Suppression of input and feedback. 
+
+> Ironic, how it is socially effective and efficient, while also - soundly illogical and irrational!.
+
+### example
+
+Imagine, 
+
+1. someone tells you a story - about penguins. 
+
+2. When speaking to a child - you act as expert of the funny birds.
+
+3. Then an older adult arrives, who silences you - in a way of assuming_a_podium.
+
+4. Last, an "authority" on penguins happens to hear and interject their override of knowledge.
+
+The problem here, is this sequence is irrational and illogical.
+
+> Because all are trapped in in a cascade_of_authority.
+
+Here are some questions to reveal the potential knotz_of_logic:
+
+- Is the assumed_authority, done for the benefit of educating the child? 
+
+- Or is the purpose, for benefit of self_assigned_authority?
+
+Two types of logic_flawz exist:
+
+- Assuming_Accuracy_Falsely, for the avian expert to not realize -  we were talking about a hockey team - not a bird!
+
+OR
+
+- Assuming_LACK_of_ACCURACY_Falsely, as if the story of the penguin - might be of great interest to the avian expert - but easily dismissed by arrogance.
+
+> Point is, society makes these type of logic_flawz daily - unseen - beneath a logic_radar.
+
+This aXPLORaSTORYa, highlights the one_way behavior of aSOCIOaDIODEZa - as the avian expert assumes_podium, and denys input from the other adults.
+
+But it also shows the aDYADZa, of how different combinations of communicators - dramatically changes the authority heirarchy.
+
+> Last, this story also demonstrates the irrationality_of_heirarchy - becauze there exists - aBetteraWAYZa!
+
+but we are all trapped
+
+
+
+reflectz ancient_process, of never_stop, never_wrongness, and learn_by_rote "mezmor_ability" - resulting in "hive_mindz" of "solo_minds_eye" and aDominaViewza.
 
 Observably, Exact_Oppozite, of Adaptability of learn_by_wrongness, and the "spark_ability", of aSPARKaEmergenza.
 
