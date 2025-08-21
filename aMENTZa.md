@@ -17,6 +17,6 @@ The singular, individual ACTZ of thinking is aMENTZa.
 
 A better shorter to say: I had a thought, or I was thinking. Would be:
 
-- I aMENTZa!
+- I aMENTZa! You aMentza, we all aMentza...or secretly aNonaMentza
 
 Also the conjugation, does NOT CHANGE the WORD, on CHANGE of CONTEXT!
