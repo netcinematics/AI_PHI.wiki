@@ -143,3 +143,5 @@ Specifically:
 Thank you for reading! Dear_Humanz.
 
 ~ : )
+
+All rights reserved 2025.
