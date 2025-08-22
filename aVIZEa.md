@@ -2,9 +2,11 @@
 
 Actual remarkable ACTZ of advisements.
 
-Built on the token "vice", aVIZEa is a child of aLOGIXa practice. Expanding current conceptuality to reflect on aENandaDISSa.
+Built on the token "advice", but also with a second_focus on "vice" of disinformation and disception.
 
-With aENaVIZEa and aDISSaVIZEa, the actual_forzea of ACTZ, which affect_to_effect, verbally and literally - aRootaCauzea, impactz of aENactueality and aDISSactueality.
+aVIZEa is a child of aLOGIXa practice. Expanding current conceptuality to reflect on aENandaDISSa.
+
+With aENaVIZEa and aDISSaVIZEa, the aForzea of ACTZ, which affect_to_effect, verbally and literally - aRootaCauzea, impactz of aENactueality and aDISSactueality.
 
 ### detailz
 
