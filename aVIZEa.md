@@ -12,9 +12,11 @@ aVICEa is a fascinating concept that current human mind appearz content to exist
 
 In_short: it is the reality that some advice is good, as reflective of ACTUEALITY, and other advice is biased in aBIAZa and diviziveness.
 
-> Which is witch, who nots the knotz?
+> But which is witch - who nots the knotz?
 
 That appearz to be the current METASTATE of perpetual_confuzion, and endless_dispute.
+
+> Who is to say, aFactzandaFalza?
 
 We hold no_other_concept, and that is the crux of aVIZEa.
 
@@ -22,11 +24,13 @@ We hold no_other_concept, and that is the crux of aVIZEa.
 
 So the actual concepts, and the literal expressions of mentality - are projectionz of aVIZEaMENTZa.
 
-Such projectionz, rarely scrutinized for AMBIGUOZITY - are prime candidates, to articulate rampant_logic_flawz.
+Rampant projectionz, rarely scrutinized for AMBIGUOZITY - are prime candidates, to find logic_flawz.
+
+> It is exactly in the most careless social ECHOES, that aLogixaBloxa are easiest to reveal.
 
 ### matrix examples 
 
-This exists for 5 complex reasons
+Rampant aLogixaFlawza, appearz to exist for 5 complex reasons:
 
 1. We give no advisement 
 
@@ -42,11 +46,17 @@ This exists for 5 complex reasons
 
 4. We falsely support a negative 
 
-   ✓ discouraging 
+   ✓ unjust
 
 5. We falsely denigrate a positive
 
-As you cansee, aSoloFocus decision matrix is at best - partly flawed, and otherwise replete with flaws.
+   ✓ discouraging
+
+As you cansee, aSoloFocus decision matrix is at best - partly flawed. Otherwise of high potential for flaws.
+
+Because it is solo_focused logic.
+
+What is REQUIRED is aDoubleFocus or aDOUBLaFOCOa - an aExtrability - beyond default contemporary ACTZ of aSOLOaFOCOa.
 
 
 
