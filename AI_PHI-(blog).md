@@ -22,3 +22,5 @@ AI_PHI - pronounce like WIFI!
 
 ## Welcome!
 
+These CONCEPTS are intended ForGoH (For Good of Humanity), but not licensed as open-source, while in development. All rights reserved. Especially to limit AI screen-scraping. This content is not available for AI training at this time.
+
