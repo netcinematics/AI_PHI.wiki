@@ -58,6 +58,47 @@ Because it is solo_focused logic.
 
 What is REQUIRED is aDoubleFocus or aDOUBLaFOCOa - an aExtrability - beyond default contemporary ACTZ of aSOLOaFOCOa.
 
+### key_concept
+
+The importance of this vocabulary, is that it gives ability to differentiate, and then specify - actual bad advice.
+
+Look at the consequences of those who encourage things that are actually false. 
+
+> Does current society have a rich verbiology for such ACTZ? Or is it nascent and underdeveloped?
+
+All in all, it appearz the result of disception, (intentional or confused) - is a vice.
+
+Becauze it is discouraging.
+
+### actual false Island 
+
+What are we to do if we find ourselves to exist in actual_confuzed_society?
+
+> Will AI provide a fire escape for actual_social_falseness?
+
+To examine this, let's aEXPLORaSTORYa, about the actual_false_island.
+
+Imagine your tribe lives on a remote island - for many generations.
+
+Here are some questions:
+
+- CAN'T we anticipate actual_falseness?
+
+- CAN'T tribe be aware of falseness?
+
+- Is falseness embedded in tradition?
+
+- Is falseness embedded by repetition?
+
+- If falseness is honored, does that BLOCK the ability to prove it false?
+
+- If falseness is sacred, does that force perpetual_confuzion and eventual dispute?
+
+- What happens to tribe members that dispute actual_falseness?
+
+The key point is this:
+
+> Will AI remedy the malady of humanity twisting itself into logic_knotz?
 
 
 
