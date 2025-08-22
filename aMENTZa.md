@@ -1,4 +1,4 @@
-# aMENTZaMINDa 
+# aMENTZALIZMa 
 
 Actual remarkable mentalizm of aMINDZEYEa.
 
