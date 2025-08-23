@@ -1,26 +1,76 @@
 # aVIZEaMENTZa 
 
-Actual remarkable ACTZ of advisements.
+Actual remarkable ACTZ of advisement, and also the vice of the opposite side.
 
-Built on the token "advice", but also with a second_focus on "vice" of disinformation and disception.
+Built on the token "advice", with a second_focus, awareness for "vice" of disinformation and disception.
 
-aVIZEa is a child of aLOGIXa practice. Expanding current conceptuality to reflect on aENandaDISSa.
+A child of aLOGIXa practice, aVIZEa expands conceptuality, to reflect on nature of aENandaDISSa.
 
-With aENaVIZEa and aDISSaVIZEa, the aForzea of ACTZ, which affect_to_effect, verbally and literally - aRootaCauzea, impactz of aENactueality and aDISSactueality.
+### overview
+
+See aENaVIZEa and aDISSaVIZEa, as good advice (based on clear_viewz), and bad advice (based on vice of distorted views).
+
+The UNSEEN aForzea of ACTZ, which affect_to_effect us. Both verbally and literally - as aRootaCauzea.
+
+The profound and result of aVIZEa is a profound impactz of aENactueality and aDISSactueality.
+
+____
 
 ### detailz
 
-aVICEa is a fascinating concept that current human mind appearz content to exist in AMBIGUOZITY.
+Look how aVICEa is a fascinating concept - that current human mind appearz content to exist in AMBIGUOZITY.
 
-In_short: it is the reality that some advice is good, as reflective of ACTUEALITY, and other advice is biased in aBIAZa and diviziveness.
+> How do we disspell AMBIGUOZITY?
+
+In_short, good advice is reflective of ACTUEALITY.  Other advice, disceptive or imaginary, biased in aBIAZa, or driven by focus of self-gain - are aRootCauze of diviziveness.
+
+That appearz to be the current METASTATE of perpetual_confuzion, and endless_dispute. 
+
+A slogan to mezmorize the twizted_ribbon_of_logic:
 
 > But which is witch - who nots the knotz?
 
-That appearz to be the current METASTATE of perpetual_confuzion, and endless_dispute.
+### spoiler alert
 
-> Who is to say, aFactzandaFalza?
+> Who is to see_clear between aFactzandaFalza?
 
-We hold no_other_concept, and that is the crux of aVIZEa.
+It is NOT the certificate which confirms an ability_to_see_concepts!
+
+> The answer is alwayz QOM! Quality_of_mind.
+
+Two major flaws exist around us as an actual_vice_of_advice:
+
+1. Certify a mind without QOM:
+
+    ✓ ensure flawz of bad advice, 
+
+    ✓ by a mind_of_mezmorization_not_evaluation.
+
+    ✓ aFlawzaVIZEa_ADVICE.
+
+2. Exclude a QOM individual:
+
+    ✓ Denies_actual_wizdom
+
+    ✓ empowers thoughtlessess
+
+    ✓ aFlawzaVIZEaCertifiesa
+
+> The problem with that system is that empowers the vice of thoughtlessness - to not only be successful, but also to block out QOM for pointing out valid OVERSIGHTS, misnomers, and aSocioa_Ambiguosity.
+
+### self-defeating 
+
+> It is easier to not think?
+
+So is that a vice?
+
+Heartless, senseless, thoughtlessness - should we add it with "sloth" and "greed" - in a list of vice_diviziveness?
+
+How can we not improve?
+
+Locked into tango. It appearz we hold no_other_concept - and that is the crux of aVIZEa.
+
+> The deficit appearz intractable because we do as we do - and we know no other wayz.
 
 ### aVIZEaMENTZa
 
