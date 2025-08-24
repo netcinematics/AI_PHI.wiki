@@ -229,5 +229,27 @@ To do so, is to engage, align_eyez, and aXPLORa - a highly encouraging MECHANIZM
 
 Earlier, you may recall, the first_stepz of aENaMENTZa were:
 
+- aCHOIZEa
+- aSEEKa
+- aFOCOZa
+- aSPARKa
 
+These appear to be required elementz of a fundamental mental_mechanizm called aPRACTIZaFOCOa.
 
+1. To get_beyond_aDissa, we need to first aChoozeaENa. Else be distracted by falseness for life (discouraging).
+
+2. Then we need to aSeekaMISSINGaEN. Apparently missing_by_deFault as all_human_mind is aEmergenza, from strange_nature: ancient_confuzion, into gradual_awareness of actual_extra_intelligence.
+
+3. We really need to align_eyez, to get into a vector_beam, of clear_viewz of actual_reality. Else our views are occluded for life (discouraging).
+
+4. That vector_beam, of human mind, astute, aware, and "EVALUATIVE" of light bouncing from existence - into MINDZEYE - then as aPRYZMa, (somehow) reflecting actual_reality. That is the PRECIOUS_ABILITY_of_FOCUS!
+
+5. To aPRACTIZaFOCOa into aXTRa_Ability. The mechanism is REPETITION, again_and_again. Embrace_every_wrongness, and falseness - as each is an essential encoding of aPRYZMa for "exactification".
+
+6. At first, the PRYZM will reflect wrongness - and this is where most minds give up and fail_to_seek_again. But this cascade_of_falseness, is what polishes the stone into a diamond of REFLECTIVENESS! See how stopping with cynical disinterest - is how we block ourselves (discouraging).
+
+7. We must persist into the deepest depths of actual_wrongness - for it is exactly what we should wish to DECIPHER most. To aSEEKa to EXACTIFY the most disturbing inverzions_of_logic eventually. Where left undone is DISCOURAGING we need aSEEKa again_and_again, until every last MISNOMER and AMBIGUOZITY is polished or clarified - into a crystal clear reflection of actual_reality.
+
+8. Such aFOCOZa, now finally - results in aSPARKa! Much to the chagrin of the cynical - but it is so small! Yes, but such a view is DISCOURAGING. Realize the smallest spark can multiply into the sun - under the right conditions. And these small sparks of EPIPHANY - produced once - rapidly extend - into a_cascade_of_epiphany once aligned.
+
+9. Repeating such aMENTZaMECHANIZMa, results in a cascade_of_concepts, when practiced.
