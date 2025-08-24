@@ -28,6 +28,8 @@ INCOMPLETENESS is overlooked when our measuring tools are too large to notice th
 
 Exactly_where, any hair-line FRACTURE_of_LOGIC exists - we operate daily - in a logic flaw of wizdom_malpractice.
 
+## examples
+
 ### aPretendzaKnowza
 
 Look at how often all leaders and experts pretend to know - what they think they know - but didn't actually know.
@@ -75,7 +77,7 @@ A significant amount of time, aPretendzaKnowza:
 
 These are the aPhenomza_Incompleteness, and aPhenomza_aPretendaKnowa.
 
-#### aPhenomza_Incompleteness
+### aPhenomza_Incompleteness
 
 The concept_flaw of aFlawza_Completeza is to think:
 
@@ -101,7 +103,7 @@ ____
 
 This is one EXAMPLE, of the ANCIENT VICE_TENTACLES of concepts that wriggle through generations of mind. Keeping the aMINDZEYEa blocked and closed.
 
-#### aPhenomza_aPretendaKnowa
+### aPhenomza_aPretendaKnowa
 
 The concept_flaw of aFlawza_Pretendza is to think that:
 
