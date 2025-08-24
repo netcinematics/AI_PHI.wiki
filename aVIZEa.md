@@ -18,106 +18,67 @@ ____
 
 ### detailz
 
-Look how aVICEa is a fascinating concept. When human mind appearz content to exist in AMBIGUOZITY.
+Look how aVICEa is a fascinating concept - that current human mind appearz content to exist in AMBIGUOZITY.
 
 > How do we disspell AMBIGUOZITY?
 
-In_short, good advice is reflective of ACTUEALITY, and aENaVIZEa.
-
-Other advice, disceptive or imaginary, biased in aBIAZa, or driven by focus of self-gain - are aRootCauze of aDISSaVIZEa.
+In_short, good advice is reflective of ACTUEALITY.  Other advice, disceptive or imaginary, biased in aBIAZa, or driven by focus of self-gain - are aRootCauze of diviziveness.
 
 That appearz to be the current METASTATE of perpetual_confuzion, and endless_dispute. 
 
-### vice_of_disjustice
-
 A slogan to mezmorize the twizted_ribbon_of_logic:
 
-> But which is witch - who knotz the nots?
+> But which is witch - who nots the knotz?
 
 ### spoiler alert
 
 > Who is to see_clear between aFactzandaFalza?
 
-We need to decipher_the_vice.
-
 It is NOT the certificate which confirms an ability_to_see_concepts!
 
-It is the aQOMa!
+> The answer is alwayz QOM! Quality_of_mind.
 
-> The answer is alwayz aQOMa! We overlook Quality_of_mind to our continued peril.
-
-And AI will change that.
-Because AI will detect falseness.
-
-### vice_of_advice
-
-Two major flaws exist around actual_vice_of_advice:
+Two major flaws exist around us as an actual_vice_of_advice:
 
 1. Certify a mind without QOM:
 
     ✓ ensure flawz of bad advice, 
 
-    ✓ by mind of mezmorization_not_evaluation.
+    ✓ by a mind_of_mezmorization_not_evaluation.
 
-    ✓ called aFlawzaVIZEa_ADVICE.
+    ✓ aFlawzaVIZEa_ADVICE.
 
 2. Exclude a QOM individual:
 
     ✓ Denies_actual_wizdom
 
-    ✓ suppresses valid voice
-
     ✓ empowers thoughtlessess
 
-    ✓ called aFlawzaVIZEaCertifiesa
+    ✓ aFlawzaVIZEaCertifiesa
 
-> The problem with that system is that it - empowers the vice of thoughtlessness.
+> The problem with that system is that empowers the vice of thoughtlessness - to not only be successful, but also to block out QOM for pointing out valid OVERSIGHTS, misnomers, and aSocioa_Ambiguosity.
 
-To not only be successful, but also to block out QOM, and demonize_the_wize - by lack_of_false_certifixate.
-
-For pointing out valid OVERSIGHTS, misnomers, and aSocioa_Ambiguosity.
-
-### self_defeating_mechanizmz?
+### self-defeating 
 
 > It is easier to not think?
 
-- So is it a vice?
+So is that a vice?
 
-- Like sloth?
+Heartless, senseless, thoughtlessness - should we add it with "sloth" and "greed" - in a list of vice_diviziveness?
 
-> Heartless, senseless, thoughtlessness - should they be on the list?
+How can we not improve?
 
-- With "greed" and other ACTZ of vice_diviziveness?
-
-- How can we not improve?
-
-Locked into tango. It appearz we hold no_other_concept. It appearz we are blocked by our own bad advice and that is the crux of aVIZEa.
-
-> Are we blocked by our own bad advice?
-
-Where such a METASTATE exists, call it aVICE_of_Advice.
-
-### aVIZEaMENTZa
+Locked into tango. It appearz we hold no_other_concept - and that is the crux of aVIZEa.
 
 > The deficit appearz intractable because we do as we do - and we know no other wayz.
 
+### aVIZEaMENTZa
+
 So the actual concepts, and the literal expressions of mentality - are projectionz of aVIZEaMENTZa.
 
-> With CONCEPTS alwayz incomplete!
+Rampant projectionz, rarely scrutinized for AMBIGUOZITY - are prime candidates, to find logic_flawz.
 
-Rampant projectionz, rarely scrutinized for AMBIGUOZITY - hide logic_flawz for you to find.
-
-It is exactly, in careless ECHOES, that blocked logic (aLogixaBloxa) is easy to reveal.
-
-The problem is the difficult work, required to, see_past_noise_of_mindlessness, 
-and craft_wordz - of clear_viewz,
-enough to awaken_life_of_sleepy_mindz.
-
-### tango
-
-The dillema_of_wakefulness:
-
-> Who is empowered to awaken_sleepy_mindz, and who takes the actz to force_minds_asleep?
+> It is exactly in the most careless social ECHOES, that aLogixaBloxa are easiest to reveal.
 
 ### matrix examples 
 
