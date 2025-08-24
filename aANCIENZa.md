@@ -30,7 +30,7 @@ Exactly_where, any hair-line FRACTURE_of_LOGIC exists - we operate daily - in a 
 
 ## examples
 
-### aPretendzaKnowza
+### 1. aPretendzaKnowza
 
 Look at how often all leaders and experts pretend to know - what they think they know - but didn't actually know.
 
@@ -77,7 +77,7 @@ A significant amount of time, aPretendzaKnowza:
 
 These are the aPhenomza_Incompleteness, and aPhenomza_aPretendaKnowa.
 
-### aPhenomza_Incompleteness
+### 2. aPhenomza_Incompleteness
 
 The concept_flaw of aFlawza_Completeza is to think:
 
@@ -103,7 +103,9 @@ ____
 
 This is one EXAMPLE, of the ANCIENT VICE_TENTACLES of concepts that wriggle through generations of mind. Keeping the aMINDZEYEa blocked and closed.
 
-### aPhenomza_aPretendaKnowa
+____
+
+### 3. aPhenomza_aPretendaKnowa
 
 The concept_flaw of aFlawza_Pretendza is to think that:
 
@@ -129,7 +131,9 @@ Meaning, an expert without aQOMa (Quality_of_Mind) is rewarded by a juvenile_soc
 
 While rare, and treasured_few minds with aQOMa - are rejected, falsely_disputed, slandered - and expelled from juvenile_society unjustly.
 
-### aTWIZTaLOGIXa
+____
+
+### 4. aTWIZTaLOGIXa
 
 Such a METASTATE of aTWIZTaLOGIXa - is ExactlyBackwards.
 
@@ -141,3 +145,4 @@ The knotz_of_logic become too complex to untangle, with corrupt actors, disrupti
 
 > At some limit, CONFUZION becomes perpetual. And we must ESCAPE the charade to see_clear. To an unpolluted_metastate - if we are ever to think clearly again.
 
+### 5. aFlawzaSTATICa 
