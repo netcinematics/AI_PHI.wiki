@@ -2,7 +2,7 @@ aANCIENZa
 
 Actual ACTZ of history.
 
-Specifically the tendril of concepts that squirms through time.
+Specifically the tendril of concepts that squirm through time.
 
 The gradual morphology of METASTATE in all_human_comprehension - that exists unseen, UNSPOKEN and external to awareness.
 
