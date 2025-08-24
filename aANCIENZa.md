@@ -133,9 +133,9 @@ While rare, and treasured_few minds with aQOMa - are rejected, falsely_disputed,
 
 ____
 
-### 4. aTWIZTaLOGIXa
+### 4. aPhenomza_TWIZTaLOGIXa
 
-Such a METASTATE of aTWIZTaLOGIXa - is ExactlyBackwards.
+Such logic_flawz of aTWIZTaLOGIXa - is Exactly_Backwardz.
 
 It uses OBLIVIOZITY to twist perception until it is no longer possible to DECIPHER.
 
@@ -145,4 +145,66 @@ The knotz_of_logic become too complex to untangle, with corrupt actors, disrupti
 
 > At some limit, CONFUZION becomes perpetual. And we must ESCAPE the charade to see_clear. To an unpolluted_metastate - if we are ever to think clearly again.
 
-### 5. aFlawzaSTATICa 
+### 5. aPhenomza_StaticaLogixa
+
+The logic_flawz of aFlawzaSTATICa, are the ACTZ to:
+
+- ECHO actual_falseness by authority
+
+- glorify actual_false_authority
+
+- demonized aQOMa
+
+- be unable to evaluate
+
+- be unable to learn from mistakes 
+
+- be unable to REMEDY_MALADY.
+
+In this way_of_views, such nefarious_illuzion, leads us to "believe" that:
+
+> All_ancient_views are correct in totality, and that - All_ancient_views are wize, and any deviation is an attack on our ancestry and culture.
+
+Such way_of_views, is a TRAGEDY of wizdom_malpractice.
+
+Becauze, aQOMaDillema:
+1. aLackaQOMa is perpetuated, and
+2. aMISSINGaQOMa is aDissaVEILED (concealed). 
+3. While actual_quality_of_mind is under subterfuge.
+
+Meaning, we SELF-INFLICT static_mental_ability. Knowing very little of dynamic_mental_ability. Unaware of the ACTZ and CHOIZES - not taken - that result in aQOMa.
+
+____
+
+We literally distroy ourselves, literally, physically, figuratively, socially and globally.
+
+## Ancient_Emergenza
+
+From the long tail of all_human_confuzion, a treasured_few emerge to:
+
+1. See_Clearly
+
+2. Craft_Wordz to aReflecteality
+
+3. Find wayz, to break through static.
+
+> We need to innovate new_wayz, to aBreakaSpella_aDissaStatica.
+
+When such events occur, is is a break of fever_mind. 
+
+A true TRAGEDY of humanity - to simply arrive at clearer_viewz.
+
+For generations, all_human_minds agree, to horrific concepts, of aTwiztedeality - such as slavery.
+
+Look how clear_thinking, is poisoned by aBIAZa, and corrupted by selfish ACTZ.
+
+Peers are empowered to join the cult. While those who don't are aXeTorted.
+Security leaders oblivious to stop it.
+And the wize are first to flee.
+
+Only then can we break_free, long enough to breathe unpolluted logic. And our cynical cold-shoulders, can turn to one another again. 
+
+With TRUST, enough to build_together, and break such fever_mind, stuck in a loop of self-distruction.
+
+> We cannot be who we are destined to be - by the minds in the middle - who insist_by_falseness, flawed_logic, of why we cannot be free. 
+
