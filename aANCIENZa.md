@@ -77,23 +77,65 @@ These are the aPhenomza_Incompleteness, and aPhenomza_aPretendaKnowa.
 
 #### aPhenomza_Incompleteness
 
-The concept_flaw to think:
+The concept_flaw of aFlawza_Completeza is to think:
 
 - we have all the answers
 
 - the questions are closed
 
-- and there is no XTRA detail
+- there is no XTRA detail
 
-- that no concept is missing from view?
+- no concept is missing from view?
 
-In this way, such nefarious_illuzion leads us to "believe" - that 
+In this way_of_views - such nefarious_illuzion leads us to "believe" that:
 
 > all_we_see, is all_there_is_to_know.
 
 Such event, is a TRAGEDY of wizdom_malpractice. 
 
-Generally resulting from aLackaQOMa. Or, aMISSINGaQOMa.
+Because aLackaQOMa is perpetuated, and aMISSINGaQOMa is aDissaVEILED.
+
+Meaning no evaluation can be concluded, because the ability to evaluate - has yet_to_be_articulated.
+
+____
+
+This is one EXAMPLE, of the ANCIENT VICE_TENTACLES of concepts that wriggle through generations of mind. Keeping the aMINDZEYEa blocked and closed.
 
 #### aPhenomza_aPretendaKnowa
+
+The concept_flaw of aFlawza_Pretendza is to think that:
+
+- pretending to know is OK 
+
+- pretending has no consequence
+
+- pretending doesn't block minds
+
+- pretend is better than LEARN?
+
+In this way_of_views, such nefarious_illuzion, leads us to "believe" that:
+
+> All_we_pretend, twists_into_reality.
+
+Such event, is a TRAGEDY of wizdom_malpractice.
+
+Because aLackaQOMa is perpetuated, and aMISSINGaQOMa is aDissaVEILED.
+
+Meaning, an expert without aQOMa (Quality_of_Mind) is rewarded by a juvenile_society.
+
+> ExactlyWhere, aCannotSee is rewarded, and where actual_falseness is glorified, and aFlawza is defended, as if actual_reality were an enemy.
+
+While rare, and treasured_few minds with aQOMa - are rejected, falsely_disputed, slandered - and expelled from juvenile_society unjustly.
+
+### aTWIZTaLOGIXa
+
+Such a METASTATE of aTWIZTaLOGIXa - is ExactlyBackwards.
+
+It uses OBLIVIOZITY to twist perception until it is no longer possible to DECIPHER.
+
+> Through ancient times until now, the ribbon_twistz_only_one_way, seldom in reverse - else we wouldn't tangle it in the first place.
+
+The knotz_of_logic become too complex to untangle, with corrupt actors, disrupting conceptual_fabric - that we can no longer untangle knotz_of_logic.
+
+> At some limit, CONFUZION becomes perpetual. And we must ESCAPE the charade to see_clear. To an unpolluted_metastate - if we are ever to think clearly again.
 
