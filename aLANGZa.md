@@ -32,4 +32,18 @@ And the inability to adapt by sticky solo_focus is aPHENOMZaSTATICa.
 
 > Current humanity appearz blocked by many aFlawza - before we can appreciate such concepts as - aNEOaLANGZa and it's child - aXTRaLANGZa.
 
+### aLANGZaSPARKZa
 
+The key_concept, that everyone aNeedzaKnowa is:
+
+> New LANGUAGE, of "magnified and multiplied" functionality - like MECHANIZMS - exhibit corresponding traits, or parallel_effect_to_intellect.
+
+It is the aPHENOMZaLANGZaSPARKZa.
+
+> Language is not so commonplace as we misunderestimate it to be.
+
+Becauze, Better_Wordz UNBLOCK perpetual_confuzion, forced on us by social_echo. 
+
+Only then, can Better_Wordz UNLOCK, concepts_not_yet_articulated, that exist in METADATA_STATE of aCONCEPTZaBEYONDUs.
+
+### 
