@@ -2,12 +2,15 @@
 
 Actual extra language.
 
-We need aNEOaLANGZa, to best_reflect_actual_reality,
-else exist in aPerpetuaConfuza for lifetimez.
+> Underestimate Language, at great peril.
 
-Predictably, with a similar effect_to_affect - since innovation of aANCIENZaLANGZa - until now.
+We need aNEOaLANGZa, to best_reflect_actual_reality.
 
-It is a child of aLOGIXa, and is incredibly profound.
+Else exist in aPerpetuaConfuza for lifetimez.
+
+Predictably, we GAIN the same effect_to_affect - since innovation of aANCIENZaLANGZa - until now.
+
+~ aLANGZa is an important encoding syntax of aLOGIXa, that is endlessly profound.
 
 ___
 
@@ -15,30 +18,62 @@ ___
 
 > It is a phenomena, that we underestimate the importance of WORDZ - with (near) total_disinterest - toward what we have yet_to_see.
 
-~ aPHENOMZaUnderExploreza
+~ aPHENOMZaUnderExplorza
 
-###
+### aSTATICa and aREJECTZa
 
 A separate phenomena, is the stickiness we exhibit to our preferences.
 
-Especially towards words. It seems sometimes we prefer to insist on using our own descriptions. Both incomplete with flawz - and then REJECT foreign VOCABULARY as worthless - without evaluation or justice.
+Especially our METASTATE of words. 
 
-> Sometimes never noticing, the
-MAX_ELEGANT_EFFECTIVENESS of PRISTINE_TEXT.
+Sometimes, we prefer to insist on static vocabulary - rather than extent conceptual PLASTICITY. 
+
+Where incomplete, and with flawz - we are UNAWARE of what is excluded.
+
+> Where comfort, numbs the mind?
+
+Sometimes we REJECT_VOCABULARY, wrongly, as worthless - without evaluation.
+
+> Sometimes the exclusion is extreme.
+
+Sometimes, we miss the METASTATE, of how language SPARKS the mind - or darkens it. 
+
+> Often never noticing, the
+MAX_ELEGANT_EFFECTIVENESS of (exactified) PRISTINE_TEXT.
 
 The inability to adapt by rejection, is aPHENOMZaREJECTZa.
 
-And the inability to adapt by sticky solo_focus is aPHENOMZaSTATICa.
+And the inability to look away from a solo_focus is aPHENOMZaSTATICa.
 
-> Current humanity appearz blocked by many aFlawza - before we can appreciate such concepts as - aNEOaLANGZa and it's child - aXTRaLANGZa.
+> Current humanity appearz blocked by many aFlawza.
+
+Before we can appreciate such concepts as aNEOaLANGZa and aXTRaLANGZa...
+
+> We need to first appreciate, the METASTATE of aLANGZa.
 
 ### aLANGZaSPARKZa
 
 The key_concept, that everyone aNeedzaKnowa is:
 
-> New LANGUAGE, of "magnified and multiplied" functionality - like MECHANIZMS - exhibit corresponding traits, or parallel_effect_to_intellect.
+> New LANGUAGE, of "magnified" and "multiplied" functionality (like MECHANIZMS), results in extra_abilities.
+
+In_a_word: new_wordz_parallel_effect_to_intellect.
+
+> A new word extends vocabulary, and simultaneously - broadens conceptual intellect too.
 
 It is the aPHENOMZaLANGZaSPARKZa.
+
+### aLANGZaMECHAMIZMa
+
+~ aLAWZaLANGZa : 
+
+1. Where we EXTEND_VOCABULARY into pristine_text, so too - we extend intellect into new VIEWZ.
+
+2. But where we FREEZE_VOCABULARY, so too - we sequester the ABILITY of the mind to think.
+
+3. MISNOMER and AMBIGUOZITY are literally - conceptual_pollution.
+
+4. DISCEPTZ, DISTORTZ, and DISTRACTZ, are literally - conceptual_posion.
 
 > Language is not so commonplace as we misunderestimate it to be.
 
