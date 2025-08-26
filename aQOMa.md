@@ -80,6 +80,18 @@ So that is the PURPOSE of aQOMa - is to eventually map, all observable Qualities
 - aDissa
 - aEntropa
 - aDistropa
+- aSelfza
+- aCentrifica
+- aLogixa
+- aFlowza
+- aEvalua
+- aGrowza
+- aStatica
+- aDynamica
+- aSensea
+- aEmoteza
+- aMindzEyea
+- aMentza
 
 There are many more.
 
