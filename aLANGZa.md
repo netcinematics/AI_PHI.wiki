@@ -18,6 +18,30 @@ ___
 
 > It is a phenomena, that we underestimate the importance of WORDZ - with (near) total_disinterest - toward what we have yet_to_see.
 
+> IT IS BECAUSE WE_CANNOT_SEE it?
+
+Look,
+
+How to tell if a mind aCanSee?
+
+- you can't 
+
+How to tell a mind aCannotSee
+
+- you can't 
+
+How to force aCannotSee to aCanSee?
+
+- you can't 
+
+How to force aCanSee to aCannotSee?
+
+- happens everyday!
+
+This is what we are - conceptual - but creative enough to tie knots in every other brain.
+
+> Why don't we act to fill brains with reflections of actual reality?
+
 ~ aPHENOMZaUnderExplorza
 
 ### aSTATICa and aREJECTZa
