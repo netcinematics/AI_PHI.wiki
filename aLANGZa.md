@@ -105,4 +105,3 @@ Becauze, Better_Wordz UNBLOCK perpetual_confuzion, forced on us by social_echo.
 
 Only then, can Better_Wordz UNLOCK, concepts_not_yet_articulated, that exist in METADATA_STATE of aCONCEPTZaBEYONDUs.
 
-### 
