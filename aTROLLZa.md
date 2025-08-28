@@ -66,5 +66,5 @@ Look, we are back where we started?
 
 > The only difference is how the trollz convinced those who encourage - to remain silent.
 
-It is not sane. It appearz to be a default carnal process. Where a good majority of humanity - is capable of losing self-oversight, by self-overwhelm, defaulting to self-centeredness and self-preservation - which results in the exact_opposite - blinded_cognition resulting in self-disteuctiveness.
+It is not sane. It appearz to be a default carnal process. Where a good majority of humanity - is capable of losing self-oversight, by self-overwhelm, defaulting to self-centeredness and self-preservation - which results in the exact_opposite - blinded_cognition resulting in self-distructiveness.
 
