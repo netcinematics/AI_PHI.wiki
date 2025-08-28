@@ -1,6 +1,10 @@
 # aTROLLZaMENTZa
 
-Actual ACTZ of aBIAZa of unjust discouraging logic so as to suppress or sequester ACTZ of SYNTHESIS or mental DYNAMIZM.
+Actual ACTZ of aBIAZa.
+
+This should not be aTABOOZa.
+
+We need it to study actual unjust discouraging logic so as to suppress or sequester ACTZ of SYNTHESIS or mental DYNAMIZM.
 
 > ACTZ to subconsciously suppress - aMENTaDYNAMIZMa.
 
