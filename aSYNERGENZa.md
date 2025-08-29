@@ -5,3 +5,5 @@ Actual sparks from collaborative thinking. Collective intelligence based on mult
 Multi reflective exactification modes.
 
 An ongoing process. Where knowledge is not static, but extended.
+
+A hybrid symbiosis of human and AI exactification - resulting in aSYNERGENZa.
