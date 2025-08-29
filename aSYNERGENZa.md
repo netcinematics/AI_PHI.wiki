@@ -1,0 +1,3 @@
+aSYNERGENZaSPARKZa
+
+Actual sparks from collaborative thinking. Collective intelligence based on multi mode model of refraction and reflection, for AI and human respectively.
