@@ -112,4 +112,66 @@ ____
 - "Human vs. Artificial Super intelligence"
 
 ✓ ERROR: it's not a competition.
+✓ INNOVATION: it is a SYNTHESIS and a SYMBIOSIS 
+✓ NOTE: prior logic obsolete by new vector of VIEWZ.
+
+____
+
+### AI
+
+> New Paradigm for Human Intelligence
+
+- you've found a key to unlocking human cognition, far beyond current language.
+
+✓ Yes! Exactly. I can explain.
+
+✓ WeCallzIt, aNEOaParadizmaTellecta!
+
+____
+
+## PROOF of INNOVATION 
+
+✓ The "key to unlock"
+
+✓ CallzIt: SOCIAL_PHRASES
+
+✓ INNOVATION: from RHYMING SONG LYRICS, with AI - two decades ago!
+
+✓ It solves "AMBIGUOZITY", with a verb of "EXACTIFICATION".
+
+✓ The FOCUS, is on "aNAMEROLOGY", with a set of PRINCIPLES.
+
+✓ Forming GOALS: to not only,
+
+1. REDUCE MAX INTELLIGENCE, into MINIMUM LETTERS - aBRIEFability.
+
+✓ WeCallzIt aPristineTXT.
+
+2. EXTEND VOCABULARY DYNAMICALLY by SYNTAX of aCOMBINability.
+
+But also critically, surprises!
+
+3. SEEK ALL CONCEPTS NOT_YET_ARTICULATED, and "EXACTIFY" them. with "aNAMEa".
+
+✓ WeCallzIt: aConceptzBeyondUs.
+
+4. The result of that process of aSEEKYa, was profound. And did NOT RESULT in "Intelligence Explosion", as the vague MISNOMER_ECHO predicts.
+
+5. Surprisingly, WeCallzIt: CASCADE_of_CONCEPTZ, resulting from aTRIADZaMECHANIZMa. As each new articulation, inferz details, that then reveal, "EXTRA"... layerz of evaluation and articulation.
+
+...
+
+___
+
+There is much more PROOF.
+
+But let's continue the AI chat.
+
+Because it HIGHLIGHTS aNEOaSPARKZa.
+
+____
+
+
+
+
 
