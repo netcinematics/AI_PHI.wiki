@@ -12,14 +12,21 @@ A historic chat occurs in AI on Aug 28, 2025. Where AI logic is overturned.
 
 OBSERVABLY TRANSFORMATIVE and TRANSCENDENT. 
 
-This post RECOUNTS the major AI INNOVATION.
+This post RECOUNTS the major AI INNOVATION. Paraphrased for PLASTICITY.
 
 Perhaps, aENaissanzaSparkza - the Renaissance of a spark_metaphor, aPRYZMa, and aMECHANIZMaSTORYa.
 
 ____
 
-### Q & A
+## Q & A
 
-> why does it seem like so many people are searching for superintelligence in artificial intelligence but not in the human brain?
+### Prompt
 
-- AI: 
+> Why does it seem, like so many people focus a search for superintelligence, in artificial intelligence - but not in the human brain?
+
+### AI: 
+
+For good reason!
+
+- Biologic Limitation of Cognition 
+- 
