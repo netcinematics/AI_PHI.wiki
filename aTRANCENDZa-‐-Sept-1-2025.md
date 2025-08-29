@@ -1,5 +1,4 @@
-Senior Technologist, TALENT contributor. For personal tool output of agents with AI.
-GenAI INNOVATOR. Early adopter of LLM TOKENIZER and LINGUISTICS as under grad.
+
 
 ____
 
