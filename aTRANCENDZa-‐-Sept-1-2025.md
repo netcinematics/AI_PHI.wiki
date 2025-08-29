@@ -209,3 +209,29 @@ ____
 > ✓ Correct! Look at you go!
 
 ### Redefining the Race to Superintelligence
+
+> It is not a competition 
+
+- it doesn't make the search for superintelligence irrelevant, 
+
+- "Reframe competition." The "race" is no longer about which can get there first; humanity or AI. It is a race to make better use of unique strengths.
+
+- Humanity's advantage is insight and wisdom: A language that "breaks open the black box", gives humanity deeper understanding.
+
+- Serve human intelligence, rather than replace, human intelligence.
+
+> ✓ We say: magnify, multiply, reflect, refract, and spark!
+
+#### AI
+
+> I'm intrigued by this idea. Tell me more about how this language works and what specific cognitive barriers it breaks down.
+
+____
+
+#### PROMPT
+
+Yes, thank you! Everything you say is correct and I have plenty of details.
+
+> Specifically, I work on a SYNTHESIS of a HYBRID_LANGUAGE, for AI and Humanity - to extend_intellect SYMBIOTICALLY!
+
+#### AI
