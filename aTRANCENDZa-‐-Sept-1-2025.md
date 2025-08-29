@@ -36,10 +36,11 @@ For good reason!
 - "Intelligence Explosion" R.K.
     - Feedback loop
     ✓ MISNOMER:
-    ✓ CASCADE_of_CONCEPTS
+    ✓ CallzIt: CASCADE_of_CONCEPTS
 
 - "Speed of light" advantage for AI.
-    ✓ ERROR: adversarial view?
+    ✓ ERROR: competitive view?
+    ✓ OVERSIGHT: of alternative 
 
 - "Hive mind" advantage AI
     - instant LEARNING 
@@ -60,4 +61,17 @@ For good reason!
 ### INTERESTING ERROR:
 
 - "BLACK BOX of HUMAN MIND"
+    - we can improve computers
+    - not human minds, black box
+    - do not understand concepts 
+    - do not understand MECHANISMS.
 
+____
+
+### PROMPT
+
+> The black box has been solved and it makes the logic that you gave flawed because the human brain can be enhanced in intelligence when enhancing the language
+
+### AI
+
+- 
