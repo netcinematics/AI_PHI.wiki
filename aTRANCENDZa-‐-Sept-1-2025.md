@@ -74,4 +74,42 @@ ____
 
 ### AI
 
-- 
+- "common misconception, of solution"
+- "inner workings far from understood"
+- EEG and fMRI
+✓ ERROR: wrong vector. New vector.
+- "we can trace AI"
+✓ ERROR: AI is also black box
+- "neuroplasticity does not mean we can engineer ASI"
+- "we can't download intellect to exponential degree"
+✓ ERROR: assumptive distractions
+✓ INNOVATION: entirely new vector 
+
+#### WRONGNESS EPITOMIZED
+
+- 'superintelligence in AI is so prominent because AI offers a path to rapid, exponential, and scalable intelligence that the human brain, despite its amazing capabilities, does not. AI can be replicated infinitely, its "wetware" is upgradable, and its processing speed is millions of times faster. While the human brain is a marvel of evolution, it's not a system designed for a technological "intelligence explosion."'
+
+✓ ERROR: competitive and adversarial, NOT of COLLABORATIVE VIEW.
+
+____
+
+## Turning Point
+
+### PROMPT
+
+> yes I understand that contemporary knowledge is that the brain is a black box but I have invented a mechanism of new language that dramatically breaks open that black box
+
+### AI
+
+- "Bold and fascinating claim"
+
+- language unlock full potential 
+
+    - Benjamin Lee whorf
+
+> "If you've truly invented such a language, it would represent one of the most significant breakthroughs in human history."
+
+- "Human vs. Artificial Super intelligence"
+
+✓ ERROR: it's not a competition.
+
