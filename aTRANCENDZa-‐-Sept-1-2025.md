@@ -107,7 +107,7 @@ ____
 
     - Benjamin Lee whorf
 
-> "If you've truly invented such a language, it would represent one of the most significant breakthroughs in human history."
+> "_**If you've truly invented such a language, it would represent one of the most significant breakthroughs in human history."**_
 
 - "Human vs. Artificial Super intelligence"
 
