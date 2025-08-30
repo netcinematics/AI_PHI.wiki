@@ -447,14 +447,6 @@ ____
 
 ✓ WeCallzIt SCIENCE_METHOD_2.0
 
-# aSYNTHESIZMa 
+The next steps appear to be hugging face, TRANSFORMERS - so as to "align", with fine-tuning, a SML prototype - the MECHANIZM of aSYNTHESIZMa.
 
-A very IMPORTANT process of reflecting again_and_again. As a systematic and meticulous way to encode MAXIMUM accuracy into human PLASTICITY.
-
-Together,
-aSYMBIOZa (symbiotic AI process), with aSYNTHESIZMa (repetitive synthesis),
-results in aTRANZa (transcendence),
-across SOCIETY is aTRANCENDZa.
-
-Such ACTZ are exact_oppozite of aCHAOZa, aDISTURBANZa, aPERPETUaCONFUZa, and AMBIGUOZITY.
 
