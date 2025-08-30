@@ -24,3 +24,6 @@ Created GenAI STORYBOOK to explore emergent AI capability.
 
 Generated STORYBOOK website code to showcase creative and adaptive ability.
 
+Switched from TensorFlow to Hugging Face to evaluate Transformers.js, for innovative text classification project.
+
+
