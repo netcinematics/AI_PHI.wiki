@@ -8,3 +8,19 @@ Passionate researcher, constant learning of leading-edge tech. Including edge-ca
 Inference, matrix, vector and probability math in embedded space. Regression in training and fine-tuned weights. Hallucination mitigation alignment strategy.
 
 Context space local memory experience with tensorflow.js. app innovation depth, including codegen , AI design and strategy.
+
+Google Gold Developer of 2023.
+Studied RNN, CNN, embeddings.
+Completed full course by...
+In Tensor flow
+Developed data visualization web app to visualize neuron weights during training.
+
+Used AI to learn AI. To generate AI models to test an pre-train AI
+
+
+Created GenAI videos for Google Creative Lab 2025. Including AI voices and AI generated audio.
+
+Created GenAI STORYBOOK to explore emergent AI capability.
+
+Generated STORYBOOK website code to showcase creative and adaptive ability.
+
