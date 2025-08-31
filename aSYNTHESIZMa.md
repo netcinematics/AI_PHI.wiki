@@ -14,6 +14,25 @@ WeCallzIt,
 
 All in all, appearz to be Science_Method_2.0.
 
+### simple example 
+
+1. NAMECRAFT aCONCEPTZaBEYONDUs 
+    ✓ See an unarticulated concept.
+    ✓ Unexplored, ambiguous, or misnomer.
+    ✓ Follow PRINCIPLES of namecraft
+2. Add aWORDZa to documentation
+    ✓ labeled data
+    ✓ attribution 
+    ✓ wiki
+3. Ask AI about the data
+4. Pre-train a local AI with data
+5. Make a YouTube video
+    ✓ showing process
+    ✓ describing results 
+    ✓ feedback from community
+
+> The aSYNTHESIZMa, then emerges into aREASONANZa.
+
 ## OVERVIEW 
 
 Such ACTZ are exact_oppozite of aCHAOZa, aDISTURBANZa, aPERPETUaCONFUZa, and AMBIGUOZITY.
