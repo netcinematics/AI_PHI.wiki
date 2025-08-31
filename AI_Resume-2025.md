@@ -29,3 +29,7 @@ Switched from TensorFlow to Hugging Face to evaluate Transformers.js, for innova
 Cosine similarly math. Embedding vector trigger function math. Probability math 
 
 Evaluation of Gemini API.
+
+## aSYNTHESIZMa process & mechanism 
+
+> Using AI to build AI...
