@@ -30,6 +30,7 @@ Generated STORYBOOK website code to showcase creative and adaptive ability.
 Switched from TensorFlow to Hugging Face to evaluate Transformers.js, for innovative text classification project.
 
 Cosine similarly math. Embedding vector trigger function math. Probability math 
+Softmax. Lora onnx BNE
 
 Evaluation of Gemini API.
 
