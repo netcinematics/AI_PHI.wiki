@@ -39,3 +39,5 @@ Evaluation of Gemini API.
 2D Visualization of TensorFlow training.
 
 3D Visualization of TensorFlow training
+
+Google Colab (Python)
