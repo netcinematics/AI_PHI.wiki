@@ -17,7 +17,6 @@ Developed data visualization web app to visualize neuron weights during training
 
 Used AI to learn AI. To generate AI models to test an pre-train AI
 
-
 Created GenAI videos for Google Creative Lab 2025. Including AI voices and AI generated audio.
 
 Created GenAI STORYBOOK to explore emergent AI capability.
@@ -30,6 +29,8 @@ Cosine similarly math. Embedding vector trigger function math. Probability math
 
 Evaluation of Gemini API.
 
-## aSYNTHESIZMa process & mechanism 
-
 > Using AI to build AI...
+
+2D Visualization of TensorFlow training.
+
+3D Visualization of TensorFlow training
