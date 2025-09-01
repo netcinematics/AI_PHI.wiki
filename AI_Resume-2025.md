@@ -5,7 +5,9 @@ GenAI INNOVATOR. Early adopter of LLM TOKENIZER and LINGUISTICS at under grad UN
 
 Passionate researcher, constant learning of leading-edge tech. Including edge-case testing, fine-tuning and adaptive workflows, with out of the box collaboration.
 
-Neural Network Back Propagation. Reasoning and Attention mechanism. Machine Learning ML. Custom TOKENIZERS with custom TOKENS.
+Neural Network Back Propagation. Reasoning and Attention mechanism. Machine Learning ML. Custom TOKENIZERS with custom TOKENS. NLP Natural Language Processing - early adopter.
+
+Long time NLP project since University.
 
 Inference, matrix, vector and probability math in embedded space. Regression in training and fine-tuned weights. Hallucination mitigation alignment strategy.
 
