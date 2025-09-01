@@ -5,6 +5,8 @@ GenAI INNOVATOR. Early adopter of LLM TOKENIZER and LINGUISTICS at under grad UN
 
 Passionate researcher, constant learning of leading-edge tech. Including edge-case testing, fine-tuning and adaptive workflows, with out of the box collaboration.
 
+Neural Network Back Propagation. Reasoning and Attention mechanism.
+
 Inference, matrix, vector and probability math in embedded space. Regression in training and fine-tuned weights. Hallucination mitigation alignment strategy.
 
 Context space local memory experience with tensorflow.js. app innovation depth, including codegen , AI design and strategy.
