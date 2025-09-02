@@ -1,4 +1,6 @@
-# actual distructive octopus 
+# actual distructive ACTZ on us
+
+Uses aEXPLORaSTORYa of
 
 aDistructopuss: a mythological creature that inhabits all_human_mind - exactly when we lose our innocence - and begin DISCOURAGING ACTS. The DISS, originates from the coldest darkest depth of deep space. As an ancient black squid-like creature - reaching out for energy and warmth. 
 
