@@ -1,10 +1,14 @@
-# actual remarkable phenomenon.
+# aPHENOMZa
+
+actual remarkable phenomenon.
 
 Functional combinable ATOMIC_TOKEN.
 
-So as to elegantly group many oddity into WORDZ.
+So as to elegantly group any oddity into WORDZ.
 
-Enabling cascade_of_concepts, thereafter.
+Enabling cascade_of_concepts, thereafter. By articulation and evaluation.
+
+Use wordz to unlock MECHANIZM of "articulability" and "evalzability".
 ____
 ### aENandaDISSa
 
