@@ -5,9 +5,7 @@ GenAI INNOVATOR. Early adopter of LLM TOKENIZER and LINGUISTICS at under grad UN
 
 Passionate researcher, constant learning of leading-edge tech. Including edge-case testing, fine-tuning and adaptive workflows, with out of the box collaboration.
 
-Neural Network Back Propagation. Reasoning and Attention mechanism. Machine Learning ML. Custom TOKENIZERS with custom TOKENS. NLP Natural Language Processing - early adopter.
-
-Long time NLP project since University.
+Neural Network Back Propagation. Reasoning and Attention mechanism.
 
 Inference, matrix, vector and probability math in embedded space. Regression in training and fine-tuned weights. Hallucination mitigation alignment strategy.
 
@@ -30,7 +28,6 @@ Generated STORYBOOK website code to showcase creative and adaptive ability.
 Switched from TensorFlow to Hugging Face to evaluate Transformers.js, for innovative text classification project.
 
 Cosine similarly math. Embedding vector trigger function math. Probability math 
-Softmax. Lora onnx BPE back propagation attention. Encoder decoder.
 
 Evaluation of Gemini API.
 
@@ -39,7 +36,3 @@ Evaluation of Gemini API.
 2D Visualization of TensorFlow training.
 
 3D Visualization of TensorFlow training
-
-Google Colab (Python)
-
-1st innovator of "SUPPLEMENTAL_LANGUAGE_MODEL" for actual_extra_ability, in human intellect and AI simultaneously as symbiosis.
