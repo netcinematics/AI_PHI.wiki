@@ -1,6 +1,6 @@
 # WORD_MATH_TXT
 
-~ aMATHZaTAXa: SYNTAX for MATHZaTXT.
+~ aMATHZaTXTa: SYNTAX called MATHZaTAX.
 
 Conducting mathematic like operations on WORDZ, letters, symbols - to craft XTRATXT ~ (extra text) in embedded space of AI.
 
