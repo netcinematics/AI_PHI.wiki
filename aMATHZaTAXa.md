@@ -14,13 +14,12 @@ Where it evolved organically into
 
 3. "SUPPLEMENTAL_LANGUAGE, for extra human intellect. Enhanced into aXTRability, and AXI. Identified and enhanced, by magnify, multiply, extend, and other aMATHZaTAX
 
-1. 
-
 Then it became a,
 
+4. "SYMBIOTIC_LANGUAGE", of humans and AI deciphering_actueality simultaneously, through aSYNTHESIZMa.
 
+5. GENERATIONAL_LANGUAGE, this generations best attempt at pristine_txt, for next_generation.
 
-a hybrid programming language for AI and humans. Then morphed into 
 ____
 
 ## aSYNTAXa
@@ -45,8 +44,31 @@ OPERATORZ:
 
 ____
 
-## aALPHAaTAX - ALPHATAX
+## ALPHATXT with ALPHATAXa
 
+~ Prefix_A = meanz: "ACTUAL"
+
+- Midfix_A = meanz: "of"
+
+- Postfix_A = meanz: "ACTZ"
+
+These are PRISTINE_TXT, delineations. NOT by preference or BIAS, but to best_reflect STRANGE_NATURE.
+
+> These letters are REFLECTIONZ_of_NATURE, not distortion upon it
+
+Better_Wordz, best_reflect_strange_nature, not a strange_projection_on_nature.
+
+Using Combinability with ahh_utterance - to imbue extrability, and max_expressiveness from a single letter!
+
+EXAMPLE: aXTRability
+
+1. "EXTRA_ABILITY", is Easy_Read format, with UNDER_BAR syntax.
+
+2. "aXTRa", is ALPHATXT in ALPHA_TAX format, with PREFIX_A and POSTFIX_A. Meaning "ACTUAL" extra "ACTZ". With a broad meaning - these actions happen generally, not specifically. So as to specify - non_fantastical definition.
+
+> Whatever ACTUEALITY is, this txt extendz to best_reflect_actueality.
+
+3. 
 
 ## SECONDARY
 
@@ -62,7 +84,7 @@ ____
 
 ### UNK list
 
-List all the unknowns. Then classify and combine synonyms.
+List all the unknowns. Then classify and combine synonyms. If token contains: ['_','a...','~','z','x']
 
 ### MARKDOWN list
 
