@@ -41,3 +41,5 @@ Evaluation of Gemini API.
 3D Visualization of TensorFlow training
 
 Google Colab (Python)
+
+1st innovator of "SUPPLEMENTAL_LANGUAGE_MODEL" for actual_extra_ability, in human intellect and AI simultaneously as symbiosis.
