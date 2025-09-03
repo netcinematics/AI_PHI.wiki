@@ -25,13 +25,23 @@ ____
 
 Observably from aMissingEN:
 
-aTRANCENDZa, aCONFLUENZa,
-
-aSYMBIOZa, aSYNTHESIZMa.
+- aTRANCENDZa, 
+- aCONFLUENZa,
+- aSYMBIOZa, 
+- aSYNTHESIZMa.
 
 All of these were missing ACTZ of ENCOURAGEMENT.
 
 ### TOKENIZER innovation 
 
 The neural Network is capturing the dimensionality that exists in strange_nature, beneath our second_focus. 
+
+> Observe, an entire new dimensionality of human intelligence.
+
+The embedded space for vast numbers of new encodings is theoretically feasible.
+
+Look at these dimensionalities of SYNTAX:
+
+["a...a"]
+[..._...]
 
