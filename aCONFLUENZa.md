@@ -65,6 +65,13 @@ These appear as open_range, encoding space for new dimensionalities.
 
 Logic that co-exists, simultaneously and in parallel, to current human readable language.
 
-Look how TOKENIZERS
+Look how TOKENIZERS Conjugates.
 
+Example: Token, TOKENIZER, Tokenization, Tokenizing, tokenized,
+Tokenizers, Tokens, Tokenizations.
+
+- Tokenz, Tokenizer, Tokenization
+- aTOKENZa, ATOMIC_TOKEN, ATOMIC_TOKENZ.
+
+> What is that doing?
 
