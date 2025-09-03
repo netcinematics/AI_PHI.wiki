@@ -83,6 +83,21 @@ One of the saddest ACTZ, of any on earth - is one human twisting clarity into fa
 
 - What if you are born to exist in an actual twisted society - then what?
 
-- Look how it is impractical, for a good person in a bad existence, to be reborn - into a sensible family.
+- Look how it is impractical, for a person of goodness, born into an existence of badness, to be reborn - into a sensible family - as a family member. 
 
-- Is there no escape ladder, for the good people trapped in a twizted society?
+- Is there no escape ladder, for wize minds trapped in a twizted society?
+
+> Answer: this paper is the escape ladder, we need a majority of people to come together to champion rightness again.
+
+### beyond rescue
+
+> Once the ribbon starts twisting away from ACTUEALITY - it always only twists forward to more corruption.
+
+Look at a major dilemma currently at play - that we know that linguistic manipulation is twisting the facts - but no one is taking up the odeous responsibility to twist it back!
+
+Those intent on disception, are free to deceive without dissent. While those speaking from QOM, are drowned out by noize of everyone blocking out confuzion - by muttering to themselves.
+
+
+
+
+
