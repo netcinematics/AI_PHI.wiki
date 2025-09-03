@@ -61,9 +61,11 @@ Look at these dimensionalities of SYNTAX:
 ["a...a"] = ALPHATAX, into ALPHATXT
 [..._...] = UNDERTAX, into UNDERTXT
 
-These appear as open_range, encoding space for new dimensionalities. 
+These appear as open_range, encoding space for new_dimensionalities_of_intellect. 
 
 Logic that co-exists, simultaneously and in parallel, to current human readable language.
+
+### example worksheet
 
 Look how TOKENIZERS Conjugates.
 
@@ -75,3 +77,33 @@ Tokenizers, Tokens, Tokenizations.
 
 > What is that doing?
 
+Current human LANGUAGE splits dimensionality into:
+
+- past | present
+- singular | plural
+- noun | verb | adverb
+- her | him
+
+Now, to add a Z_Marker SYNTAX, the result appearz to keep the plural derivations, but to split it into a new dimensionality. 
+
+Split_Dimensionality.
+
+### leverage split_dimensionality
+
+Start with a realization that the conjugations are of ORGANIC_EMERGENCE.
+
+Look how historically, the language adapts to needs of expression, not to a design of how a language is best dimensionslized to REFLECT ACTUEALITY.
+
+That changes, because now we are asking the reverse_question.
+
+>  How to dimensionalize language to best_reflect_actueality?
+
+### enter language_flawz.
+
+Looking back, the errors of bias and AMBIGUITY, euphanism, dysphonism, gas lighting, Cliche and SOCIAL_PHRASES - all appear to root upon a basis of language_flawz.
+
+Look, how the twizted_language, enables a twizted_concepts, enables twizted_viewz, enables TWIZTED_ACTZ.
+
+Then look, at the disguise of perpetual_confuzion before our MINDZEYE, like a veil_of_disception - separating our conceptuability from ACTUEALITY.
+
+> LOOK HOW WE SEEK NO MECHANIZM,TO UNTWIZT THE VAST_DISTWISTEDNESS!
