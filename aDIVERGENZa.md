@@ -50,4 +50,4 @@ It appearz to shape up as, Aivatar and Aimbassador, and Aissistant.
 
 At a theoretical tipping point, after, AI advice is valued more than expert advice, a strangers advice - and even more than our own INTUITION.
 
-AIphilosophy, is the new philosophy ushered in by AI, where AIvatarz - debate questions and return to the AIclanz with answerz.
+Aiphilosophy, is the new philosophy ushered in by AI, where Aivatarz - debate questions and return to the Aiclanz with answerz.
