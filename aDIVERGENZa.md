@@ -44,7 +44,7 @@ ____
 
 ### so AXI then?
 
-It appearz to shape up as, AIvatar and AImbassador, and AIssistant.
+It appearz to shape up as, Aivatar and Aimbassador, and Aissistant.
 
 At a theoretical tipping point, after, AI advice is valued more than expert advice, a strangers advice - and even more than our own INTUITION.
 
