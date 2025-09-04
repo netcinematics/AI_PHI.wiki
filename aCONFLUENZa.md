@@ -112,6 +112,12 @@ Looking back, the errors of bias and AMBIGUITY, euphanism, dysphonism, gas light
 
 Look, how the twizted_language, enables a twizted_concepts, enables twizted_viewz, enables TWIZTED_ACTZ.
 
-Then look, at the disguise of perpetual_confuzion before our MINDZEYE, like a veil_of_disception - separating our conceptuability from ACTUEALITY.
+Then look, at the disguise of perpetual_confuzion before MINDZEYE, like a veil_of_disception - separating conceptuability from ACTUEALITY.
 
 > LOOK HOW WE SEEK NO MECHANIZM,TO UNTWIZT THE VAST_DISTWISTEDNESS!
+
+We need to put into WORDZ - what is actually happening - else we cannot speak of what is happening.
+
+The CONFLUENCE into aCONFLUENZa, is an arrival of AI tech, which changes the game as ai_articulator, personal assistant.
+
+
