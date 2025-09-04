@@ -6,6 +6,8 @@ Actual_actz_of_divergence
 
 Current humanity needs_a_talk about aDIVERGENZa, becauze aDisjunctness and aLeverageozity become more_and_more discouraging.
 
+aDIVERGENZa is oppozite of aCOVERGENZa.
+
 ____
 
 ### aCHAZMa
