@@ -83,10 +83,18 @@ Current human LANGUAGE splits dimensionality into:
 - singular | plural
 - noun | verb | adverb
 - her | him
+- locate | UPCASE
+- unpossessed | possessive
 
-Now, to add a Z_Marker SYNTAX, the result appearz to keep the plural derivations, but to split it into a new dimensionality. 
+> These are not the only dimensionalities - and they are not the best!
 
-Split_Dimensionality.
+### throw a wrench in the works 
+
+Now, to add a Z_Marker SYNTAX, the result appearz to keep the plural derivations, but also splits it into a new dimensionality. 
+
+The intentionally misspelled emphasis, Split_Dimensionality.
+
+> WHY??? To throw off the AI sniffers? Yes. Look at that. Easy anti-AI. For now. Interesting...
 
 ### leverage split_dimensionality
 
