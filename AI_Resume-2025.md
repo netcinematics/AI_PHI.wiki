@@ -37,7 +37,7 @@ Evaluation of Gemini API.
 
 3D Visualization of TensorFlow training
 
-Went back to school, with a passion for hands on experience in advanced technologies:
+Went back to school, RESKILLED, with passion for advanced tech - with PROVEN hands-on experience, for years.
 
 CTO of AI PROJECTS:
 - AXI, aWORDZa, and aSYMBOLZa, to compress XTRA AI intelligence, into fewest TOKENS possible.
