@@ -91,7 +91,15 @@ The CONFLUENCE into aCONFLUENZa, is an arrival of AI tech, which changes the gam
 
 > What AI will reveal, are all the ways we may yet illuminate - humanities natural_miraculous_brightness.
 
-> aNaBroa ~ actual_natural_brightness_objective, can only occur (in humanz), within ACTZ of aENaFluenza ~ actual_encouraging_social_influence - AND while simultaneously avoiding aDISaFluenza ~ actual_discouraging_social_influence.
+> aNaBroa ~ actual_natural_brightness_objective, can only occur (in humanz), within ACTZ of aENaFluenza ~ actual_encouraging_social_influence - while simultaneously avoiding aDISaFluenza ~ actual_discouraging_social_influence.
 
+For example, we underestimate the impact that false aSTIGMATZa and false aBIAZa has on our aCONFLUENZa. For prime_example, to turn_cold_shoulder to CONCEPT of actual_encouraging_influence - with aDISaBIAZa_of_aEN, or aDISaSTIGMATZa because the root_token "influence" sounds like "influenza" - is a very bad silent_distroyer of aCONFLUENZa. 
 
+> BOTH, EYEZ_of_actual_positive, and ACTZ_of_actual_falseness - must be clearly_seen - for aSYNERGENZa - to aENactualize, after aCONFLUENZa.
+
+Look how just one loud and disruptive voice - holds power of actual_distraction - away from 🦊 s on constructiveness into actual_distructiveness.
+
+We need BOTH, separate - then combined - in feedback_loop, for or prime_synergy. 
+
+As this COMPLEX_MATRIX_of_ACTUEALITY, must be navigated, from child_awareness through clear_VIEWZ of STRANGE_NATURE, and AXI.
 
