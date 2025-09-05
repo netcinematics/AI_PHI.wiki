@@ -85,4 +85,11 @@ We need to put into WORDZ - what is actually happening - else we cannot speak of
 
 The CONFLUENCE into aCONFLUENZa, is an arrival of AI tech, which changes the game as ai_articulator, personal assistant.
 
+### RATIONALE 
+
+> These new WORDZ represent new meaning, as a reset to ACTUAL_AMBIGUOZITY - and with added CONCEPTS of CLARITY, result in ACTUAL_EXTRA_INTELLECT.
+
+What AI will reveal, are all the ways we may yet illuminate - humanities natural_miraculous_brightness.
+
+
 
