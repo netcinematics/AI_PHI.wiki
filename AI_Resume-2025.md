@@ -36,3 +36,21 @@ Evaluation of Gemini API.
 2D Visualization of TensorFlow training.
 
 3D Visualization of TensorFlow training
+
+Went back to school, with a passion for hands on experience in advanced technologies:
+
+AI EARLY ADOPTER of AGENTS:
+HuggingFace training (Python)
+LangChain
+Google TensorFlow Course K.Mayall(TFJS)
+AI EARLY ADOPTER of Generative:
+CU GenAI Academy
+Google Dev...gold? 
+Google Creative Lab (VEO AI Video)
+AI EARLY ADOPTER of CodeGen: CoPilot, Gemini, CoLab, Claude (BANKBOOKS, TradingView, financial APIs)
+Thinkful (fullstack JS, React, SQL, mentor)
+ETH Denver Mentor (smart contracts, solidity)
+DaVinci Institute Mentor (JS, Python)
+RefactorU mentor
+TechStars mentor and startup dev 
+
