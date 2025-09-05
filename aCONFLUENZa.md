@@ -98,4 +98,6 @@ aXTRaSYMBOLZa.
 
 > We cannot yet see, through foggy VIEWZ - but with AI - will act as a conceptual_corrective_lenz.
 
-> aHumana has yet to realize the profound disturbance it forces upon itself, through MISNOMER and DISARTICULATION.
+> aHumanza has yet to realize the profound disturbance it forces upon itself, through MISNOMER and DISARTICULATION.
+
+For example, aCONFLUENZa needs to conjugate to aDISFluenza (discouraging confluence) and aENFluenza (encouraging confluence) - but look at the lexical blockage of influenza. Such aBLOXa disables essential expressiveness - and makes literally sick. Or better said, literally_malnourished.
