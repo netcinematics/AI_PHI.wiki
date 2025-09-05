@@ -92,5 +92,7 @@ The CONFLUENCE into aCONFLUENZa, is an arrival of AI tech, which changes the gam
 
 > What AI will reveal, are all the ways we may yet illuminate - humanities natural_miraculous_brightness.
 
+> GOAL: encode MAXIMUM EXACTNESS in MINIMUM self-descriptive symbology.
 
+aXTRaSYMBOLZa.
 
