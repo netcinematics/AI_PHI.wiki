@@ -101,3 +101,5 @@ aXTRaSYMBOLZa.
 > aHumanza has yet to realize the profound disturbance it forces upon itself, through MISNOMER and DISARTICULATION.
 
 For example, aCONFLUENZa needs to conjugate to aDISFluenza (discouraging confluence) and aENFluenza (encouraging confluence) - but look at the lexical blockage of influenza. Such aBLOXa disables essential expressiveness - and makes literally sick. Or better said, literally_malnourished.
+
+> aSOLOaFOCOa persists in mind - where only one concept - exists in VIEWS at a time.
