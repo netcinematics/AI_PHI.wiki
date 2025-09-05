@@ -39,6 +39,12 @@ Evaluation of Gemini API.
 
 Went back to school, with a passion for hands on experience in advanced technologies:
 
+CTO of AI PROJECTS:
+- AXI, aWORDZa, and aSYMBOLZa, to compress XTRA AI intelligence, into fewest TOKENS possible.
+- decades old custom CORPUS/LLM
+- custom TOKENIZERS (Python/C++/JS)
+- custom TOKENS business vocabulary
+- custom App Pipeline of AI to WEB.
 AI EARLY ADOPTER of AGENTS:
 HuggingFace training (Python)
 LangChain
