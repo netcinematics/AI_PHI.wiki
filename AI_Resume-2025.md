@@ -48,9 +48,16 @@ CU GenAI Academy
 Google Dev...gold? 
 Google Creative Lab (VEO AI Video)
 AI EARLY ADOPTER of CodeGen: CoPilot, Gemini, CoLab, Claude (BANKBOOKS, TradingView, financial APIs)
+EARLY ADOPTER of FINTech:
+- Encode Academy - certificate 
 Thinkful (fullstack JS, React, SQL, mentor)
 ETH Denver Mentor (smart contracts, solidity)
+Early adopter 3D Matrix GPU
+- WebGL Videos prominently promoted by Microsoft twice.
+- innovator for augmented reality MS Babylon.js
+- innovator for virtual reality video (Oculus)
+- innovator Sony Dreams videos
 DaVinci Institute Mentor (JS, Python)
-RefactorU mentor
+RefactorU mentor full stack
 TechStars mentor and startup dev 
 
