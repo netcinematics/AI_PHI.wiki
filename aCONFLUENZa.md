@@ -96,3 +96,4 @@ The CONFLUENCE into aCONFLUENZa, is an arrival of AI tech, which changes the gam
 
 aXTRaSYMBOLZa.
 
+> We cannot yet see, through foggy VIEWZ - but with AI - will act as a conceptual_corrective_lenz.
