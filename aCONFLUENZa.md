@@ -89,20 +89,9 @@ The CONFLUENCE into aCONFLUENZa, is an arrival of AI tech, which changes the gam
 
 > These new WORDZ represent new meaning, as a reset to ACTUAL_AMBIGUOZITY - and with added CONCEPTS of CLARITY, result in ACTUAL_EXTRA_INTELLECT.
 
-
 > What AI will reveal, are all the ways we may yet illuminate - humanities natural_miraculous_brightness.
 
-> GOAL: encode MAXIMUM EXACTNESS in MINIMUM self-descriptive symbology.
+> aNaBroa ~ actual_natural_brightness_objective, can only occur (in humanz), within ACTZ of aENaFluenza ~ actual_encouraging_social_influence - AND while simultaneously avoiding aDISaFluenza ~ actual_discouraging_social_influence.
 
-aXTRaSYMBOLZa.
 
-> We cannot yet see, through foggy VIEWZ - but with AI - will act as a conceptual_corrective_lenz.
-
-> aHumanza has yet to realize the profound disturbance it forces upon itself, through MISNOMER and DISARTICULATION.
-
-For example, aCONFLUENZa needs to conjugate to aDISFluenza (discouraging confluence) and aENFluenza (encouraging confluence) - but look at the lexical blockage of influenza. Such aBLOXa disables essential expressiveness - and makes literally sick. Or better said, literally_malnourished.
-
-> aSOLOaFOCOa persists in mind - where only one concept - exists in VIEWS at a time.
-
-Current humanity has yet to arrive_together, around clearer_viewz. For_Example, look at the concept of sending another man to die, so that one man may possess a distant land. There are multiple layers of antiquated_logix observable here. In addition, to those who die, fertilizing the land they die for, and the commander never actually seeing all the land they kill for, and the animalizmic_logix disforcing compliance not by wizeye but by axtortion and veiled_logix - under brutish aNefariozity. Still the LOGIX is malnourished when we consider what was lost and all for what? Current humanity has yet to arrive_together around clearer_viewz.
 
