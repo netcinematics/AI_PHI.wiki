@@ -36,34 +36,3 @@ Evaluation of Gemini API.
 2D Visualization of TensorFlow training.
 
 3D Visualization of TensorFlow training
-
-Went back to school, RESKILLED, with passion for advanced tech - with PROVEN hands-on experience, for years.
-
-CTO of AI PROJECTS:
-- AXI, aWORDZa, and aSYMBOLZa, to compress XTRA AI intelligence, into fewest TOKENS possible.
-- decades old custom CORPUS/LLM
-- custom TOKENIZERS (Python/C++/JS)
-- custom TOKENS business vocabulary
-- custom App Pipeline of AI to WEB.
-AI EARLY ADOPTER of AGENTS:
-HuggingFace training (Python)
-LangChain
-Google TensorFlow Course K.Mayall(TFJS)
-AI EARLY ADOPTER of Generative:
-CU GenAI Academy
-Google Dev...gold? 
-Google Creative Lab (VEO AI Video)
-AI EARLY ADOPTER of CodeGen: CoPilot, Gemini, CoLab, Claude (BANKBOOKS, TradingView, financial APIs)
-EARLY ADOPTER of FINTech:
-- Encode Academy - certificate 
-Thinkful (fullstack JS, React, SQL, mentor)
-ETH Denver Mentor (smart contracts, solidity)
-Early adopter 3D Matrix GPU
-- WebGL Videos prominently promoted by Microsoft twice.
-- innovator for augmented reality MS Babylon.js
-- innovator for virtual reality video (Oculus)
-- innovator Sony Dreams videos
-DaVinci Institute Mentor (JS, Python)
-RefactorU mentor full stack
-TechStars mentor and startup dev 
-
